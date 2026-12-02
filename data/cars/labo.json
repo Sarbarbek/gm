@@ -1,0 +1,386 @@
+{
+  "slug": "labo",
+  "name": "chevrolet labo",
+  "category": "LCV",
+  "source_url": "https://chevrolet.uz/labo",
+  "page_title": "Chevrolet Labo – ishonchli yuk tashish avtomobili!",
+  "meta_description": "Chevrolet в Узбекистане сочетает американские инновации с узбекским колоритом, предлагая от экономных городских авто до мощных внедорожников. С передовыми технологиями и современным дизайном, Chevrolet стремится удовлетворять местные потребности, ведя к новым горизонтам.",
+  "key_specs": {
+    "starting_price": "93 771 000 so‘mdan",
+    "items": [
+      {
+        "label": "Boshlanish narxi",
+        "value": "93 771 000 so‘mdan"
+      },
+      {
+        "label": "Dvigatel",
+        "value": "0.8 L"
+      },
+      {
+        "label": "Maksimal quvvat",
+        "value": "38 ot kuchi"
+      },
+      {
+        "label": "Uzatmalar qutisi",
+        "value": "5MT"
+      }
+    ]
+  },
+  "hero": {
+    "heading": "chevrolet labo",
+    "banner_heading": "CHEVROLET LABO",
+    "desktop_image": {
+      "original_url": "https://chevrolet.uz/assets/images/labo/exterior/1.jpg",
+      "local_path": "assets/images/labo/hero/hero-desktop-875d6a.jpg"
+    },
+    "mobile_image": {
+      "original_url": "https://chevrolet.uz/assets/images/labo/exterior/1.jpg",
+      "local_path": "assets/images/labo/hero/hero-mobile-875d6a.jpg"
+    }
+  },
+  "colors": [
+    {
+      "name": "White",
+      "hex": "#efefef",
+      "image": {
+        "original_url": "https://chevrolet.uz/assets/images/labo/colors/01.png",
+        "local_path": "assets/images/labo/colors/white-228a6a.png"
+      }
+    },
+    {
+      "name": "Black",
+      "hex": "#1a1a1a",
+      "image": {
+        "original_url": "https://chevrolet.uz/assets/images/labo/colors/02.png",
+        "local_path": "assets/images/labo/colors/black-df5a03.png"
+      }
+    },
+    {
+      "name": "Silver",
+      "hex": "#767a7c",
+      "image": {
+        "original_url": "https://chevrolet.uz/assets/images/labo/colors/03.png",
+        "local_path": "assets/images/labo/colors/silver-6b796a.png"
+      }
+    },
+    {
+      "name": "Blue",
+      "hex": "#045f89",
+      "image": {
+        "original_url": "https://chevrolet.uz/assets/images/labo/colors/04.png",
+        "local_path": "assets/images/labo/colors/blue-ee5e2a.png"
+      }
+    },
+    {
+      "name": "Gray",
+      "hex": "#3a3a3a",
+      "image": {
+        "original_url": "https://chevrolet.uz/assets/images/labo/colors/05.png",
+        "local_path": "assets/images/labo/colors/gray-8fc781.png"
+      }
+    },
+    {
+      "name": "Red",
+      "hex": "#cc2222",
+      "image": {
+        "original_url": "https://chevrolet.uz/assets/images/labo/colors/06.png",
+        "local_path": "assets/images/labo/colors/red-942fe2.png"
+      }
+    }
+  ],
+  "trims": [
+    {
+      "name": "LB3 Plus (bortsiz)",
+      "price": "93 771 000 so‘m",
+      "old_price": "LB3 Plus (bortsiz) 93 771 000 so‘m",
+      "highlights": [
+        "Isitish tizimi",
+        "Radioli audio tizim",
+        "3 nuqtali inertsion g'altak xavfsizlik kamarlari",
+        "Yon burilish signallari",
+        "Radio qo'llab-quvvatlanadigan audio tizim, USB, AUX/IN",
+        "Kumush rangdagi g'ildirak diski 12 X 4.0, STEEL",
+        "Zaxira g'ildirak 155R12",
+        "Orqa tormoz lampasi",
+        "R12 g'ildirak qoplamalari",
+        "Yashil tusli oyna (orqa oynadan tashqari barcha oynalar)",
+        "Old xavfsizlik kamari mahkamlagichi",
+        "Yashil soyali qoraytirilgan oynalar"
+      ],
+      "image": {
+        "original_url": "https://chevrolet.uz/storage/images/position/image/69/mW43s6V8GXfqLZo2sdlV501fD8s2A5LmDkQmaeux.png",
+        "local_path": "assets/images/labo/trims/1-lb3-plus-bortsiz-bec966.png"
+      }
+    },
+    {
+      "name": "LB2 Plus",
+      "price": "96 370 000 so‘m",
+      "old_price": "LB2 Plus 96 370 000 so‘m",
+      "highlights": [
+        "Kengaytirilgan kuzov",
+        "R12 g'ildirak qoplamalari",
+        "Old xavfsizlik kamari mahkamlagichi",
+        "Yon burilish signallari",
+        "Shlangi tormoz tizimi (old disk, orqa baraban)",
+        "Isitish tizimi",
+        "Old faralarni moslashtirish funksiyasi",
+        "Old o‘rindiqlar 3 nuqtali xavfsizlik kamarlari",
+        "5 pog'onali mexanik transmissiya",
+        "Radioli audio tizim",
+        "Yashil soyali qoraytirilgan oynalar",
+        "Kumush rangdagi g'ildirak diski 12 X 4.0, STEEL"
+      ],
+      "image": {
+        "original_url": "https://chevrolet.uz/storage/images/position/image/57/6RI9U8qtloYp3fzUzviZ8IeXSo1ZU1Q8dEcfc9Lv.png",
+        "local_path": "assets/images/labo/trims/2-lb2-plus-4564d2.png"
+      }
+    }
+  ],
+  "specifications": {
+    "trims": [
+      "LB2 Plus",
+      "LB3 Plus (bortsiz)"
+    ],
+    "trim_prices": {
+      "LB2 Plus": "96 370 000 so‘m",
+      "LB3 Plus (bortsiz)": "93 771 000 so‘m"
+    },
+    "categories": [
+      {
+        "category": "XAVFSIZLIK",
+        "specs": [
+          {
+            "name": "Old o‘rindiqlar 3 nuqtali xavfsizlik kamarlari",
+            "values": {
+              "LB2 Plus": "+",
+              "LB3 Plus (bortsiz)": "+"
+            }
+          },
+          {
+            "name": "3 nuqtali inertsion g'altak xavfsizlik kamarlari",
+            "values": {
+              "LB2 Plus": "—",
+              "LB3 Plus (bortsiz)": "+"
+            }
+          }
+        ]
+      },
+      {
+        "category": "QULAYLIK",
+        "specs": [
+          {
+            "name": "Old xavfsizlik kamari mahkamlagichi",
+            "values": {
+              "LB2 Plus": "+",
+              "LB3 Plus (bortsiz)": "+"
+            }
+          }
+        ]
+      },
+      {
+        "category": "MULTIMEDIA",
+        "specs": [
+          {
+            "name": "Radioli audio tizim",
+            "values": {
+              "LB2 Plus": "+",
+              "LB3 Plus (bortsiz)": "+"
+            }
+          }
+        ]
+      },
+      {
+        "category": "EKSTERYER",
+        "specs": [
+          {
+            "name": "Yon burilish signallari",
+            "values": {
+              "LB2 Plus": "+",
+              "LB3 Plus (bortsiz)": "+"
+            }
+          },
+          {
+            "name": "R12 g'ildirak qoplamalari",
+            "values": {
+              "LB2 Plus": "+",
+              "LB3 Plus (bortsiz)": "+"
+            }
+          },
+          {
+            "name": "Yashil soyali qoraytirilgan oynalar",
+            "values": {
+              "LB2 Plus": "+",
+              "LB3 Plus (bortsiz)": "+"
+            }
+          },
+          {
+            "name": "Qoraytirilgan yashil rangli shisha",
+            "values": {
+              "LB2 Plus": "+",
+              "LB3 Plus (bortsiz)": "—"
+            }
+          },
+          {
+            "name": "Kengaytirilgan kuzov",
+            "values": {
+              "LB2 Plus": "+",
+              "LB3 Plus (bortsiz)": "+"
+            }
+          },
+          {
+            "name": "Orqa tormoz lampasi",
+            "values": {
+              "LB2 Plus": "+",
+              "LB3 Plus (bortsiz)": "+"
+            }
+          },
+          {
+            "name": "Orqa anti-tuman chiroqlari",
+            "values": {
+              "LB2 Plus": "+",
+              "LB3 Plus (bortsiz)": "—"
+            }
+          },
+          {
+            "name": "Old faralarni moslashtirish funksiyasi",
+            "values": {
+              "LB2 Plus": "+",
+              "LB3 Plus (bortsiz)": "+"
+            }
+          },
+          {
+            "name": "Yashil tusli oyna (orqa oynadan tashqari barcha oynalar)",
+            "values": {
+              "LB2 Plus": "—",
+              "LB3 Plus (bortsiz)": "+"
+            }
+          }
+        ]
+      },
+      {
+        "category": "USKUNALAR",
+        "specs": [
+          {
+            "name": "Kumush rangdagi g'ildirak diski 12 X 4.0, STEEL",
+            "values": {
+              "LB2 Plus": "+",
+              "LB3 Plus (bortsiz)": "+"
+            }
+          },
+          {
+            "name": "Zaxira g'ildirak 155R12",
+            "values": {
+              "LB2 Plus": "+",
+              "LB3 Plus (bortsiz)": "+"
+            }
+          },
+          {
+            "name": "Shlangi tormoz tizimi (old disk, orqa baraban)",
+            "values": {
+              "LB2 Plus": "+",
+              "LB3 Plus (bortsiz)": "+"
+            }
+          },
+          {
+            "name": "5 pog'onali mexanik transmissiya",
+            "values": {
+              "LB2 Plus": "+",
+              "LB3 Plus (bortsiz)": "+"
+            }
+          }
+        ]
+      },
+      {
+        "category": "INTERYER",
+        "specs": [
+          {
+            "name": "Radio qo'llab-quvvatlanadigan audio tizim, USB, AUX/IN",
+            "values": {
+              "LB2 Plus": "+",
+              "LB3 Plus (bortsiz)": "+"
+            }
+          },
+          {
+            "name": "Isitish tizimi",
+            "values": {
+              "LB2 Plus": "+",
+              "LB3 Plus (bortsiz)": "+"
+            }
+          }
+        ]
+      }
+    ],
+    "highlights_list": []
+  },
+  "exterior": {
+    "title": "Chevrolet Labo",
+    "intro": "",
+    "features": [
+      {
+        "title": "FUNKSIYANALLIK",
+        "description": "Labo 38 ot kuchiga ega 0,8 litrli dvigatel, orqa g'ildirak va 5 pog'onali mexanik uzatmalar qutisi bilan jihozlangan. Uning maksimal tezligi soatiga 100 km, yoqilg'i sarfi esa 100 km uchun 7,8 litrni tashkil qiladi.",
+        "image": {
+          "original_url": "https://chevrolet.uz/assets/images/labo/exterior/2.jpg",
+          "local_path": "assets/images/labo/exterior/exterior-1-funksiyanallik-6cc87a.jpg"
+        }
+      },
+      {
+        "title": "YORITISH",
+        "description": "Labo 38 ot kuchiga ega 0,8 litrli dvigatel, orqa g'ildirak va 5 pog'onali mexanik uzatmalar qutisi bilan jihozlangan. Uning maksimal tezligi soatiga 100 km, yoqilg'i sarfi esa 100 km uchun 7,8 litrni tashkil qiladi.",
+        "image": {
+          "original_url": "https://chevrolet.uz/assets/images/labo/exterior/3.jpg",
+          "local_path": "assets/images/labo/exterior/exterior-2-yoritish-cbc66e.jpg"
+        }
+      },
+      {
+        "title": "KOMFORT",
+        "description": "Labo 38 ot kuchiga ega 0,8 litrli dvigatel, orqa g'ildirak va 5 pog'onali mexanik uzatmalar qutisi bilan jihozlangan. Uning maksimal tezligi soatiga 100 km, yoqilg'i sarfi esa 100 km uchun 7,8 litrni tashkil qiladi.",
+        "image": {
+          "original_url": "https://chevrolet.uz/assets/images/labo/exterior/4.jpg",
+          "local_path": "assets/images/labo/exterior/exterior-3-komfort-524687.jpg"
+        }
+      }
+    ],
+    "images": [
+      {
+        "original_url": "https://chevrolet.uz/assets/images/labo/exterior/1.jpg",
+        "local_path": "assets/images/labo/exterior/exterior-extra-1-875d6a.jpg"
+      }
+    ]
+  },
+  "interior": {
+    "title": "Chevrolet Labo",
+    "intro": "",
+    "features": [],
+    "images": [
+      {
+        "original_url": "https://chevrolet.uz/assets/images/labo/interior/1.jpg",
+        "local_path": "assets/images/labo/interior/interior-extra-1-8d1118.jpg"
+      }
+    ]
+  },
+  "gallery": [
+    {
+      "original_url": "https://chevrolet.uz/assets/images/labo/gallery/gallery01.jpg",
+      "local_path": "assets/images/labo/gallery/gallery-01-dd7c1e.jpg"
+    },
+    {
+      "original_url": "https://chevrolet.uz/assets/images/labo/gallery/gallery02.jpg",
+      "local_path": "assets/images/labo/gallery/gallery-02-63e67c.jpg"
+    },
+    {
+      "original_url": "https://chevrolet.uz/assets/images/labo/gallery/gallery03.jpg",
+      "local_path": "assets/images/labo/gallery/gallery-03-f81606.jpg"
+    },
+    {
+      "original_url": "https://chevrolet.uz/assets/images/labo/gallery/gallery04.jpg",
+      "local_path": "assets/images/labo/gallery/gallery-04-2e99f1.jpg"
+    },
+    {
+      "original_url": "https://chevrolet.uz/assets/images/labo/gallery/gallery05.jpg",
+      "local_path": "assets/images/labo/gallery/gallery-05-654001.jpg"
+    }
+  ],
+  "brochure_url": "https://chevrolet.uz/storage/images/price_catalog_uz/1/jtHpUmLgwG4GsEdDt22e3cCuqte3BDLAHL72XShs.pdf",
+  "scraped_at": "2026-12-02T09:49:21.587122+00:00"
+}

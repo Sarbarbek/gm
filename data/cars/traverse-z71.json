@@ -1,0 +1,578 @@
+{
+  "slug": "traverse-z71",
+  "name": "chevrolet Traverse Z71",
+  "category": "SUV",
+  "source_url": "https://chevrolet.uz/traverse_z71",
+  "page_title": "Chevrolet Traverse Z71 — faol oilaviy hayot va har qanday yo‘l sharoitida ishonchli harakatlanish uchun yaratilgan kuchli va keng to‘liq tortuvchi SUV!",
+  "meta_description": "Chevrolet в Узбекистане сочетает американские инновации с узбекским колоритом, предлагая от экономных городских авто до мощных внедорожников. С передовыми технологиями и современным дизайном, Chevrolet стремится удовлетворять местные потребности, ведя к новым горизонтам.",
+  "key_specs": {
+    "starting_price": "795 000 000 so‘mdan",
+    "items": [
+      {
+        "label": "Boshlanish narxi",
+        "value": "795 000 000 so‘mdan"
+      },
+      {
+        "label": "Dvigatel",
+        "value": "2.5 L"
+      },
+      {
+        "label": "Maksimal quvvat",
+        "value": "328 ot kuchi"
+      },
+      {
+        "label": "Uzatmalar qutisi",
+        "value": "AT-8"
+      }
+    ]
+  },
+  "hero": {
+    "heading": "chevrolet Traverse Z71",
+    "banner_heading": "CHEVROLET TRAVERSE Z71",
+    "desktop_image": {
+      "original_url": "https://chevrolet.uz/assets/images/z71/main.png",
+      "local_path": "assets/images/traverse-z71/hero/hero-desktop-1d518a.png"
+    },
+    "mobile_image": {
+      "original_url": "https://chevrolet.uz/assets/images/z71/main.png",
+      "local_path": "assets/images/traverse-z71/hero/hero-mobile-1d518a.png"
+    }
+  },
+  "colors": [
+    {
+      "name": "Summit White",
+      "hex": "#F5F5F5",
+      "image": {
+        "original_url": "https://chevrolet.uz/assets/images/z71/colors/24CHTE_Ext_Global_Beltline_01_MBC_1LC56_2Z7_LHD_G1W.png",
+        "local_path": "assets/images/traverse-z71/colors/summit-white-acc942.png"
+      }
+    },
+    {
+      "name": "Mosaic Black Metallic",
+      "hex": "#4B4F54",
+      "image": {
+        "original_url": "https://chevrolet.uz/assets/images/z71/colors/24CHTE_Ext_Global_Beltline_01_MBC_1LC56_2Z7_LHD_GB8.png",
+        "local_path": "assets/images/traverse-z71/colors/mosaic-black-metallic-7392c1.png"
+      }
+    },
+    {
+      "name": "Radiant Red Tintcoat",
+      "hex": "#B1121C",
+      "image": {
+        "original_url": "https://chevrolet.uz/assets/images/z71/colors/24CHTE_Ext_Global_Beltline_01_MBC_1LC56_2Z7_LHD_GNT.png",
+        "local_path": "assets/images/traverse-z71/colors/radiant-red-tintcoat-05ba85.png"
+      }
+    },
+    {
+      "name": "Sterling Gray Metallic",
+      "hex": "#A7ADB1",
+      "image": {
+        "original_url": "https://chevrolet.uz/assets/images/z71/colors/24CHTE_Ext_Global_Beltline_01_MBC_1LC56_2Z7_LHD_GXD.png",
+        "local_path": "assets/images/traverse-z71/colors/sterling-gray-metallic-48bc66.png"
+      }
+    },
+    {
+      "name": "Sandstone Gray",
+      "hex": "#6C6965",
+      "image": {
+        "original_url": "https://chevrolet.uz/assets/images/z71/colors/Sandstone-Gray-1.png",
+        "local_path": "assets/images/traverse-z71/colors/sandstone-gray-20d1e1.png"
+      }
+    },
+    {
+      "name": "Lakeshore Blue Metallic",
+      "hex": "#2F5F7A",
+      "image": {
+        "original_url": "https://chevrolet.uz/assets/images/z71/colors/24CHTE_Ext_Global_Beltline_01_MBC_1LC56_2Z7_LHD_GXP.png",
+        "local_path": "assets/images/traverse-z71/colors/lakeshore-blue-metallic-71b419.png"
+      }
+    }
+  ],
+  "trims": [
+    {
+      "name": "Traverse Z71",
+      "price": "795 000 000 so‘m",
+      "old_price": "Traverse Z71 795 000 000 so‘m",
+      "highlights": [
+        "Dvigatelni pastdan himoya qilish",
+        "Havfdan ogohlantiruvchi tebranishli haydovchi o'rindig'i",
+        "Faralar egilish burchagini avtomatik moslashtirish",
+        "Avtomatik tormoz tizimi",
+        "Simsiz quvvatlagich",
+        "Qurilmalar paneli rangli ekrani 11 dyuym",
+        "Ko'r nuqta monitoringi",
+        "Markaziy qulf",
+        "Piyodalarni aniqlash tizimi",
+        "Elektron oynalar (pastga/tepaga)",
+        "Qizdirish funksiyasiga ega, elektr orqali yig'iladigan va burilish chiroqlari o'rnatilgan orqani ko'rish oynalari",
+        "Uchinchi qator o‘rindiqlarining mexanik yig‘ilishi"
+      ],
+      "image": {
+        "original_url": "https://chevrolet.uz/storage/images/position/image/85/tv6QxMVVeTd30jNEYHEhNsfndDFy3WKgpRYhxjGZ.png",
+        "local_path": "assets/images/traverse-z71/trims/1-traverse-z71-1bb948.png"
+      }
+    }
+  ],
+  "specifications": {
+    "trims": [
+      "Traverse Z71"
+    ],
+    "trim_prices": {
+      "Traverse Z71": "795 000 000 so‘m"
+    },
+    "categories": [
+      {
+        "category": "XAVFSIZLIK",
+        "specs": [
+          {
+            "name": "Markaziy qulf",
+            "values": {
+              "Traverse Z71": "+"
+            }
+          },
+          {
+            "name": "Orqa to'xtash tizimlari",
+            "values": {
+              "Traverse Z71": "+"
+            }
+          },
+          {
+            "name": "Ko'r nuqta monitoringi",
+            "values": {
+              "Traverse Z71": "+"
+            }
+          },
+          {
+            "name": "ABS - bloklanishga qarshi tormoz tizimi",
+            "values": {
+              "Traverse Z71": "+"
+            }
+          },
+          {
+            "name": "Elektron barqarorlik tizimi (ESС)",
+            "values": {
+              "Traverse Z71": "+"
+            }
+          },
+          {
+            "name": "Piyodalarni aniqlash tizimi",
+            "values": {
+              "Traverse Z71": "+"
+            }
+          },
+          {
+            "name": "Harakat yo'nalishini saqlash",
+            "values": {
+              "Traverse Z71": "+"
+            }
+          },
+          {
+            "name": "EBD - tormoz kuchini taqsimlash tizimi",
+            "values": {
+              "Traverse Z71": "+"
+            }
+          },
+          {
+            "name": "7 ta xavfsizlik yostiqchalari",
+            "values": {
+              "Traverse Z71": "+"
+            }
+          },
+          {
+            "name": "Havfdan ogohlantiruvchi tebranishli haydovchi o'rindig'i",
+            "values": {
+              "Traverse Z71": "+"
+            }
+          },
+          {
+            "name": "Dvigatelni pastdan himoya qilish",
+            "values": {
+              "Traverse Z71": "+"
+            }
+          },
+          {
+            "name": "Avtoturargohdan chiqishda orqa tarafga harakatlanish yordamchisi",
+            "values": {
+              "Traverse Z71": "+"
+            }
+          },
+          {
+            "name": "Sirpanishni oldini olish tizimi",
+            "values": {
+              "Traverse Z71": "+"
+            }
+          },
+          {
+            "name": "Shinalardagi bosimni monitoring qilish tizimi",
+            "values": {
+              "Traverse Z71": "+"
+            }
+          },
+          {
+            "name": "Masofadan boshqariladigan markaziy qulflash tizimi",
+            "values": {
+              "Traverse Z71": "+"
+            }
+          },
+          {
+            "name": "Faralar egilish burchagini avtomatik moslashtirish",
+            "values": {
+              "Traverse Z71": "+"
+            }
+          },
+          {
+            "name": "Old tomondan to'qnashuv haqida ogohlantirish tizimi",
+            "values": {
+              "Traverse Z71": "+"
+            }
+          },
+          {
+            "name": "Signalizatsiya",
+            "values": {
+              "Traverse Z71": "+"
+            }
+          },
+          {
+            "name": "Tepalikka chiqishga yordam berish tizimi",
+            "values": {
+              "Traverse Z71": "+"
+            }
+          },
+          {
+            "name": "Yorug'lik sensori",
+            "values": {
+              "Traverse Z71": "+"
+            }
+          },
+          {
+            "name": "360° da atrofni ko'rsatuvchi kamera",
+            "values": {
+              "Traverse Z71": "+"
+            }
+          },
+          {
+            "name": "Avtomatik tormoz tizimi",
+            "values": {
+              "Traverse Z71": "+"
+            }
+          }
+        ]
+      },
+      {
+        "category": "QULAYLIK",
+        "specs": [
+          {
+            "name": "Balandligi va yaqinligi sozlanadigan rul ustuni",
+            "values": {
+              "Traverse Z71": "+"
+            }
+          },
+          {
+            "name": "Elektron oynalar (pastga/tepaga)",
+            "values": {
+              "Traverse Z71": "+"
+            }
+          },
+          {
+            "name": "Elektromexanik to'xtash tormozi",
+            "values": {
+              "Traverse Z71": "+"
+            }
+          },
+          {
+            "name": "Orqa qo'l osti suyanchig'i",
+            "values": {
+              "Traverse Z71": "+"
+            }
+          },
+          {
+            "name": "7 o'rinli konfiguratsiya (ikkinchi qator — \"kapitan\" o'rindiqlar)",
+            "values": {
+              "Traverse Z71": "+"
+            }
+          },
+          {
+            "name": "Simsiz quvvatlagich",
+            "values": {
+              "Traverse Z71": "+"
+            }
+          },
+          {
+            "name": "Isitiladigan rul",
+            "values": {
+              "Traverse Z71": "+"
+            }
+          },
+          {
+            "name": "Uch zonali harorat nazorati",
+            "values": {
+              "Traverse Z71": "+"
+            }
+          },
+          {
+            "name": "Panoramali lyuk",
+            "values": {
+              "Traverse Z71": "+"
+            }
+          },
+          {
+            "name": "Uchinchi qator o‘rindiqlarining mexanik yig‘ilishi",
+            "values": {
+              "Traverse Z71": "+"
+            }
+          },
+          {
+            "name": "Salonga kalitsiz kirish",
+            "values": {
+              "Traverse Z71": "+"
+            }
+          },
+          {
+            "name": "Old markaziy qo'l osti suyanchig'i",
+            "values": {
+              "Traverse Z71": "+"
+            }
+          },
+          {
+            "name": "Perforatsiyalangan charm o'rindiqlar",
+            "values": {
+              "Traverse Z71": "+"
+            }
+          },
+          {
+            "name": "220 V rozetka",
+            "values": {
+              "Traverse Z71": "+"
+            }
+          },
+          {
+            "name": "Haydovchi o'rindig'i uchun elektron sozlanishli bel suyanchig'i",
+            "values": {
+              "Traverse Z71": "+"
+            }
+          },
+          {
+            "name": "Isitiladigan old o'rindiqlar",
+            "values": {
+              "Traverse Z71": "+"
+            }
+          },
+          {
+            "name": "Moslashuvchan kruiz nazorati",
+            "values": {
+              "Traverse Z71": "+"
+            }
+          },
+          {
+            "name": "8 yo'nalishda elektr sozlanishli haydovchi o'rindig'i",
+            "values": {
+              "Traverse Z71": "+"
+            }
+          },
+          {
+            "name": "Dvigatelni kalitsiz ishga tushirish",
+            "values": {
+              "Traverse Z71": "+"
+            }
+          },
+          {
+            "name": "Interyerning charm qismi",
+            "values": {
+              "Traverse Z71": "+"
+            }
+          }
+        ]
+      },
+      {
+        "category": "MULTIMEDIA",
+        "specs": [
+          {
+            "name": "Bluetooth",
+            "values": {
+              "Traverse Z71": "+"
+            }
+          },
+          {
+            "name": "Qurilmalar paneli rangli ekrani 11 dyuym",
+            "values": {
+              "Traverse Z71": "+"
+            }
+          },
+          {
+            "name": "Apple Car Play/ Android Auto",
+            "values": {
+              "Traverse Z71": "+"
+            }
+          },
+          {
+            "name": "Rul audio boshqaruvlari",
+            "values": {
+              "Traverse Z71": "+"
+            }
+          },
+          {
+            "name": "Rangli audio tizim ekrani 17,7 dyuym",
+            "values": {
+              "Traverse Z71": "+"
+            }
+          }
+        ]
+      },
+      {
+        "category": "EKSTERYER",
+        "specs": [
+          {
+            "name": "Orqa LED chiroqlar",
+            "values": {
+              "Traverse Z71": "+"
+            }
+          },
+          {
+            "name": "Kunduzgi LED chiroqlar",
+            "values": {
+              "Traverse Z71": "+"
+            }
+          },
+          {
+            "name": "LED faralar",
+            "values": {
+              "Traverse Z71": "+"
+            }
+          },
+          {
+            "name": "Yukxona eshigini elektron va intellektual ochish",
+            "values": {
+              "Traverse Z71": "+"
+            }
+          },
+          {
+            "name": "18 dyumli g'ildirak disklari",
+            "values": {
+              "Traverse Z71": "+"
+            }
+          },
+          {
+            "name": "Qoraytirilgan orqa oynalar",
+            "values": {
+              "Traverse Z71": "+"
+            }
+          },
+          {
+            "name": "Qizdirish funksiyasiga ega, elektr orqali yig'iladigan va burilish chiroqlari o'rnatilgan orqani ko'rish oynalari",
+            "values": {
+              "Traverse Z71": "+"
+            }
+          },
+          {
+            "name": "Reylinglar",
+            "values": {
+              "Traverse Z71": "+"
+            }
+          },
+          {
+            "name": "Kuchli yoritgichli faralarni intellektual boshqarish",
+            "values": {
+              "Traverse Z71": "+"
+            }
+          }
+        ]
+      },
+      {
+        "category": "Funksionallik",
+        "specs": [
+          {
+            "name": "Yo'lovchi o'rindiqlarini mexanik 4 tomonlama sozlash",
+            "values": {
+              "Traverse Z71": "+"
+            }
+          },
+          {
+            "name": "Haydash rejimi tugmasi",
+            "values": {
+              "Traverse Z71": "+"
+            }
+          },
+          {
+            "name": "Stop/Start tizimi (o'chirish funksiyasi bilan)",
+            "values": {
+              "Traverse Z71": "+"
+            }
+          }
+        ]
+      }
+    ],
+    "highlights_list": []
+  },
+  "exterior": {
+    "title": "Chevrolet Traverse Z71",
+    "intro": "",
+    "features": [
+      {
+        "title": "Har qanday vazifa uchun moslashuvchanlik va kenglik",
+        "description": "60/40 nisbatda bo‘linadigan orqa suyanchig‘iga ega keng uchinchi qator yo‘lovchilar va yuklarni joylashtirishda zarur moslashuvchanlikni ta’minlaydi.",
+        "image": {
+          "original_url": "https://chevrolet.uz/assets/images/z71/interior/interior3.png",
+          "local_path": "assets/images/traverse-z71/exterior/exterior-1-har-qanday-vazifa-uchun-m-3ad58a.png"
+        }
+      }
+    ],
+    "images": [
+      {
+        "original_url": "https://chevrolet.uz/assets/images/z71/main.png",
+        "local_path": "assets/images/traverse-z71/exterior/exterior-extra-1-1d518a.png"
+      }
+    ]
+  },
+  "interior": {
+    "title": "Chevrolet Traverse Z71",
+    "intro": "",
+    "features": [
+      {
+        "title": "Har qanday maqsadlar uchun kenglik",
+        "description": "Traverse yetti nafargacha yo‘lovchi uchun o‘rindiqlarni taklif etadi. Bundan tashqari, avtomobil sinfidagi eng katta maksimal yukxona hajmlaridan biriga ega — 2 763 litr.",
+        "image": {
+          "original_url": "https://chevrolet.uz/assets/images/z71/interior/interior1.png",
+          "local_path": "assets/images/traverse-z71/interior/interior-1-har-qanday-maqsadlar-uchu-111717.png"
+        }
+      },
+      {
+        "title": "Beskontakt ochilish",
+        "description": "AutoSense innovatsion elektr yuritmali yukxona eshigi tizimi sizning yaqinlashganingizni aniqlaydi va kalitni chiqarish yoki datchiklarni qidirishga hojat qoldirmasdan eshikni ochadi.",
+        "image": {
+          "original_url": "https://chevrolet.uz/assets/images/z71/interior/interior2.png",
+          "local_path": "assets/images/traverse-z71/interior/interior-2-beskontakt-ochilish-2f5f2c.png"
+        }
+      }
+    ],
+    "images": [
+      {
+        "original_url": "https://chevrolet.uz/assets/images/z71/traverse-1.jpg",
+        "local_path": "assets/images/traverse-z71/interior/interior-extra-1-8f4510.jpg"
+      }
+    ]
+  },
+  "gallery": [
+    {
+      "original_url": "https://chevrolet.uz/assets/images/z71/exterior-main.png",
+      "local_path": "assets/images/traverse-z71/gallery/gallery-01-d46f34.png"
+    },
+    {
+      "original_url": "https://chevrolet.uz/assets/images/z71/main.png",
+      "local_path": "assets/images/traverse-z71/gallery/gallery-02-1d518a.png"
+    },
+    {
+      "original_url": "https://chevrolet.uz/assets/images/z71/main-last.png",
+      "local_path": "assets/images/traverse-z71/gallery/gallery-03-3b86d9.png"
+    },
+    {
+      "original_url": "https://chevrolet.uz/assets/images/z71/traverse-1.jpg",
+      "local_path": "assets/images/traverse-z71/gallery/gallery-04-8f4510.jpg"
+    },
+    {
+      "original_url": "https://chevrolet.uz/assets/images/z71/colors/24CHTE_Ext_Global_Beltline_01_MBC_1LC56_2Z7_LHD_G1W.png",
+      "local_path": "assets/images/traverse-z71/gallery/gallery-05-acc942.png"
+    }
+  ],
+  "brochure_url": "https://chevrolet.uz/storage/images/price_catalog_uz/18/y5uwhZ2Ut13ZrM7kQNTJDwX8d1wiYOFZ2ho5mK4Q.pdf",
+  "scraped_at": "2026-12-02T09:49:18.305088+00:00"
+}

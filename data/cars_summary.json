@@ -1,0 +1,379 @@
+{
+  "source": "https://chevrolet.uz",
+  "generated_at": "2026-12-02T09:49:23.573523+00:00",
+  "total_cars": 12,
+  "cars": [
+    {
+      "slug": "tracker",
+      "name": "Chevrolet Tracker",
+      "category": "SUV",
+      "source_url": "https://chevrolet.uz/tracker",
+      "starting_price": "198 451 360 so‘mdan",
+      "key_specs": [
+        {
+          "label": "Boshlanish narxi",
+          "value": "198 451 360 so‘mdan"
+        },
+        {
+          "label": "Dvigatel",
+          "value": "1.2L Turbo"
+        },
+        {
+          "label": "Maksimal quvvat",
+          "value": "132 ot kuchi"
+        },
+        {
+          "label": "Uzatmalar qutisi",
+          "value": "6AT"
+        }
+      ],
+      "thumbnail": {
+        "original_url": "https://chevrolet.uz/assets/images/tracker/colors/07.png",
+        "local_path": "assets/images/tracker/colors/summit-white-6eb137.png"
+      },
+      "colors_count": 6,
+      "trims_count": 4
+    },
+    {
+      "slug": "captiva",
+      "name": "Chevrolet Captiva",
+      "category": "SUV",
+      "source_url": "https://chevrolet.uz/captiva",
+      "starting_price": "264 900 000 so‘mdan",
+      "key_specs": [
+        {
+          "label": "Boshlanish narxi",
+          "value": "264 900 000 so‘mdan"
+        },
+        {
+          "label": "Dvigatel",
+          "value": "1.5L Turbo"
+        },
+        {
+          "label": "Maksimal quvvat",
+          "value": "149 ot kuchi"
+        },
+        {
+          "label": "Uzatmalar qutisi",
+          "value": "CVT Variator"
+        }
+      ],
+      "thumbnail": {
+        "original_url": "https://chevrolet.uz/assets/images/captiva/colors/77U.png",
+        "local_path": "assets/images/captiva/colors/aurora-silver-d03b8c.png"
+      },
+      "colors_count": 4,
+      "trims_count": 3
+    },
+    {
+      "slug": "equinox-phev-activ",
+      "name": "CHEVROLET EQUINOX PHEV ACTIV",
+      "category": "SUV",
+      "source_url": "https://chevrolet.uz/equinox-phev-activ",
+      "starting_price": "",
+      "key_specs": [
+        {
+          "label": "Kuch qurilmasi turi",
+          "value": "Plug-in gibrid PHEV"
+        },
+        {
+          "label": "Maksimal quvvat",
+          "value": "369 ot kuchi"
+        },
+        {
+          "label": "Elektr quvvatida yurish zaxirasi",
+          "value": "120 km gacha*"
+        },
+        {
+          "label": "Umumiy yurish zaxirasi",
+          "value": "1 000 km dan ortiq*"
+        }
+      ],
+      "thumbnail": {
+        "original_url": "https://chevrolet.uz/assets/images/equinox_phev_activ/colors/GAZ.png",
+        "local_path": "assets/images/equinox-phev-activ/colors/gaz-141717.png"
+      },
+      "colors_count": 3,
+      "trims_count": 2
+    },
+    {
+      "slug": "traverse-z71",
+      "name": "chevrolet Traverse Z71",
+      "category": "SUV",
+      "source_url": "https://chevrolet.uz/traverse_z71",
+      "starting_price": "795 000 000 so‘mdan",
+      "key_specs": [
+        {
+          "label": "Boshlanish narxi",
+          "value": "795 000 000 so‘mdan"
+        },
+        {
+          "label": "Dvigatel",
+          "value": "2.5 L"
+        },
+        {
+          "label": "Maksimal quvvat",
+          "value": "328 ot kuchi"
+        },
+        {
+          "label": "Uzatmalar qutisi",
+          "value": "AT-8"
+        }
+      ],
+      "thumbnail": {
+        "original_url": "https://chevrolet.uz/assets/images/z71/colors/24CHTE_Ext_Global_Beltline_01_MBC_1LC56_2Z7_LHD_G1W.png",
+        "local_path": "assets/images/traverse-z71/colors/summit-white-acc942.png"
+      },
+      "colors_count": 6,
+      "trims_count": 1
+    },
+    {
+      "slug": "2025-tahoe",
+      "name": "Tahoe High Country",
+      "category": "SUV",
+      "source_url": "https://chevrolet.uz/2025/tahoe",
+      "starting_price": "1 464 500 000 so‘mdan",
+      "key_specs": [
+        {
+          "label": "Boshlanish narxi",
+          "value": "1 464 500 000 so‘mdan"
+        },
+        {
+          "label": "Dvigatel",
+          "value": "6.2 L"
+        },
+        {
+          "label": "Maksimal quvvat",
+          "value": "420 ot kuchi"
+        },
+        {
+          "label": "Uzatmalar qutisi",
+          "value": "10-AT"
+        }
+      ],
+      "thumbnail": {
+        "original_url": "https://chevrolet.uz/assets/images/new-car/colors/1.png",
+        "local_path": "assets/images/2025-tahoe/colors/iridescent-pearl-tricoat-86c9a8.png"
+      },
+      "colors_count": 6,
+      "trims_count": 1
+    },
+    {
+      "slug": "2026-suburban",
+      "name": "Suburban High Country",
+      "category": "SUV",
+      "source_url": "https://chevrolet.uz/2026/suburban",
+      "starting_price": "1 485 100 000 so‘mdan",
+      "key_specs": [
+        {
+          "label": "Boshlanish narxi",
+          "value": "1 485 100 000 so‘mdan"
+        },
+        {
+          "label": "Dvigatel",
+          "value": "6.2 L"
+        },
+        {
+          "label": "Maksimal quvvat",
+          "value": "420 ot kuchi"
+        },
+        {
+          "label": "Uzatmalar qutisi",
+          "value": "10-AT"
+        }
+      ],
+      "thumbnail": {
+        "original_url": "https://chevrolet.uz/assets/images/suburban/colors/G1W.png",
+        "local_path": "assets/images/2026-suburban/colors/iridescent-pearl-tricoat-3b4c21.png"
+      },
+      "colors_count": 6,
+      "trims_count": 1
+    },
+    {
+      "slug": "onix",
+      "name": "Chevrolet Onix",
+      "category": "CARS-SEDAN",
+      "source_url": "https://chevrolet.uz/onix",
+      "starting_price": "164 750 000 so‘mdan",
+      "key_specs": [
+        {
+          "label": "Boshlanish narxi",
+          "value": "164 750 000 so‘mdan"
+        },
+        {
+          "label": "Dvigatel",
+          "value": "1.2 / 1.2 Turbo"
+        },
+        {
+          "label": "Maksimal quvvat",
+          "value": "90/132 ot kuchi"
+        },
+        {
+          "label": "Uzatmalar qutisi",
+          "value": "5MT / 6AT"
+        }
+      ],
+      "thumbnail": {
+        "original_url": "https://chevrolet.uz/assets/images/onix/colors/01/1.png",
+        "local_path": "assets/images/onix/colors/switchblade-silver-8fa14c.png"
+      },
+      "colors_count": 6,
+      "trims_count": 4
+    },
+    {
+      "slug": "new-cobalt",
+      "name": "Chevrolet Cobalt",
+      "category": "CARS-SEDAN",
+      "source_url": "https://chevrolet.uz/new/cobalt",
+      "starting_price": "146 100 000 so‘mdan",
+      "key_specs": [
+        {
+          "label": "Boshlanish narxi",
+          "value": "146 100 000 so‘mdan"
+        },
+        {
+          "label": "Dvigatel",
+          "value": "1.5 L"
+        },
+        {
+          "label": "Maksimal quvvat",
+          "value": "106 ot kuchi"
+        },
+        {
+          "label": "Uzatmalar qutisi",
+          "value": "5MT / 6AT"
+        }
+      ],
+      "thumbnail": {
+        "original_url": "https://chevrolet.uz/assets/images/cobalt2025/colors/1-1.png",
+        "local_path": "assets/images/new-cobalt/colors/summit-white-gaz-3292fc.png"
+      },
+      "colors_count": 12,
+      "trims_count": 2
+    },
+    {
+      "slug": "labo",
+      "name": "chevrolet labo",
+      "category": "LCV",
+      "source_url": "https://chevrolet.uz/labo",
+      "starting_price": "93 771 000 so‘mdan",
+      "key_specs": [
+        {
+          "label": "Boshlanish narxi",
+          "value": "93 771 000 so‘mdan"
+        },
+        {
+          "label": "Dvigatel",
+          "value": "0.8 L"
+        },
+        {
+          "label": "Maksimal quvvat",
+          "value": "38 ot kuchi"
+        },
+        {
+          "label": "Uzatmalar qutisi",
+          "value": "5MT"
+        }
+      ],
+      "thumbnail": {
+        "original_url": "https://chevrolet.uz/assets/images/labo/colors/01.png",
+        "local_path": "assets/images/labo/colors/white-228a6a.png"
+      },
+      "colors_count": 6,
+      "trims_count": 2
+    },
+    {
+      "slug": "damas",
+      "name": "Chevrolet Damas",
+      "category": "LCV",
+      "source_url": "https://chevrolet.uz/damas",
+      "starting_price": "78 156 000 so‘mdan",
+      "key_specs": [
+        {
+          "label": "Boshlanish narxi",
+          "value": "78 156 000 so‘mdan"
+        },
+        {
+          "label": "Dvigatel",
+          "value": "0.8 L"
+        },
+        {
+          "label": "Maksimal quvvat",
+          "value": "38 ot kuchi"
+        },
+        {
+          "label": "Uzatmalar qutisi",
+          "value": "5MT"
+        }
+      ],
+      "thumbnail": {
+        "original_url": "https://chevrolet.uz/assets/images/damas/colours/01.png",
+        "local_path": "assets/images/damas/colors/summit-white-901c40.png"
+      },
+      "colors_count": 2,
+      "trims_count": 4
+    },
+    {
+      "slug": "damas-max-move",
+      "name": "chevrolet damas move max",
+      "category": "LCV",
+      "source_url": "https://chevrolet.uz/damas-max-move",
+      "starting_price": "134 439 000 so‘mdan",
+      "key_specs": [
+        {
+          "label": "Boshlanish narxi",
+          "value": "134 439 000 so‘mdan"
+        },
+        {
+          "label": "Dvigatel",
+          "value": "1.2/1.5 L"
+        },
+        {
+          "label": "Maksimal quvvat",
+          "value": "81/103 ot kuchi"
+        },
+        {
+          "label": "Uzatmalar qutisi",
+          "value": "MT-5/MT-6"
+        }
+      ],
+      "thumbnail": {
+        "original_url": "https://chevrolet.uz/assets/images/damas-2/color/20CHN457000.png",
+        "local_path": "assets/images/damas-max-move/colors/crystal-yellow-e913e0.png"
+      },
+      "colors_count": 6,
+      "trims_count": 6
+    },
+    {
+      "slug": "tahoe",
+      "name": "chevrolet Tahoe RST",
+      "category": "SUV",
+      "source_url": "https://chevrolet.uz/tahoe",
+      "starting_price": "1 109 274 880 so‘mdan",
+      "key_specs": [
+        {
+          "label": "Boshlanish narxi",
+          "value": "1 109 274 880 so‘mdan"
+        },
+        {
+          "label": "Dvigatel",
+          "value": "5.3 L"
+        },
+        {
+          "label": "Maksimal quvvat",
+          "value": "343 ot kuchi"
+        },
+        {
+          "label": "Uzatmalar qutisi",
+          "value": "10-AT"
+        }
+      ],
+      "thumbnail": {
+        "original_url": "https://chevrolet.uz/assets/images/tahoe/colors/02.png",
+        "local_path": "assets/images/tahoe/colors/black-matt-0ef199.png"
+      },
+      "colors_count": 1,
+      "trims_count": 1
+    }
+  ]
+}

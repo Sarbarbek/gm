@@ -1,0 +1,643 @@
+{
+  "slug": "equinox-phev-activ",
+  "name": "CHEVROLET EQUINOX PHEV ACTIV",
+  "category": "SUV",
+  "source_url": "https://chevrolet.uz/equinox-phev-activ",
+  "page_title": "CHEVROLET EQUINOX PHEV ACTIV - Elektr xarakter. Cheksiz erkinlik.",
+  "meta_description": "Chevrolet в Узбекистане сочетает американские инновации с узбекским колоритом, предлагая от экономных городских авто до мощных внедорожников. С передовыми технологиями и современным дизайном, Chevrolet стремится удовлетворять местные потребности, ведя к новым горизонтам.",
+  "key_specs": {
+    "starting_price": "",
+    "items": [
+      {
+        "label": "Kuch qurilmasi turi",
+        "value": "Plug-in gibrid PHEV"
+      },
+      {
+        "label": "Maksimal quvvat",
+        "value": "369 ot kuchi"
+      },
+      {
+        "label": "Elektr quvvatida yurish zaxirasi",
+        "value": "120 km gacha*"
+      },
+      {
+        "label": "Umumiy yurish zaxirasi",
+        "value": "1 000 km dan ortiq*"
+      }
+    ]
+  },
+  "hero": {
+    "heading": "CHEVROLET EQUINOX PHEV ACTIV",
+    "banner_heading": "CHEVROLET EQUINOX PHEV ACTIV",
+    "desktop_image": {
+      "original_url": "https://chevrolet.uz/assets/images/equinox_phev_activ/hero.jpg",
+      "local_path": "assets/images/equinox-phev-activ/hero/hero-desktop-170aea.jpg"
+    },
+    "mobile_image": {
+      "original_url": "https://chevrolet.uz/assets/images/equinox_phev_activ/hero.jpg",
+      "local_path": "assets/images/equinox-phev-activ/hero/hero-mobile-170aea.jpg"
+    }
+  },
+  "colors": [
+    {
+      "name": "GAZ",
+      "hex": "#FFFFFF",
+      "image": {
+        "original_url": "https://chevrolet.uz/assets/images/equinox_phev_activ/colors/GAZ.png",
+        "local_path": "assets/images/equinox-phev-activ/colors/gaz-141717.png"
+      }
+    },
+    {
+      "name": "GB8",
+      "hex": "#0E0E10",
+      "image": {
+        "original_url": "https://chevrolet.uz/assets/images/equinox_phev_activ/colors/GB8.png",
+        "local_path": "assets/images/equinox-phev-activ/colors/gb8-411c03.png"
+      }
+    },
+    {
+      "name": "GXD",
+      "hex": "#A6ABB0",
+      "image": {
+        "original_url": "https://chevrolet.uz/assets/images/equinox_phev_activ/colors/GXD.png",
+        "local_path": "assets/images/equinox-phev-activ/colors/gxd-fb268f.png"
+      }
+    }
+  ],
+  "trims": [
+    {
+      "name": "EQUINOX PHEV ACTIV 80KM",
+      "price": "463 500 000 so‘m",
+      "old_price": null,
+      "highlights": [
+        "Uzoqni yoritish chiroqlarini avtomatik boshqarish tizimi",
+        "Shinalardagi bosimni monitoring qilish tizimi",
+        "G'ildirak disklari o'lchami (R19)",
+        "O'rindiqlarning sun'iy zamsha qoplamasi",
+        "Apple CarPlay bilan simsiz ulanish",
+        "AEB – avtomatik favqulodda tormozlash tizimi",
+        "Old yon xavfsizlik yostiqchalari",
+        "Ko'r nuqta monitoringi",
+        "Old eshik oynalarini bir tegish orqali avtomatik ko'tarish va tushirish",
+        "Rul kolonkasini balandligi va bo'ylama holati bo'yicha sozlash",
+        "Qurilmalar panelining rangli displeyi (11 dyuym)",
+        "SCA — yon to'qnashuvlarning oldini olish tizimi"
+      ],
+      "image": {
+        "original_url": "https://chevrolet.uz/storage/images/position/image/92/3JMiVxYiuzMawg7PcdDLHBEn729TAxwgzE5AhMDw.png",
+        "local_path": "assets/images/equinox-phev-activ/trims/1-equinox-phev-activ-80km-a795e4.png"
+      }
+    },
+    {
+      "name": "EQUINOX PHEV ACTIV 120KM",
+      "price": "478 500 000 so‘m",
+      "old_price": null,
+      "highlights": [
+        "Orqa tumanga qarshi chiroqlar",
+        "Tebranish orqali xavf haqida ogohlantirish funksiyasiga ega haydovchi o'rindig'i",
+        "Old va orqa tomondagi piyodalarni aniqlash tizimi",
+        "Kuchaytirgichli audiotizim (7)",
+        "Shinalardagi bosimni monitoring qilish tizimi",
+        "Multimedia tizimining rangli sensorli displeyi (11 dyuym)",
+        "LCA — avtomobilni harakatlanish bo'lagida ushlab turish tizimi",
+        "O'rindiqlarning sun'iy zamsha qoplamasi",
+        "Uzoqni yoritish chiroqlarini avtomatik boshqarish tizimi",
+        "Rul g'ildiragining charm qoplamasi",
+        "Old to'xtash datchiklari",
+        "Old va orqa uch nuqtali xavfsizlik kamarlari"
+      ],
+      "image": {
+        "original_url": "https://chevrolet.uz/storage/images/position/image/93/dxH1SYGBoh8ymHmWSfd0jiEoggf5R2OjFqRdoQi2.png",
+        "local_path": "assets/images/equinox-phev-activ/trims/2-equinox-phev-activ-120km-a7871f.png"
+      }
+    }
+  ],
+  "specifications": {
+    "trims": [
+      "EQUINOX PHEV ACTIV 80KM",
+      "EQUINOX PHEV ACTIV 120KM"
+    ],
+    "trim_prices": {
+      "EQUINOX PHEV ACTIV 80KM": "463 500 000 so‘m",
+      "EQUINOX PHEV ACTIV 120KM": "478 500 000 so‘m"
+    },
+    "categories": [
+      {
+        "category": "XAVFSIZLIK",
+        "specs": [
+          {
+            "name": "EBD – tormoz kuchlarini elektron taqsimlash tizimi",
+            "values": {
+              "EQUINOX PHEV ACTIV 80KM": "+",
+              "EQUINOX PHEV ACTIV 120KM": "+"
+            }
+          },
+          {
+            "name": "Old va orqa tomondagi piyodalarni aniqlash tizimi",
+            "values": {
+              "EQUINOX PHEV ACTIV 80KM": "+",
+              "EQUINOX PHEV ACTIV 120KM": "+"
+            }
+          },
+          {
+            "name": "HSA – qiyalikda harakatni boshlashga yordam berish tizimi",
+            "values": {
+              "EQUINOX PHEV ACTIV 80KM": "+",
+              "EQUINOX PHEV ACTIV 120KM": "+"
+            }
+          },
+          {
+            "name": "Yorug'lik sensori",
+            "values": {
+              "EQUINOX PHEV ACTIV 80KM": "+",
+              "EQUINOX PHEV ACTIV 120KM": "+"
+            }
+          },
+          {
+            "name": "ABS – g'ildiraklarning bloklanishiga qarshi tormoz tizimi",
+            "values": {
+              "EQUINOX PHEV ACTIV 80KM": "+",
+              "EQUINOX PHEV ACTIV 120KM": "+"
+            }
+          },
+          {
+            "name": "Yomg'ir sensori",
+            "values": {
+              "EQUINOX PHEV ACTIV 80KM": "+",
+              "EQUINOX PHEV ACTIV 120KM": "+"
+            }
+          },
+          {
+            "name": "ESC – elektron barqarorlikni nazorat qilish tizimi",
+            "values": {
+              "EQUINOX PHEV ACTIV 80KM": "+",
+              "EQUINOX PHEV ACTIV 120KM": "+"
+            }
+          },
+          {
+            "name": "Chorrahada harakatlanishga yordam berish, xavfni aniqlash va avtomatik tormozlash tizimi",
+            "values": {
+              "EQUINOX PHEV ACTIV 80KM": "+",
+              "EQUINOX PHEV ACTIV 120KM": "+"
+            }
+          },
+          {
+            "name": "360° HD aylana ko'rish kamerasi",
+            "values": {
+              "EQUINOX PHEV ACTIV 80KM": "+",
+              "EQUINOX PHEV ACTIV 120KM": "+"
+            }
+          },
+          {
+            "name": "Ko'r nuqta monitoringi",
+            "values": {
+              "EQUINOX PHEV ACTIV 80KM": "+",
+              "EQUINOX PHEV ACTIV 120KM": "+"
+            }
+          },
+          {
+            "name": "Tebranish orqali xavf haqida ogohlantirish funksiyasiga ega haydovchi o'rindig'i",
+            "values": {
+              "EQUINOX PHEV ACTIV 80KM": "+",
+              "EQUINOX PHEV ACTIV 120KM": "+"
+            }
+          },
+          {
+            "name": "Orqa to'xtash sensorlari",
+            "values": {
+              "EQUINOX PHEV ACTIV 80KM": "+",
+              "EQUINOX PHEV ACTIV 120KM": "+"
+            }
+          },
+          {
+            "name": "FCA – old tomondan to'qnashuv haqida ogohlantirish tizimi",
+            "values": {
+              "EQUINOX PHEV ACTIV 80KM": "+",
+              "EQUINOX PHEV ACTIV 120KM": "+"
+            }
+          },
+          {
+            "name": "LCA — avtomobilni harakatlanish bo'lagida ushlab turish tizimi",
+            "values": {
+              "EQUINOX PHEV ACTIV 80KM": "+",
+              "EQUINOX PHEV ACTIV 120KM": "+"
+            }
+          },
+          {
+            "name": "Bolalar o'rindig'i uchun ISOFIX mahkamlagichlari",
+            "values": {
+              "EQUINOX PHEV ACTIV 80KM": "+",
+              "EQUINOX PHEV ACTIV 120KM": "+"
+            }
+          },
+          {
+            "name": "Shinalardagi bosimni monitoring qilish tizimi",
+            "values": {
+              "EQUINOX PHEV ACTIV 80KM": "+",
+              "EQUINOX PHEV ACTIV 120KM": "+"
+            }
+          },
+          {
+            "name": "TSR — yo'l belgilarini tanish tizimi",
+            "values": {
+              "EQUINOX PHEV ACTIV 80KM": "+",
+              "EQUINOX PHEV ACTIV 120KM": "+"
+            }
+          },
+          {
+            "name": "Old xavfsizlik yostiqchalari",
+            "values": {
+              "EQUINOX PHEV ACTIV 80KM": "+",
+              "EQUINOX PHEV ACTIV 120KM": "+"
+            }
+          },
+          {
+            "name": "HDA – qiyalikdan tushishda yordam berish tizimi",
+            "values": {
+              "EQUINOX PHEV ACTIV 80KM": "+",
+              "EQUINOX PHEV ACTIV 120KM": "+"
+            }
+          },
+          {
+            "name": "Old to'xtash datchiklari",
+            "values": {
+              "EQUINOX PHEV ACTIV 80KM": "+",
+              "EQUINOX PHEV ACTIV 120KM": "+"
+            }
+          },
+          {
+            "name": "TCS – sirpanishga qarshi tizim",
+            "values": {
+              "EQUINOX PHEV ACTIV 80KM": "+",
+              "EQUINOX PHEV ACTIV 120KM": "+"
+            }
+          },
+          {
+            "name": "Old va orqa uch nuqtali xavfsizlik kamarlari",
+            "values": {
+              "EQUINOX PHEV ACTIV 80KM": "+",
+              "EQUINOX PHEV ACTIV 120KM": "+"
+            }
+          },
+          {
+            "name": "Stop & Go funksiyasiga ega adaptiv kruiz-kontrol",
+            "values": {
+              "EQUINOX PHEV ACTIV 80KM": "+",
+              "EQUINOX PHEV ACTIV 120KM": "+"
+            }
+          },
+          {
+            "name": "Auto Hold funksiyasiga ega elektron to'xtab turish tormozi",
+            "values": {
+              "EQUINOX PHEV ACTIV 80KM": "+",
+              "EQUINOX PHEV ACTIV 120KM": "+"
+            }
+          },
+          {
+            "name": "AEB – avtomatik favqulodda tormozlash tizimi",
+            "values": {
+              "EQUINOX PHEV ACTIV 80KM": "+",
+              "EQUINOX PHEV ACTIV 120KM": "+"
+            }
+          },
+          {
+            "name": "SCA — yon to'qnashuvlarning oldini olish tizimi",
+            "values": {
+              "EQUINOX PHEV ACTIV 80KM": "+",
+              "EQUINOX PHEV ACTIV 120KM": "+"
+            }
+          },
+          {
+            "name": "Old yon xavfsizlik yostiqchalari",
+            "values": {
+              "EQUINOX PHEV ACTIV 80KM": "+",
+              "EQUINOX PHEV ACTIV 120KM": "+"
+            }
+          },
+          {
+            "name": "Yon xavfsizlik pardalari",
+            "values": {
+              "EQUINOX PHEV ACTIV 80KM": "+",
+              "EQUINOX PHEV ACTIV 120KM": "+"
+            }
+          },
+          {
+            "name": "Yarim avtomatik to'xtash",
+            "values": {
+              "EQUINOX PHEV ACTIV 80KM": "+",
+              "EQUINOX PHEV ACTIV 120KM": "+"
+            }
+          }
+        ]
+      },
+      {
+        "category": "QULAYLIK",
+        "specs": [
+          {
+            "name": "Avtomobil salonidagi namlik datchigi",
+            "values": {
+              "EQUINOX PHEV ACTIV 80KM": "+",
+              "EQUINOX PHEV ACTIV 120KM": "+"
+            }
+          },
+          {
+            "name": "Isitiladigan old o'rindiqlar",
+            "values": {
+              "EQUINOX PHEV ACTIV 80KM": "+",
+              "EQUINOX PHEV ACTIV 120KM": "+"
+            }
+          },
+          {
+            "name": "Avtomatik iqlim nazorati",
+            "values": {
+              "EQUINOX PHEV ACTIV 80KM": "+",
+              "EQUINOX PHEV ACTIV 120KM": "+"
+            }
+          },
+          {
+            "name": "Rul g'ildiragining charm qoplamasi",
+            "values": {
+              "EQUINOX PHEV ACTIV 80KM": "+",
+              "EQUINOX PHEV ACTIV 120KM": "+"
+            }
+          },
+          {
+            "name": "Panoramali lyuk",
+            "values": {
+              "EQUINOX PHEV ACTIV 80KM": "+",
+              "EQUINOX PHEV ACTIV 120KM": "+"
+            }
+          },
+          {
+            "name": "Mobil telefonlar uchun simsiz quvvatlash moslamasi",
+            "values": {
+              "EQUINOX PHEV ACTIV 80KM": "+",
+              "EQUINOX PHEV ACTIV 120KM": "+"
+            }
+          },
+          {
+            "name": "Markaziy konsoldagi old tirsakqo'ygich",
+            "values": {
+              "EQUINOX PHEV ACTIV 80KM": "+",
+              "EQUINOX PHEV ACTIV 120KM": "+"
+            }
+          },
+          {
+            "name": "Old o'rindiq ventilyatsiyasi",
+            "values": {
+              "EQUINOX PHEV ACTIV 80KM": "+",
+              "EQUINOX PHEV ACTIV 120KM": "+"
+            }
+          },
+          {
+            "name": "Haydovchi o'rindig'i va tashqi ko'zgular holati xotirasi",
+            "values": {
+              "EQUINOX PHEV ACTIV 80KM": "+",
+              "EQUINOX PHEV ACTIV 120KM": "+"
+            }
+          },
+          {
+            "name": "Old o'rindiqlarni sakkiz yo'nalishda elektr sozlash",
+            "values": {
+              "EQUINOX PHEV ACTIV 80KM": "+",
+              "EQUINOX PHEV ACTIV 120KM": "+"
+            }
+          },
+          {
+            "name": "Old eshik oynalarini bir tegish orqali avtomatik ko'tarish va tushirish",
+            "values": {
+              "EQUINOX PHEV ACTIV 80KM": "+",
+              "EQUINOX PHEV ACTIV 120KM": "+"
+            }
+          },
+          {
+            "name": "Rul kolonkasini balandligi va bo'ylama holati bo'yicha sozlash",
+            "values": {
+              "EQUINOX PHEV ACTIV 80KM": "+",
+              "EQUINOX PHEV ACTIV 120KM": "+"
+            }
+          },
+          {
+            "name": "O'rindiqlarning sun'iy zamsha qoplamasi",
+            "values": {
+              "EQUINOX PHEV ACTIV 80KM": "+",
+              "EQUINOX PHEV ACTIV 120KM": "+"
+            }
+          },
+          {
+            "name": "Orqa qo'l osti suyanchig'i",
+            "values": {
+              "EQUINOX PHEV ACTIV 80KM": "+",
+              "EQUINOX PHEV ACTIV 120KM": "+"
+            }
+          },
+          {
+            "name": "Old o'rindiqlarning bel tayanchini 4 yo'nalishda elektr sozlash",
+            "values": {
+              "EQUINOX PHEV ACTIV 80KM": "+",
+              "EQUINOX PHEV ACTIV 120KM": "+"
+            }
+          }
+        ]
+      },
+      {
+        "category": "MULTIMEDIA",
+        "specs": [
+          {
+            "name": "Multimedia tizimining rangli sensorli displeyi (11 dyuym)",
+            "values": {
+              "EQUINOX PHEV ACTIV 80KM": "+",
+              "EQUINOX PHEV ACTIV 120KM": "+"
+            }
+          },
+          {
+            "name": "Qurilmalar panelining rangli displeyi (11 dyuym)",
+            "values": {
+              "EQUINOX PHEV ACTIV 80KM": "+",
+              "EQUINOX PHEV ACTIV 120KM": "+"
+            }
+          },
+          {
+            "name": "Old va orqa qismda joylashgan 4 ta USB-A va USB-C porti",
+            "values": {
+              "EQUINOX PHEV ACTIV 80KM": "+",
+              "EQUINOX PHEV ACTIV 120KM": "+"
+            }
+          },
+          {
+            "name": "Apple CarPlay bilan simsiz ulanish",
+            "values": {
+              "EQUINOX PHEV ACTIV 80KM": "+",
+              "EQUINOX PHEV ACTIV 120KM": "+"
+            }
+          },
+          {
+            "name": "Kuchaytirgichli audiotizim (7)",
+            "values": {
+              "EQUINOX PHEV ACTIV 80KM": "+",
+              "EQUINOX PHEV ACTIV 120KM": "+"
+            }
+          }
+        ]
+      },
+      {
+        "category": "EKSTERYER",
+        "specs": [
+          {
+            "name": "Shinalarni ta'mirlash to'plami",
+            "values": {
+              "EQUINOX PHEV ACTIV 80KM": "+",
+              "EQUINOX PHEV ACTIV 120KM": "+"
+            }
+          },
+          {
+            "name": "Orqa tumanga qarshi chiroqlar",
+            "values": {
+              "EQUINOX PHEV ACTIV 80KM": "+",
+              "EQUINOX PHEV ACTIV 120KM": "+"
+            }
+          },
+          {
+            "name": "Uzoqni yoritish chiroqlarini avtomatik boshqarish tizimi",
+            "values": {
+              "EQUINOX PHEV ACTIV 80KM": "+",
+              "EQUINOX PHEV ACTIV 120KM": "+"
+            }
+          },
+          {
+            "name": "G'ildirak disklari o'lchami (R19)",
+            "values": {
+              "EQUINOX PHEV ACTIV 80KM": "+",
+              "EQUINOX PHEV ACTIV 120KM": "+"
+            }
+          },
+          {
+            "name": "Orqa LED chiroqlar",
+            "values": {
+              "EQUINOX PHEV ACTIV 80KM": "+",
+              "EQUINOX PHEV ACTIV 120KM": "+"
+            }
+          },
+          {
+            "name": "LED faralar",
+            "values": {
+              "EQUINOX PHEV ACTIV 80KM": "+",
+              "EQUINOX PHEV ACTIV 120KM": "+"
+            }
+          },
+          {
+            "name": "Elektr sozlanadigan, isitiladigan va elektr buklanadigan tashqi ko'zgular",
+            "values": {
+              "EQUINOX PHEV ACTIV 80KM": "+",
+              "EQUINOX PHEV ACTIV 120KM": "+"
+            }
+          },
+          {
+            "name": "Elektr yuritmali va avtomatik ochiladigan yukxona eshigi",
+            "values": {
+              "EQUINOX PHEV ACTIV 80KM": "+",
+              "EQUINOX PHEV ACTIV 120KM": "+"
+            }
+          }
+        ]
+      }
+    ],
+    "highlights_list": []
+  },
+  "exterior": {
+    "title": "Exterior",
+    "intro": "",
+    "features": [
+      {
+        "title": "Amerika xarakterining yangicha talqini",
+        "description": "Chevrolet Equinox PHEV ACTIV Chevrolet SUV’lariga xos taniqli xarakter va brendning zamonaviy dizayn tilini o‘zida uyg‘unlashtiradi. 4 653 × 1 902 × 1 728 mm o‘lchamdagi keng kuzov, 2 730 mm g‘ildirak bazasi, bo‘rtma kapot, kuzov yon qismlaridagi ifodali chiziqlar va o‘ziga xos to‘rtburchak g‘ildirak arkalari ishonchli va dinamik qiyofani shakllantiradi.",
+        "image": {
+          "original_url": "https://chevrolet.uz/assets/images/equinox_phev_activ/exterior/ex-1.jpg",
+          "local_path": "assets/images/equinox-phev-activ/exterior/exterior-1-amerika-xarakterining-yan-fe3f3e.jpg"
+        }
+      },
+      {
+        "title": "Eksteryer",
+        "description": "ACTIV versiyasi model xarakterini o‘ziga xos shildiklar, 19 dyuymli yengil qotishmali disklar va 235/55 R19 o‘lchamdagi All-season shinalar bilan yanada ta’kidlaydi. LED optika, radiator panjarasining faol jalyuzilari va tomdagi reylinglar ifodali dizaynni kundalik yo‘nalishlar hamda shahar tashqarisidagi safarlar uchun amaliylik bilan uyg‘unlashtiradi.",
+        "image": {
+          "original_url": "https://chevrolet.uz/assets/images/equinox_phev_activ/exterior/ex-2.jpg",
+          "local_path": "assets/images/equinox-phev-activ/exterior/exterior-2-eksteryer-c5814b.jpg"
+        }
+      },
+      {
+        "title": "ACTIV detallari",
+        "description": "Ochish imkoniyatiga ega panoramali lyuk salonni yanada yorug‘ qiladi, ACTIV’ga xos elementlar esa Equinox tashqi ko‘rinishini yanada ifodali qiladi. Radiator panjarasining faol jalyuzilari aerodinamikani yaxshilashga yordam beradi, shu bilan birga avtomobil old qismining zamonaviy va yaxlit dizaynini saqlab qoladi.",
+        "image": {
+          "original_url": "https://chevrolet.uz/assets/images/equinox_phev_activ/exterior/ex-3.jpg",
+          "local_path": "assets/images/equinox-phev-activ/exterior/exterior-3-activ-detallari-c18b85.jpg"
+        }
+      }
+    ],
+    "images": [
+      {
+        "original_url": "https://chevrolet.uz/assets/images/equinox_phev_activ/main-event.jpg",
+        "local_path": "assets/images/equinox-phev-activ/exterior/exterior-extra-1-f6aa6f.jpg"
+      }
+    ]
+  },
+  "interior": {
+    "title": "Interior",
+    "intro": "",
+    "features": [
+      {
+        "title": "Har kun uchun raqamli salon",
+        "description": "Equinox PHEV ACTIV komplektatsiyaga qarab 17 yoki 24 kVt·soat sig‘imli litiy-temir-fosfat batareyasi bilan taklif etiladi. WLTC sikli bo‘yicha elektr quvvatida yurish zaxirasi Activ 80KM uchun 80 km gacha, Activ 120KM uchun esa 120 km gacha yetadi.",
+        "image": {
+          "original_url": "https://chevrolet.uz/assets/images/equinox_phev_activ/interior/int-2.jpg",
+          "local_path": "assets/images/equinox-phev-activ/interior/interior-1-har-kun-uchun-raqamli-sal-cd32d5.jpg"
+        }
+      },
+      {
+        "title": "Interyer",
+        "description": "ACTIV o‘rindiqlari eko-charm va sun’iy zamsh kombinatsiyasi bilan qoplangan bo‘lib, kontrastli ikki rangli choklar va kashtalar bilan to‘ldirilgan. Keng kuzov va ikkinchi qatordagi tekis pol yo‘lovchilar uchun ko‘proq joy yaratadi, 648 litr hajmdagi bagaj bo‘limi esa ikkinchi qator o‘rindiqlari yig‘ilganda 1 619 litrgacha kengayadi.",
+        "image": {
+          "original_url": "https://chevrolet.uz/assets/images/equinox_phev_activ/interior/int-1.jpg",
+          "local_path": "assets/images/equinox-phev-activ/interior/interior-2-interyer-4031f4.jpg"
+        }
+      }
+    ],
+    "images": [
+      {
+        "original_url": "https://chevrolet.uz/assets/images/equinox_phev_activ/interior/int-main.jpg",
+        "local_path": "assets/images/equinox-phev-activ/interior/interior-extra-1-9a4c6c.jpg"
+      }
+    ]
+  },
+  "gallery": [
+    {
+      "original_url": "https://chevrolet.uz/assets/images/equinox_phev_activ/photogallery/2.jpg",
+      "local_path": "assets/images/equinox-phev-activ/gallery/gallery-01-7be821.jpg"
+    },
+    {
+      "original_url": "https://chevrolet.uz/assets/images/equinox_phev_activ/photogallery/6.jpg",
+      "local_path": "assets/images/equinox-phev-activ/gallery/gallery-02-9b5850.jpg"
+    },
+    {
+      "original_url": "https://chevrolet.uz/assets/images/equinox_phev_activ/photogallery/4.jpg",
+      "local_path": "assets/images/equinox-phev-activ/gallery/gallery-03-b5b97c.jpg"
+    },
+    {
+      "original_url": "https://chevrolet.uz/assets/images/equinox_phev_activ/photogallery/3.jpg",
+      "local_path": "assets/images/equinox-phev-activ/gallery/gallery-04-0403e0.jpg"
+    },
+    {
+      "original_url": "https://chevrolet.uz/assets/images/equinox_phev_activ/photogallery/1.jpg",
+      "local_path": "assets/images/equinox-phev-activ/gallery/gallery-05-4aa97c.jpg"
+    },
+    {
+      "original_url": "https://chevrolet.uz/assets/images/equinox_phev_activ/photogallery/5.jpg",
+      "local_path": "assets/images/equinox-phev-activ/gallery/gallery-06-cc2669.jpg"
+    },
+    {
+      "original_url": "https://chevrolet.uz/assets/images/equinox_phev_activ/photogallery/7.jpg",
+      "local_path": "assets/images/equinox-phev-activ/gallery/gallery-07-daf246.jpg"
+    }
+  ],
+  "brochure_url": "https://chevrolet.uz/storage/images/price_catalog_uz/21/TiAHQYgbF3FxbFYWR5bZdti0bNjiw4Wpy1e5SaN0.pdf",
+  "scraped_at": "2026-12-02T09:49:17.629522+00:00"
+}

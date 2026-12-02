@@ -1,0 +1,783 @@
+{
+  "slug": "damas-max-move",
+  "name": "chevrolet damas move max",
+  "category": "LCV",
+  "source_url": "https://chevrolet.uz/damas-max-move",
+  "page_title": "Chevrolet Damas Move & Max — практичный и компактный автомобиль, созданный для ежедневной работы и регулярных поездок в городских и пригородных условиях.",
+  "meta_description": "Chevrolet в Узбекистане сочетает американские инновации с узбекским колоритом, предлагая от экономных городских авто до мощных внедорожников. С передовыми технологиями и современным дизайном, Chevrolet стремится удовлетворять местные потребности, ведя к новым горизонтам.",
+  "key_specs": {
+    "starting_price": "134 439 000 so‘mdan",
+    "items": [
+      {
+        "label": "Boshlanish narxi",
+        "value": "134 439 000 so‘mdan"
+      },
+      {
+        "label": "Dvigatel",
+        "value": "1.2/1.5 L"
+      },
+      {
+        "label": "Maksimal quvvat",
+        "value": "81/103 ot kuchi"
+      },
+      {
+        "label": "Uzatmalar qutisi",
+        "value": "MT-5/MT-6"
+      }
+    ]
+  },
+  "hero": {
+    "heading": "chevrolet damas move max",
+    "banner_heading": "CHEVROLET DAMAS MOVE & MAX",
+    "desktop_image": {
+      "original_url": "https://chevrolet.uz/assets/images/damas-2/hero-1.jpg",
+      "local_path": "assets/images/damas-max-move/hero/hero-desktop-c0cdf8.jpg"
+    },
+    "mobile_image": {
+      "original_url": "https://chevrolet.uz/assets/images/damas-2/hero-1.jpg",
+      "local_path": "assets/images/damas-max-move/hero/hero-mobile-c0cdf8.jpg"
+    }
+  },
+  "colors": [
+    {
+      "name": "Crystal yellow",
+      "hex": "#D6C6B1",
+      "image": {
+        "original_url": "https://chevrolet.uz/assets/images/damas-2/color/20CHN457000.png",
+        "local_path": "assets/images/damas-max-move/colors/crystal-yellow-e913e0.png"
+      }
+    },
+    {
+      "name": "Candy white",
+      "hex": "#EDEDED",
+      "image": {
+        "original_url": "https://chevrolet.uz/assets/images/damas-2/color/20CHN457001.png",
+        "local_path": "assets/images/damas-max-move/colors/candy-white-d0e172.png"
+      }
+    },
+    {
+      "name": "Twinkling silver",
+      "hex": "#BFC3C6",
+      "image": {
+        "original_url": "https://chevrolet.uz/assets/images/damas-2/color/20CHN457002.png",
+        "local_path": "assets/images/damas-max-move/colors/twinkling-silver-d094aa.png"
+      }
+    },
+    {
+      "name": "Crystal yellow",
+      "hex": "#D8C6AE",
+      "image": {
+        "original_url": "https://chevrolet.uz/assets/images/damas-2/color/20CHN457003.png",
+        "local_path": "assets/images/damas-max-move/colors/crystal-yellow-72224d.png"
+      }
+    },
+    {
+      "name": "Candy white",
+      "hex": "#E8E8E8",
+      "image": {
+        "original_url": "https://chevrolet.uz/assets/images/damas-2/color/20CHN457004.png",
+        "local_path": "assets/images/damas-max-move/colors/candy-white-061cf5.png"
+      }
+    },
+    {
+      "name": "Twinkling silver",
+      "hex": "#C2C6C9",
+      "image": {
+        "original_url": "https://chevrolet.uz/assets/images/damas-2/color/20CHN457005.png",
+        "local_path": "assets/images/damas-max-move/colors/twinkling-silver-9135bb.png"
+      }
+    }
+  ],
+  "trims": [
+    {
+      "name": "VAN 1.2 LV0",
+      "price": "134 439 000 so‘m",
+      "old_price": "VAN 1.2 LV0 134 439 000 so‘m",
+      "highlights": [
+        "Mexanik to‘xtab turish tormoz",
+        "Interyer mato qoplamasi",
+        "Markaziy qulf",
+        "Isitgich",
+        "Analog qurilmalar paneli",
+        "Orqani ko‘rish yon ko‘zgularni qo‘lda sozlash",
+        "Signalizatsiya",
+        "Masofadan boshqarish pult kaliti",
+        "Подушки безопасности",
+        "Old o‘rindiqlarni 4 yo‘nalishda mexanik sozlash",
+        "Bir zonali konditsioner",
+        "ABS - bloklanishga qarshi tormoz tizimi"
+      ],
+      "image": {
+        "original_url": "https://chevrolet.uz/storage/images/position/image/86/rMGOxuIY56wCYbF11gidSLvyA1PtAYjgiFIKyTXI.png",
+        "local_path": "assets/images/damas-max-move/trims/1-van-1-2-lv0-8d0086.png"
+      }
+    },
+    {
+      "name": "PAS 1.2 LV0",
+      "price": "139 675 000 so‘m",
+      "old_price": "PAS 1.2 LV0 139 675 000 so‘m",
+      "highlights": [
+        "Analog qurilmalar paneli",
+        "Yig‘iladigan uchinchi qator o‘rindiqlari",
+        "To‘liq o‘lchamli shtamplangan g‘ildiraklar",
+        "Orqani ko‘rish yon ko‘zgularni qo‘lda sozlash",
+        "Old o‘rindiqlarni 4 yo‘nalishda mexanik sozlash",
+        "Yon xavfsizlik yostiqchalari",
+        "Ikkinchi qator o‘rindiqlarini 4 yo‘nalishda mexanik sozlash",
+        "Interyer mato qoplamasi",
+        "Stakan tutqichlari",
+        "Old galogen lampalar",
+        "ABS - bloklanishga qarshi tormoz tizimi",
+        "Ko'zguli quyosh nuridan himoyalovchi soyabonlar"
+      ],
+      "image": {
+        "original_url": "https://chevrolet.uz/storage/images/position/image/88/aKZEoVkNnzUMhIId8KFHgupOhNYl9evpSvzX4p7h.png",
+        "local_path": "assets/images/damas-max-move/trims/2-pas-1-2-lv0-31b457.png"
+      }
+    },
+    {
+      "name": "VAN 1.5 LV0",
+      "price": "142 471 000 so‘m",
+      "old_price": "VAN 1.5 LV0 142 471 000 so‘m",
+      "highlights": [
+        "Immobilayzer",
+        "Masofadan boshqarish pult kaliti",
+        "ABS - bloklanishga qarshi tormoz tizimi",
+        "To‘liq o‘lchamli shtamplangan g‘ildiraklar",
+        "Dinamiklar (2)",
+        "USB va Bluetooth’li radio",
+        "Yon xavfsizlik yostiqchalari",
+        "Shtamplangan g‘ildiraklar R14",
+        "Bir zonali konditsioner",
+        "Ko'zguli quyosh nuridan himoyalovchi soyabonlar",
+        "Orqani ko‘rish yon ko‘zgularni qo‘lda sozlash",
+        "Signalizatsiya"
+      ],
+      "image": {
+        "original_url": "https://chevrolet.uz/storage/images/position/image/87/xxJMCkTvzEafyUJA1pSMDzBM1pT3MqulxOMLtzGG.png",
+        "local_path": "assets/images/damas-max-move/trims/3-van-1-5-lv0-3fb339.png"
+      }
+    },
+    {
+      "name": "PAS 1.2 LV1",
+      "price": "144 563 000 so‘m",
+      "old_price": "PAS 1.2 LV1 144 563 000 so‘m",
+      "highlights": [
+        "Mexanik to‘xtab turish tormoz",
+        "Yig‘iladigan uchinchi qator o‘rindiqlari",
+        "Masofadan boshqarish pult kaliti",
+        "Kuzov rangiga bo'yalgan yon oynalar",
+        "Dinamiklar (4)",
+        "Ikkinchi qator o'rindiqlarini 4 yo'nalishda mexanik sozlash",
+        "USB va Bluetooth’li radio",
+        "Ikki zonali konditsioner (old va orqa)",
+        "Haydovchi va yo'lovchining oldingi xavfsizlik yostiqchalari",
+        "EBD - tormoz kuchini taqsimlash tizimi",
+        "Old galogen lampalar",
+        "ISOFIX bolalar o'rindig'ini mahkamlash tizimi"
+      ],
+      "image": {
+        "original_url": "https://chevrolet.uz/storage/images/position/image/89/q0qkzCOs9umAMcDxm2pnKkFpn19A5EWwagUGv2Y5.png",
+        "local_path": "assets/images/damas-max-move/trims/4-pas-1-2-lv1-2d329a.png"
+      }
+    },
+    {
+      "name": "PAS 1.5 LV0",
+      "price": "149 011 000 so‘m",
+      "old_price": "PAS 1.5 LV0 149 011 000 so‘m",
+      "highlights": [
+        "Yig‘iladigan uchinchi qator o‘rindiqlari",
+        "Dinamiklar (2)",
+        "Ko'zguli quyosh nuridan himoyalovchi soyabonlar",
+        "Old galogen lampalar",
+        "Orqani ko‘rish yon ko‘zgularni qo‘lda sozlash",
+        "ABS - bloklanishga qarshi tormoz tizimi",
+        "Stakan tutqichlari",
+        "Signalizatsiya",
+        "Interyer mato qoplamasi",
+        "ISOFIX bolalar o'rindig'ini mahkamlash tizimi",
+        "Bir zonali konditsioner",
+        "Haydovchi va yo'lovchining oldingi xavfsizlik yostiqchalari"
+      ],
+      "image": {
+        "original_url": "https://chevrolet.uz/storage/images/position/image/90/VoZYE67zcrqN8jSwJQUDHJBvdsA1m42szRZ2D9GT.png",
+        "local_path": "assets/images/damas-max-move/trims/5-pas-1-5-lv0-be2f29.png"
+      }
+    },
+    {
+      "name": "PAS 1.5 LV1",
+      "price": "154 128 000 so‘m",
+      "old_price": "PAS 1.5 LV1 154 128 000 so‘m",
+      "highlights": [
+        "ABS - bloklanishga qarshi tormoz tizimi",
+        "7 o'rinli konfiguratsiya (ikkinchi qator — \"kapitan\" o'rindiqlar)",
+        "Ikki zonali konditsioner (old va orqa)",
+        "Dinamiklar (4)",
+        "Masofadan boshqarish pult kaliti",
+        "Old anti-tuman chiroqlari",
+        "Kuzov rangiga bo'yalgan yon oynalar",
+        "Haydovchi va old yo'lovchi xavfsizlik yostiqchalari",
+        "Mexanik to‘xtab turish tormoz",
+        "Yon xavfsizlik yostiqchalari",
+        "Orqani ko‘rish yon ko‘zgularni qo‘lda sozlash",
+        "Old galogen lampalar"
+      ],
+      "image": {
+        "original_url": "https://chevrolet.uz/storage/images/position/image/91/QscnZdCirWxyxK9sxjYOpBz9aQSSYU5yL69rYxjt.png",
+        "local_path": "assets/images/damas-max-move/trims/6-pas-1-5-lv1-3d284c.png"
+      }
+    }
+  ],
+  "specifications": {
+    "trims": [
+      "VAN 1.2 LV0",
+      "VAN 1.5 LV0",
+      "PAS 1.2 LV0",
+      "PAS 1.2 LV1",
+      "PAS 1.5 LV0",
+      "PAS 1.5 LV1"
+    ],
+    "trim_prices": {
+      "VAN 1.2 LV0": "134 439 000 so‘m",
+      "VAN 1.5 LV0": "142 471 000 so‘m",
+      "PAS 1.2 LV0": "139 675 000 so‘m",
+      "PAS 1.2 LV1": "144 563 000 so‘m",
+      "PAS 1.5 LV0": "149 011 000 so‘m",
+      "PAS 1.5 LV1": "154 128 000 so‘m"
+    },
+    "categories": [
+      {
+        "category": "XAVFSIZLIK",
+        "specs": [
+          {
+            "name": "Подушки безопасности",
+            "values": {
+              "VAN 1.2 LV0": "+",
+              "VAN 1.5 LV0": "—",
+              "PAS 1.2 LV0": "—",
+              "PAS 1.2 LV1": "—",
+              "PAS 1.5 LV0": "—",
+              "PAS 1.5 LV1": "—"
+            }
+          },
+          {
+            "name": "Masofadan boshqarish pult kaliti",
+            "values": {
+              "VAN 1.2 LV0": "+",
+              "VAN 1.5 LV0": "+",
+              "PAS 1.2 LV0": "—",
+              "PAS 1.2 LV1": "+",
+              "PAS 1.5 LV0": "+",
+              "PAS 1.5 LV1": "+"
+            }
+          },
+          {
+            "name": "Mexanik to‘xtab turish tormoz",
+            "values": {
+              "VAN 1.2 LV0": "+",
+              "VAN 1.5 LV0": "+",
+              "PAS 1.2 LV0": "+",
+              "PAS 1.2 LV1": "+",
+              "PAS 1.5 LV0": "+",
+              "PAS 1.5 LV1": "+"
+            }
+          },
+          {
+            "name": "Markaziy qulf",
+            "values": {
+              "VAN 1.2 LV0": "+",
+              "VAN 1.5 LV0": "+",
+              "PAS 1.2 LV0": "—",
+              "PAS 1.2 LV1": "+",
+              "PAS 1.5 LV0": "+",
+              "PAS 1.5 LV1": "+"
+            }
+          },
+          {
+            "name": "ABS - bloklanishga qarshi tormoz tizimi",
+            "values": {
+              "VAN 1.2 LV0": "+",
+              "VAN 1.5 LV0": "+",
+              "PAS 1.2 LV0": "+",
+              "PAS 1.2 LV1": "+",
+              "PAS 1.5 LV0": "+",
+              "PAS 1.5 LV1": "+"
+            }
+          },
+          {
+            "name": "Yon xavfsizlik yostiqchalari",
+            "values": {
+              "VAN 1.2 LV0": "+",
+              "VAN 1.5 LV0": "+",
+              "PAS 1.2 LV0": "+",
+              "PAS 1.2 LV1": "+",
+              "PAS 1.5 LV0": "+",
+              "PAS 1.5 LV1": "+"
+            }
+          },
+          {
+            "name": "Signalizatsiya",
+            "values": {
+              "VAN 1.2 LV0": "+",
+              "VAN 1.5 LV0": "+",
+              "PAS 1.2 LV0": "—",
+              "PAS 1.2 LV1": "+",
+              "PAS 1.5 LV0": "+",
+              "PAS 1.5 LV1": "+"
+            }
+          },
+          {
+            "name": "Immobilayzer",
+            "values": {
+              "VAN 1.2 LV0": "—",
+              "VAN 1.5 LV0": "+",
+              "PAS 1.2 LV0": "—",
+              "PAS 1.2 LV1": "—",
+              "PAS 1.5 LV0": "—",
+              "PAS 1.5 LV1": "—"
+            }
+          },
+          {
+            "name": "Elektron barqarorlikni nazorat qilish tizimi(ESC)",
+            "values": {
+              "VAN 1.2 LV0": "—",
+              "VAN 1.5 LV0": "+",
+              "PAS 1.2 LV0": "—",
+              "PAS 1.2 LV1": "—",
+              "PAS 1.5 LV0": "—",
+              "PAS 1.5 LV1": "—"
+            }
+          },
+          {
+            "name": "EBD - tormoz kuchini taqsimlash tizimi",
+            "values": {
+              "VAN 1.2 LV0": "—",
+              "VAN 1.5 LV0": "+",
+              "PAS 1.2 LV0": "—",
+              "PAS 1.2 LV1": "+",
+              "PAS 1.5 LV0": "+",
+              "PAS 1.5 LV1": "+"
+            }
+          },
+          {
+            "name": "Haydovchi va yo'lovchining oldingi xavfsizlik yostiqchalari",
+            "values": {
+              "VAN 1.2 LV0": "—",
+              "VAN 1.5 LV0": "—",
+              "PAS 1.2 LV0": "—",
+              "PAS 1.2 LV1": "+",
+              "PAS 1.5 LV0": "+",
+              "PAS 1.5 LV1": "—"
+            }
+          },
+          {
+            "name": "ISOFIX bolalar o'rindig'ini mahkamlash tizimi",
+            "values": {
+              "VAN 1.2 LV0": "—",
+              "VAN 1.5 LV0": "—",
+              "PAS 1.2 LV0": "—",
+              "PAS 1.2 LV1": "+",
+              "PAS 1.5 LV0": "+",
+              "PAS 1.5 LV1": "—"
+            }
+          },
+          {
+            "name": "Elektron barqarorlik tizimi (ESС)",
+            "values": {
+              "VAN 1.2 LV0": "—",
+              "VAN 1.5 LV0": "—",
+              "PAS 1.2 LV0": "—",
+              "PAS 1.2 LV1": "—",
+              "PAS 1.5 LV0": "+",
+              "PAS 1.5 LV1": "+"
+            }
+          },
+          {
+            "name": "O‘g‘rilikka qarshi tizim – immobilayzer",
+            "values": {
+              "VAN 1.2 LV0": "—",
+              "VAN 1.5 LV0": "—",
+              "PAS 1.2 LV0": "—",
+              "PAS 1.2 LV1": "—",
+              "PAS 1.5 LV0": "+",
+              "PAS 1.5 LV1": "+"
+            }
+          },
+          {
+            "name": "Haydovchi va old yo'lovchi xavfsizlik yostiqchalari",
+            "values": {
+              "VAN 1.2 LV0": "—",
+              "VAN 1.5 LV0": "—",
+              "PAS 1.2 LV0": "—",
+              "PAS 1.2 LV1": "—",
+              "PAS 1.5 LV0": "—",
+              "PAS 1.5 LV1": "+"
+            }
+          }
+        ]
+      },
+      {
+        "category": "QULAYLIK",
+        "specs": [
+          {
+            "name": "Old o‘rindiqlarni 4 yo‘nalishda mexanik sozlash",
+            "values": {
+              "VAN 1.2 LV0": "+",
+              "VAN 1.5 LV0": "+",
+              "PAS 1.2 LV0": "+",
+              "PAS 1.2 LV1": "+",
+              "PAS 1.5 LV0": "+",
+              "PAS 1.5 LV1": "+"
+            }
+          },
+          {
+            "name": "Bir zonali konditsioner",
+            "values": {
+              "VAN 1.2 LV0": "+",
+              "VAN 1.5 LV0": "+",
+              "PAS 1.2 LV0": "+",
+              "PAS 1.2 LV1": "—",
+              "PAS 1.5 LV0": "+",
+              "PAS 1.5 LV1": "—"
+            }
+          },
+          {
+            "name": "Barcha o‘rindiqlarda balandligi sozlanuvchan bosh suyanchiqlar",
+            "values": {
+              "VAN 1.2 LV0": "+",
+              "VAN 1.5 LV0": "+",
+              "PAS 1.2 LV0": "+",
+              "PAS 1.2 LV1": "+",
+              "PAS 1.5 LV0": "+",
+              "PAS 1.5 LV1": "+"
+            }
+          },
+          {
+            "name": "Isitgich",
+            "values": {
+              "VAN 1.2 LV0": "+",
+              "VAN 1.5 LV0": "+",
+              "PAS 1.2 LV0": "+",
+              "PAS 1.2 LV1": "—",
+              "PAS 1.5 LV0": "+",
+              "PAS 1.5 LV1": "—"
+            }
+          },
+          {
+            "name": "Orqani ko‘rish yon ko‘zgularni qo‘lda sozlash",
+            "values": {
+              "VAN 1.2 LV0": "+",
+              "VAN 1.5 LV0": "+",
+              "PAS 1.2 LV0": "+",
+              "PAS 1.2 LV1": "+",
+              "PAS 1.5 LV0": "+",
+              "PAS 1.5 LV1": "+"
+            }
+          },
+          {
+            "name": "Stakan tutqichlari",
+            "values": {
+              "VAN 1.2 LV0": "+",
+              "VAN 1.5 LV0": "+",
+              "PAS 1.2 LV0": "+",
+              "PAS 1.2 LV1": "+",
+              "PAS 1.5 LV0": "+",
+              "PAS 1.5 LV1": "+"
+            }
+          },
+          {
+            "name": "Interyer mato qoplamasi",
+            "values": {
+              "VAN 1.2 LV0": "+",
+              "VAN 1.5 LV0": "+",
+              "PAS 1.2 LV0": "+",
+              "PAS 1.2 LV1": "+",
+              "PAS 1.5 LV0": "+",
+              "PAS 1.5 LV1": "—"
+            }
+          },
+          {
+            "name": "Ko'zguli quyosh nuridan himoyalovchi soyabonlar",
+            "values": {
+              "VAN 1.2 LV0": "+",
+              "VAN 1.5 LV0": "+",
+              "PAS 1.2 LV0": "+",
+              "PAS 1.2 LV1": "—",
+              "PAS 1.5 LV0": "+",
+              "PAS 1.5 LV1": "—"
+            }
+          },
+          {
+            "name": "8 o‘rindiqli konfiguratsiya (ikkinchi qator 2+1)",
+            "values": {
+              "VAN 1.2 LV0": "—",
+              "VAN 1.5 LV0": "—",
+              "PAS 1.2 LV0": "+",
+              "PAS 1.2 LV1": "—",
+              "PAS 1.5 LV0": "+",
+              "PAS 1.5 LV1": "—"
+            }
+          },
+          {
+            "name": "Yig‘iladigan uchinchi qator o‘rindiqlari",
+            "values": {
+              "VAN 1.2 LV0": "—",
+              "VAN 1.5 LV0": "—",
+              "PAS 1.2 LV0": "+",
+              "PAS 1.2 LV1": "+",
+              "PAS 1.5 LV0": "+",
+              "PAS 1.5 LV1": "+"
+            }
+          },
+          {
+            "name": "Ikkinchi qator o‘rindiqlarini 4 yo‘nalishda mexanik sozlash",
+            "values": {
+              "VAN 1.2 LV0": "—",
+              "VAN 1.5 LV0": "—",
+              "PAS 1.2 LV0": "+",
+              "PAS 1.2 LV1": "—",
+              "PAS 1.5 LV0": "+",
+              "PAS 1.5 LV1": "—"
+            }
+          },
+          {
+            "name": "Ikkinchi qator o'rindiqlarini 4 yo'nalishda mexanik sozlash",
+            "values": {
+              "VAN 1.2 LV0": "—",
+              "VAN 1.5 LV0": "—",
+              "PAS 1.2 LV0": "—",
+              "PAS 1.2 LV1": "+",
+              "PAS 1.5 LV0": "—",
+              "PAS 1.5 LV1": "+"
+            }
+          },
+          {
+            "name": "7 o'rinli konfiguratsiya (ikkinchi qator — \"kapitan\" o'rindiqlar)",
+            "values": {
+              "VAN 1.2 LV0": "—",
+              "VAN 1.5 LV0": "—",
+              "PAS 1.2 LV0": "—",
+              "PAS 1.2 LV1": "+",
+              "PAS 1.5 LV0": "—",
+              "PAS 1.5 LV1": "+"
+            }
+          },
+          {
+            "name": "Ikki zonali konditsioner (old va orqa)",
+            "values": {
+              "VAN 1.2 LV0": "—",
+              "VAN 1.5 LV0": "—",
+              "PAS 1.2 LV0": "—",
+              "PAS 1.2 LV1": "+",
+              "PAS 1.5 LV0": "—",
+              "PAS 1.5 LV1": "+"
+            }
+          },
+          {
+            "name": "Pardozlash oynalari bilan quyoshdan himoya qiluvchi kozirkalar",
+            "values": {
+              "VAN 1.2 LV0": "—",
+              "VAN 1.5 LV0": "—",
+              "PAS 1.2 LV0": "—",
+              "PAS 1.2 LV1": "+",
+              "PAS 1.5 LV0": "—",
+              "PAS 1.5 LV1": "+"
+            }
+          },
+          {
+            "name": "Elektr old oyna ko'targichlar",
+            "values": {
+              "VAN 1.2 LV0": "—",
+              "VAN 1.5 LV0": "—",
+              "PAS 1.2 LV0": "—",
+              "PAS 1.2 LV1": "+",
+              "PAS 1.5 LV0": "—",
+              "PAS 1.5 LV1": "+"
+            }
+          }
+        ]
+      },
+      {
+        "category": "MULTIMEDIA",
+        "specs": [
+          {
+            "name": "Analog qurilmalar paneli",
+            "values": {
+              "VAN 1.2 LV0": "+",
+              "VAN 1.5 LV0": "+",
+              "PAS 1.2 LV0": "+",
+              "PAS 1.2 LV1": "+",
+              "PAS 1.5 LV0": "+",
+              "PAS 1.5 LV1": "+"
+            }
+          },
+          {
+            "name": "USB va Bluetooth’li radio",
+            "values": {
+              "VAN 1.2 LV0": "+",
+              "VAN 1.5 LV0": "+",
+              "PAS 1.2 LV0": "+",
+              "PAS 1.2 LV1": "+",
+              "PAS 1.5 LV0": "+",
+              "PAS 1.5 LV1": "+"
+            }
+          },
+          {
+            "name": "Dinamiklar (2)",
+            "values": {
+              "VAN 1.2 LV0": "+",
+              "VAN 1.5 LV0": "+",
+              "PAS 1.2 LV0": "+",
+              "PAS 1.2 LV1": "—",
+              "PAS 1.5 LV0": "+",
+              "PAS 1.5 LV1": "—"
+            }
+          },
+          {
+            "name": "Dinamiklar (4)",
+            "values": {
+              "VAN 1.2 LV0": "—",
+              "VAN 1.5 LV0": "—",
+              "PAS 1.2 LV0": "—",
+              "PAS 1.2 LV1": "+",
+              "PAS 1.5 LV0": "—",
+              "PAS 1.5 LV1": "+"
+            }
+          }
+        ]
+      },
+      {
+        "category": "EKSTERYER",
+        "specs": [
+          {
+            "name": "Shtamplangan g‘ildiraklar R14",
+            "values": {
+              "VAN 1.2 LV0": "+",
+              "VAN 1.5 LV0": "+",
+              "PAS 1.2 LV0": "+",
+              "PAS 1.2 LV1": "—",
+              "PAS 1.5 LV0": "+",
+              "PAS 1.5 LV1": "—"
+            }
+          },
+          {
+            "name": "Old galogen lampalar",
+            "values": {
+              "VAN 1.2 LV0": "+",
+              "VAN 1.5 LV0": "+",
+              "PAS 1.2 LV0": "+",
+              "PAS 1.2 LV1": "+",
+              "PAS 1.5 LV0": "+",
+              "PAS 1.5 LV1": "+"
+            }
+          },
+          {
+            "name": "To‘liq o‘lchamli shtamplangan g‘ildiraklar",
+            "values": {
+              "VAN 1.2 LV0": "+",
+              "VAN 1.5 LV0": "+",
+              "PAS 1.2 LV0": "+",
+              "PAS 1.2 LV1": "+",
+              "PAS 1.5 LV0": "+",
+              "PAS 1.5 LV1": "+"
+            }
+          },
+          {
+            "name": "R14 yengil qotishmali g'ildirak disklari",
+            "values": {
+              "VAN 1.2 LV0": "—",
+              "VAN 1.5 LV0": "—",
+              "PAS 1.2 LV0": "—",
+              "PAS 1.2 LV1": "+",
+              "PAS 1.5 LV0": "—",
+              "PAS 1.5 LV1": "+"
+            }
+          },
+          {
+            "name": "Old anti-tuman chiroqlari",
+            "values": {
+              "VAN 1.2 LV0": "—",
+              "VAN 1.5 LV0": "—",
+              "PAS 1.2 LV0": "—",
+              "PAS 1.2 LV1": "+",
+              "PAS 1.5 LV0": "—",
+              "PAS 1.5 LV1": "+"
+            }
+          },
+          {
+            "name": "Kuzov rangiga bo'yalgan yon oynalar",
+            "values": {
+              "VAN 1.2 LV0": "—",
+              "VAN 1.5 LV0": "—",
+              "PAS 1.2 LV0": "—",
+              "PAS 1.2 LV1": "+",
+              "PAS 1.5 LV0": "—",
+              "PAS 1.5 LV1": "+"
+            }
+          }
+        ]
+      }
+    ],
+    "highlights_list": []
+  },
+  "exterior": {
+    "title": "Damas Max & Move",
+    "intro": "",
+    "features": [],
+    "images": [
+      {
+        "original_url": "https://chevrolet.uz/assets/images/damas-2/exterior/ext1.jpg",
+        "local_path": "assets/images/damas-max-move/exterior/exterior-extra-1-c11abd.jpg"
+      },
+      {
+        "original_url": "https://chevrolet.uz/assets/images/damas-2/exterior/ext2.jpg",
+        "local_path": "assets/images/damas-max-move/exterior/exterior-extra-3-6b7905.jpg"
+      }
+    ]
+  },
+  "interior": {
+    "title": "Interior",
+    "intro": "",
+    "features": [
+      {
+        "title": "Oddiy va tushunarli yechimlar",
+        "description": "Chevrolet Damas Move & Max kundalik foydalanish uchun zarur bo‘lgan asosiy texnologiyalar bilan jihozlangan. Standart jihozlarga konditsioner, Bluetooth qo‘llab-quvvatlovchi AM/FM audiotizim, raqamli soat va takhometr kiradi. Chevrolet Damas Move & Max kundalik shahar sharoitlarida foydalanishda haydovchi va yo‘lovchilarni himoyalashni ta’minlovchi asosiy xavfsizlik tizimlari bilan jihozlangan. Keskin tormozlash paytida g‘ildiraklarning bloklanib qolishining oldini oladi va avtomobil boshqaruvchanligini saqlashga yordam beradi. Tormoz kuchini o‘qlar o‘rtasida optimal tarzda taqsimlab, yuklangan holatda ham barqaror tormozlashni ta’minlaydi. Manevrlar vaqtida va sirpanchiq yo‘llarda avtomobilning barqarorligini saqlashga yordam beradi. Old tomondan to‘qnashuvda haydovchi va old yo‘lovchini xavfsizlik yostiqchalari. Yuk tashish jarayonida ishchi hududning xavfsizligi va izolyatsiyasini kuchaytiradi.",
+        "image": null
+      }
+    ],
+    "images": [
+      {
+        "original_url": "https://chevrolet.uz/assets/images/damas-2/technology/tech1.jpg",
+        "local_path": "assets/images/damas-max-move/interior/interior-extra-1-30c37f.jpg"
+      },
+      {
+        "original_url": "https://chevrolet.uz/assets/images/damas-2/technology/1.jpg",
+        "local_path": "assets/images/damas-max-move/interior/interior-extra-2-5da452.jpg"
+      }
+    ]
+  },
+  "gallery": [
+    {
+      "original_url": "https://chevrolet.uz/assets/images/damas-2/big/exterior/1.jpg",
+      "local_path": "assets/images/damas-max-move/gallery/gallery-01-d09d12.jpg"
+    },
+    {
+      "original_url": "https://chevrolet.uz/assets/images/damas-2/big/exterior/2.jpg",
+      "local_path": "assets/images/damas-max-move/gallery/gallery-02-562eb7.jpg"
+    },
+    {
+      "original_url": "https://chevrolet.uz/assets/images/damas-2/big/exterior/3.jpg",
+      "local_path": "assets/images/damas-max-move/gallery/gallery-03-d173c9.jpg"
+    },
+    {
+      "original_url": "https://chevrolet.uz/assets/images/damas-2/big/exterior/4.jpg",
+      "local_path": "assets/images/damas-max-move/gallery/gallery-04-47d042.jpg"
+    },
+    {
+      "original_url": "https://chevrolet.uz/assets/images/damas-2/big/exterior/5.jpg",
+      "local_path": "assets/images/damas-max-move/gallery/gallery-05-6614a4.jpg"
+    }
+  ],
+  "brochure_url": "https://chevrolet.uz/storage/images/price_catalog_uz/19/wEc4khb76Ak6RSCRFhCaRlwFTtrS1q4ZXXDmhzRo.pdf",
+  "scraped_at": "2026-12-02T09:49:22.913918+00:00"
+}

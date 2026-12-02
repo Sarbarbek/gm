@@ -1,0 +1,538 @@
+{
+  "slug": "new-cobalt",
+  "name": "Chevrolet Cobalt",
+  "category": "CARS-SEDAN",
+  "source_url": "https://chevrolet.uz/new/cobalt",
+  "page_title": "Chevrolet Cobalt MCM",
+  "meta_description": "Chevrolet в Узбекистане сочетает американские инновации с узбекским колоритом, предлагая от экономных городских авто до мощных внедорожников. С передовыми технологиями и современным дизайном, Chevrolet стремится удовлетворять местные потребности, ведя к новым горизонтам.",
+  "key_specs": {
+    "starting_price": "146 100 000 so‘mdan",
+    "items": [
+      {
+        "label": "Boshlanish narxi",
+        "value": "146 100 000 so‘mdan"
+      },
+      {
+        "label": "Dvigatel",
+        "value": "1.5 L"
+      },
+      {
+        "label": "Maksimal quvvat",
+        "value": "106 ot kuchi"
+      },
+      {
+        "label": "Uzatmalar qutisi",
+        "value": "5MT / 6AT"
+      }
+    ]
+  },
+  "hero": {
+    "heading": "Chevrolet Cobalt",
+    "banner_heading": "CHEVROLET COBALT MCM",
+    "desktop_image": {
+      "original_url": "https://chevrolet.uz/assets/images/cobalt2025/main-event.jpg",
+      "local_path": "assets/images/new-cobalt/hero/hero-desktop-05254f.jpg"
+    },
+    "mobile_image": {
+      "original_url": "https://chevrolet.uz/assets/images/cobalt2025/main-event.jpg",
+      "local_path": "assets/images/new-cobalt/hero/hero-mobile-05254f.jpg"
+    }
+  },
+  "colors": [
+    {
+      "name": "Summit White Gaz",
+      "hex": "#efefef",
+      "image": {
+        "original_url": "https://chevrolet.uz/assets/images/cobalt2025/colors/1-1.png",
+        "local_path": "assets/images/new-cobalt/colors/summit-white-gaz-3292fc.png"
+      }
+    },
+    {
+      "name": "Red or Net",
+      "hex": "red",
+      "image": {
+        "original_url": "https://chevrolet.uz/assets/images/cobalt2025/colors/w2.png",
+        "local_path": "assets/images/new-cobalt/colors/red-or-net-7ac489.png"
+      }
+    },
+    {
+      "name": "Son of a Gun Gray",
+      "hex": "#565353",
+      "image": {
+        "original_url": "https://chevrolet.uz/assets/images/cobalt2025/colors/w3.png",
+        "local_path": "assets/images/new-cobalt/colors/son-of-a-gun-gray-3409db.png"
+      }
+    },
+    {
+      "name": "Burt Coconut",
+      "hex": "#965A3E",
+      "image": {
+        "original_url": "https://chevrolet.uz/assets/images/cobalt2025/colors/gd8.png",
+        "local_path": "assets/images/new-cobalt/colors/burt-coconut-08060d.png"
+      }
+    },
+    {
+      "name": "Darkmoon Blue Met",
+      "hex": "#0F233E",
+      "image": {
+        "original_url": "https://chevrolet.uz/assets/images/cobalt2025/colors/w5.png",
+        "local_path": "assets/images/new-cobalt/colors/darkmoon-blue-met-902067.png"
+      }
+    },
+    {
+      "name": "Zeus",
+      "hex": "#0F233E",
+      "image": {
+        "original_url": "https://chevrolet.uz/assets/images/cobalt2025/colors/w6.png",
+        "local_path": "assets/images/new-cobalt/colors/zeus-98c514.png"
+      }
+    },
+    {
+      "name": "Some Kinda Blue",
+      "hex": "#274B8C",
+      "image": {
+        "original_url": "https://chevrolet.uz/assets/images/cobalt2025/colors/gz8.png",
+        "local_path": "assets/images/new-cobalt/colors/some-kinda-blue-ee56e8.png"
+      }
+    },
+    {
+      "name": "Black Met. Kettle",
+      "hex": "#17191C",
+      "image": {
+        "original_url": "https://chevrolet.uz/assets/images/cobalt2025/colors/w8.png",
+        "local_path": "assets/images/new-cobalt/colors/black-met-kettle-86ea60.png"
+      }
+    },
+    {
+      "name": "Satin Steel Gray Met",
+      "hex": "#67727F",
+      "image": {
+        "original_url": "https://chevrolet.uz/assets/images/cobalt2025/colors/w11.png",
+        "local_path": "assets/images/new-cobalt/colors/satin-steel-gray-met-b6790c.png"
+      }
+    },
+    {
+      "name": "Seeker Met-3",
+      "hex": "#67727F",
+      "image": {
+        "original_url": "https://chevrolet.uz/assets/images/cobalt2025/colors/w9.png",
+        "local_path": "assets/images/new-cobalt/colors/seeker-met-3-f7b21e.png"
+      }
+    },
+    {
+      "name": "Switchblade Silver",
+      "hex": "#B6B8BA",
+      "image": {
+        "original_url": "https://chevrolet.uz/assets/images/cobalt2025/colors/w10.png",
+        "local_path": "assets/images/new-cobalt/colors/switchblade-silver-e4790b.png"
+      }
+    },
+    {
+      "name": "Summit White Gaz (Midnight)",
+      "hex": "#e6ece6",
+      "image": {
+        "original_url": "https://chevrolet.uz/assets/images/cobalt2025/colors/w1.png",
+        "local_path": "assets/images/new-cobalt/colors/summit-white-gaz-midnight-4282ef.png"
+      }
+    }
+  ],
+  "trims": [
+    {
+      "name": "STYLE MCM",
+      "price": "146 100 000 so‘m",
+      "old_price": "156 100 000 so‘m 146 100 000 so‘m",
+      "highlights": [
+        "O'rindiqlarni isitish",
+        "Ko‘p funksiyali rul",
+        "Kulrang bezakli rul chambaragi",
+        "Kruiz nazorati",
+        "Kunduzgi vaqtda old tomondan yoritishni ta’minlash uchun konnektor",
+        "Qulflanishga qarshi tormoz tizimi",
+        "Haydovchi va yo'lovchi xavfsizlik yostiqchasi",
+        "Old anti-tuman chiroqlari",
+        "Qora yaltiroq (Black Piano) rangdagi dekorativ qismlar",
+        "7 dyuymli multimedia displey",
+        "Havo sovutgichi",
+        "Bluetooth’li magnitola"
+      ],
+      "image": {
+        "original_url": "https://chevrolet.uz/storage/images/position/image/83/BV2m3camLj7xrxuDTg5mHj02jIJuQZvE1QtCHk7t.png",
+        "local_path": "assets/images/new-cobalt/trims/1-style-mcm-8d81c0.png"
+      }
+    },
+    {
+      "name": "MIDNIGHT MCM",
+      "price": "165 200 000 so‘m",
+      "old_price": "MIDNIGHT MCM 165 200 000 so‘m",
+      "highlights": [
+        "Bolalar o'rindiqlarini mahkamlash",
+        "Old anti-tuman chiroqlari",
+        "Jilosiz kulrang rangga bo‘yalgan faralar",
+        "USB port",
+        "Bluetooth’li magnitola",
+        "Teri qoplamali o‘rindiqlar",
+        "Kulrang hoshiyali orqa chiroqlar",
+        "Yengil quyma disklar R15 Black",
+        "Kuchaytirilgan orqa o‘rindiqlar",
+        "Qora Rangli Dekorativ elementli Rul Chambaragi",
+        "Havo sovutgichi",
+        "Gaz ballon uskunalarini o'rnatish uchun moslashtirilgan dvigatel"
+      ],
+      "image": {
+        "original_url": "https://chevrolet.uz/storage/images/position/image/84/Ra3Xwmyxh6Au7nT02qNctRIXMlpu3kluCfbhdbwD.png",
+        "local_path": "assets/images/new-cobalt/trims/2-midnight-mcm-20080a.png"
+      }
+    }
+  ],
+  "specifications": {
+    "trims": [
+      "STYLE MCM",
+      "MIDNIGHT MCM"
+    ],
+    "trim_prices": {
+      "STYLE MCM": "146 100 000 so‘m",
+      "MIDNIGHT MCM": "165 200 000 so‘m"
+    },
+    "categories": [
+      {
+        "category": "XAVFSIZLIK",
+        "specs": [
+          {
+            "name": "Qulflanishga qarshi tormoz tizimi",
+            "values": {
+              "STYLE MCM": "+",
+              "MIDNIGHT MCM": "+"
+            }
+          },
+          {
+            "name": "Asboblar panelidagi xavfsizlik yostig‘i viklyuchateli",
+            "values": {
+              "STYLE MCM": "+",
+              "MIDNIGHT MCM": "+"
+            }
+          },
+          {
+            "name": "Avtomat uzatish qutisi",
+            "values": {
+              "STYLE MCM": "+",
+              "MIDNIGHT MCM": "+"
+            }
+          },
+          {
+            "name": "Karter himoyasi",
+            "values": {
+              "STYLE MCM": "+",
+              "MIDNIGHT MCM": "+"
+            }
+          },
+          {
+            "name": "Kunduzgi vaqtda old tomondan yoritishni ta’minlash uchun konnektor",
+            "values": {
+              "STYLE MCM": "+",
+              "MIDNIGHT MCM": "+"
+            }
+          },
+          {
+            "name": "Haydovchi va yo'lovchi xavfsizlik yostiqchasi",
+            "values": {
+              "STYLE MCM": "+",
+              "MIDNIGHT MCM": "+"
+            }
+          }
+        ]
+      },
+      {
+        "category": "QULAYLIK",
+        "specs": [
+          {
+            "name": "O'rindiqlarni isitish",
+            "values": {
+              "STYLE MCM": "+",
+              "MIDNIGHT MCM": "—"
+            }
+          },
+          {
+            "name": "Kruiz nazorati",
+            "values": {
+              "STYLE MCM": "+",
+              "MIDNIGHT MCM": "+"
+            }
+          },
+          {
+            "name": "Kuchaytirilgan orqa o‘rindiqlar",
+            "values": {
+              "STYLE MCM": "+",
+              "MIDNIGHT MCM": "+"
+            }
+          },
+          {
+            "name": "Bolalar o'rindiqlarini mahkamlash",
+            "values": {
+              "STYLE MCM": "+",
+              "MIDNIGHT MCM": "+"
+            }
+          },
+          {
+            "name": "Haydovchi tomonidan o‘rindiq suyanchig‘i va yostiqchasini to‘g‘irlash imkoniyati",
+            "values": {
+              "STYLE MCM": "+",
+              "MIDNIGHT MCM": "+"
+            }
+          },
+          {
+            "name": "Havo sovutgichi",
+            "values": {
+              "STYLE MCM": "+",
+              "MIDNIGHT MCM": "+"
+            }
+          },
+          {
+            "name": "O'rindiq mato qoplamasi",
+            "values": {
+              "STYLE MCM": "+",
+              "MIDNIGHT MCM": "—"
+            }
+          },
+          {
+            "name": "Elektron sozlagichli kuzov rangidagi tashqi oynalar",
+            "values": {
+              "STYLE MCM": "+",
+              "MIDNIGHT MCM": "—"
+            }
+          },
+          {
+            "name": "Teri qoplamali o‘rindiqlar",
+            "values": {
+              "STYLE MCM": "—",
+              "MIDNIGHT MCM": "+"
+            }
+          },
+          {
+            "name": "Qora Rangli Dekorativ elementli Rul Chambaragi",
+            "values": {
+              "STYLE MCM": "—",
+              "MIDNIGHT MCM": "+"
+            }
+          },
+          {
+            "name": "Elektron Sozlagichli Qora Rangli Tashqi Oynalar",
+            "values": {
+              "STYLE MCM": "—",
+              "MIDNIGHT MCM": "+"
+            }
+          }
+        ]
+      },
+      {
+        "category": "MULTIMEDIA",
+        "specs": [
+          {
+            "name": "7 dyuymli multimedia displey",
+            "values": {
+              "STYLE MCM": "+",
+              "MIDNIGHT MCM": "+"
+            }
+          },
+          {
+            "name": "Bluetooth’li magnitola",
+            "values": {
+              "STYLE MCM": "+",
+              "MIDNIGHT MCM": "+"
+            }
+          },
+          {
+            "name": "USB port",
+            "values": {
+              "STYLE MCM": "+",
+              "MIDNIGHT MCM": "+"
+            }
+          }
+        ]
+      },
+      {
+        "category": "EKSTERYER",
+        "specs": [
+          {
+            "name": "Qoraytirilgan orqa old oyna",
+            "values": {
+              "STYLE MCM": "+",
+              "MIDNIGHT MCM": "+"
+            }
+          },
+          {
+            "name": "Qora yaltiroq (Black Piano) rangdagi dekorativ qismlar",
+            "values": {
+              "STYLE MCM": "+",
+              "MIDNIGHT MCM": "+"
+            }
+          },
+          {
+            "name": "Old anti-tuman chiroqlari",
+            "values": {
+              "STYLE MCM": "+",
+              "MIDNIGHT MCM": "+"
+            }
+          },
+          {
+            "name": "Yengil quyma disklar R15",
+            "values": {
+              "STYLE MCM": "+",
+              "MIDNIGHT MCM": "—"
+            }
+          },
+          {
+            "name": "Orqa yon eshik oynalari tonirovka bilan",
+            "values": {
+              "STYLE MCM": "+",
+              "MIDNIGHT MCM": "+"
+            }
+          },
+          {
+            "name": "Jilosiz kulrang rangga bo‘yalgan faralar",
+            "values": {
+              "STYLE MCM": "—",
+              "MIDNIGHT MCM": "+"
+            }
+          },
+          {
+            "name": "Yengil quyma disklar R15 Black",
+            "values": {
+              "STYLE MCM": "—",
+              "MIDNIGHT MCM": "+"
+            }
+          },
+          {
+            "name": "Kulrang hoshiyali orqa chiroqlar",
+            "values": {
+              "STYLE MCM": "—",
+              "MIDNIGHT MCM": "+"
+            }
+          }
+        ]
+      },
+      {
+        "category": "Funksionallik",
+        "specs": [
+          {
+            "name": "Ko‘p funksiyali rul",
+            "values": {
+              "STYLE MCM": "+",
+              "MIDNIGHT MCM": "+"
+            }
+          },
+          {
+            "name": "Gaz ballon uskunalarini o'rnatish uchun moslashtirilgan dvigatel",
+            "values": {
+              "STYLE MCM": "+",
+              "MIDNIGHT MCM": "+"
+            }
+          }
+        ]
+      },
+      {
+        "category": "INTERYER",
+        "specs": [
+          {
+            "name": "Kulrang bezakli rul chambaragi",
+            "values": {
+              "STYLE MCM": "+",
+              "MIDNIGHT MCM": "—"
+            }
+          }
+        ]
+      }
+    ],
+    "highlights_list": []
+  },
+  "exterior": {
+    "title": "Chevrolet Cobalt MCM",
+    "intro": "",
+    "features": [
+      {
+        "title": "YORITISH",
+        "description": "Tumanga qarshi faralar eng yomon ob-havo bo'lganda ham yo'lni ko'rsata oladi. Oldingi va orqa elektr oyna ko'targichlar tufayli istalgan oynani faqat tugmani bosib turib, bir necha soniya ichida ochish va yopish mumkin.",
+        "image": {
+          "original_url": "https://chevrolet.uz/assets/images/cobalt2025/exterior/1.jpg",
+          "local_path": "assets/images/new-cobalt/exterior/exterior-1-yoritish-f66e08.jpg"
+        }
+      },
+      {
+        "title": "Disklar",
+        "description": "O'ziga xos uslubli 15-dyuymlik yengil aralashmadan yasalgan disklar va orqa bamperdagi xrom qoplangan molding Chevrolet Cobalt mashinasining dizaynini ajoyib to'ldirib turadi.",
+        "image": {
+          "original_url": "https://chevrolet.uz/assets/images/cobalt2025/exterior/2.jpg",
+          "local_path": "assets/images/new-cobalt/exterior/exterior-2-disklar-e21813.jpg"
+        }
+      },
+      {
+        "title": "Boshqaruv",
+        "description": "Rulning ancha oldinga siljish qulayligi mavjud hamda uning orqasida analog sensorli bort kompyuteri joylashgan",
+        "image": {
+          "original_url": "https://chevrolet.uz/assets/images/cobalt2025/exterior/3.jpg",
+          "local_path": "assets/images/new-cobalt/exterior/exterior-3-boshqaruv-8fac16.jpg"
+        }
+      }
+    ],
+    "images": []
+  },
+  "interior": {
+    "title": "Chevrolet Cobalt MCM",
+    "intro": "",
+    "features": [
+      {
+        "title": "IQLIM",
+        "description": "Avtomobil orqa yo'lovchilar uchun mo'ljallangan qo'shimcha havo kanallari bilan jihozlangan.",
+        "image": {
+          "original_url": "https://chevrolet.uz/assets/images/cobalt2025/interior/1_1.jpg",
+          "local_path": "assets/images/new-cobalt/interior/interior-1-iqlim-e10e51.jpg"
+        }
+      },
+      {
+        "title": "ATMOSFERA",
+        "description": "Ko'plab foydali qurilmalar sizni va yaqinlaringizni o’zlarini uylaridagidek his qilishlariga yordam beradi",
+        "image": {
+          "original_url": "https://chevrolet.uz/assets/images/cobalt2025/interior/1_2.jpg",
+          "local_path": "assets/images/new-cobalt/interior/interior-2-atmosfera-ead075.jpg"
+        }
+      },
+      {
+        "title": "TEXNOLOGIYA",
+        "description": "Avtomobil qish va yozning eng og'ir sharoitlarida avtomobilda qulay iqlim yaratish imkonini beradi",
+        "image": {
+          "original_url": "https://chevrolet.uz/assets/images/cobalt2025/interior/1_3.jpg",
+          "local_path": "assets/images/new-cobalt/interior/interior-3-texnologiya-f7d175.jpg"
+        }
+      }
+    ],
+    "images": [
+      {
+        "original_url": "https://chevrolet.uz/assets/images/cobalt2025/1.jpg",
+        "local_path": "assets/images/new-cobalt/interior/interior-extra-1-2520c4.jpg"
+      }
+    ]
+  },
+  "gallery": [
+    {
+      "original_url": "https://chevrolet.uz/assets/images/cobalt2025/gallery/1.jpg",
+      "local_path": "assets/images/new-cobalt/gallery/gallery-01-5ba580.jpg"
+    },
+    {
+      "original_url": "https://chevrolet.uz/assets/images/cobalt2025/gallery/2.jpg",
+      "local_path": "assets/images/new-cobalt/gallery/gallery-02-37a469.jpg"
+    },
+    {
+      "original_url": "https://chevrolet.uz/assets/images/cobalt2025/gallery/3.jpg",
+      "local_path": "assets/images/new-cobalt/gallery/gallery-03-f3a661.jpg"
+    },
+    {
+      "original_url": "https://chevrolet.uz/assets/images/cobalt2025/gallery/4.jpg",
+      "local_path": "assets/images/new-cobalt/gallery/gallery-04-f7496c.jpg"
+    },
+    {
+      "original_url": "https://chevrolet.uz/assets/images/cobalt2025/gallery/5.jpg",
+      "local_path": "assets/images/new-cobalt/gallery/gallery-05-ca806c.jpg"
+    }
+  ],
+  "brochure_url": "https://chevrolet.uz/storage/images/price_catalog_uz/17/nQIhXRY5HIoDPtvV2YIFKPf3sQaKU0UcUJbtJger.pdf",
+  "scraped_at": "2026-12-02T09:49:20.955598+00:00"
+}

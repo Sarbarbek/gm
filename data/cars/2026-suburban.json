@@ -1,0 +1,669 @@
+{
+  "slug": "2026-suburban",
+  "name": "Suburban High Country",
+  "category": "SUV",
+  "source_url": "https://chevrolet.uz/2026/suburban",
+  "page_title": "Yangi Chevrolet Suburban High Country 2026 — bu shunchaki avtomobil emas. Bu boy tarixga ega to'liq hajmli yuk ko'taruvchi SUV-ning mukammal qiyofasida mujassamlangan muhandislik san'atining cho'qqisi.",
+  "meta_description": "Chevrolet в Узбекистане сочетает американские инновации с узбекским колоритом, предлагая от экономных городских авто до мощных внедорожников. С передовыми технологиями и современным дизайном, Chevrolet стремится удовлетворять местные потребности, ведя к новым горизонтам.",
+  "key_specs": {
+    "starting_price": "1 485 100 000 so‘mdan",
+    "items": [
+      {
+        "label": "Boshlanish narxi",
+        "value": "1 485 100 000 so‘mdan"
+      },
+      {
+        "label": "Dvigatel",
+        "value": "6.2 L"
+      },
+      {
+        "label": "Maksimal quvvat",
+        "value": "420 ot kuchi"
+      },
+      {
+        "label": "Uzatmalar qutisi",
+        "value": "10-AT"
+      }
+    ]
+  },
+  "hero": {
+    "heading": "Suburban High Country",
+    "banner_heading": "CHEVROLET SUBURBAN HIGH COUNTRY",
+    "desktop_image": {
+      "original_url": "https://chevrolet.uz/assets/images/suburban/hero.jpg",
+      "local_path": "assets/images/2026-suburban/hero/hero-desktop-b7be4f.jpg"
+    },
+    "mobile_image": {
+      "original_url": "https://chevrolet.uz/assets/images/suburban/hero.jpg",
+      "local_path": "assets/images/2026-suburban/hero/hero-mobile-b7be4f.jpg"
+    }
+  },
+  "colors": [
+    {
+      "name": "Iridescent Pearl Tricoat",
+      "hex": "#F5F5F5",
+      "image": {
+        "original_url": "https://chevrolet.uz/assets/images/suburban/colors/G1W.png",
+        "local_path": "assets/images/2026-suburban/colors/iridescent-pearl-tricoat-3b4c21.png"
+      }
+    },
+    {
+      "name": "Dark Ash Metallic",
+      "hex": "#4A4E54",
+      "image": {
+        "original_url": "https://chevrolet.uz/assets/images/suburban/colors/G6M.png",
+        "local_path": "assets/images/2026-suburban/colors/dark-ash-metallic-fd4244.png"
+      }
+    },
+    {
+      "name": "Black",
+      "hex": "#1A1A1A",
+      "image": {
+        "original_url": "https://chevrolet.uz/assets/images/suburban/colors/GBA.png",
+        "local_path": "assets/images/2026-suburban/colors/black-3d027f.png"
+      }
+    },
+    {
+      "name": "Radiant Red Tintcoat",
+      "hex": "#8B1A1A",
+      "image": {
+        "original_url": "https://chevrolet.uz/assets/images/suburban/colors/GNT.png",
+        "local_path": "assets/images/2026-suburban/colors/radiant-red-tintcoat-72a214.png"
+      }
+    },
+    {
+      "name": "Sterling Gray Metallic",
+      "hex": "#C0C4C8",
+      "image": {
+        "original_url": "https://chevrolet.uz/assets/images/suburban/colors/GXD.png",
+        "local_path": "assets/images/2026-suburban/colors/sterling-gray-metallic-c92682.png"
+      }
+    },
+    {
+      "name": "Lakeshore Blue Metallic",
+      "hex": "#1B3A5C",
+      "image": {
+        "original_url": "https://chevrolet.uz/assets/images/suburban/colors/GXP.png",
+        "local_path": "assets/images/2026-suburban/colors/lakeshore-blue-metallic-d55280.png"
+      }
+    }
+  ],
+  "trims": [
+    {
+      "name": "Suburban high country",
+      "price": "1 485 100 000 so‘m",
+      "old_price": null,
+      "highlights": [
+        "Orqa LED chiroqlar",
+        "Panoramali lyuk",
+        "Moslashuvchan kruiz nazorati",
+        "Ikki ekranli orqa yo'lovchilar uchun ko'ngilochar tizim (12,6 dyuym)",
+        "Apple Car Play/ Android Auto",
+        "Ikkinchi va uchinchi qatordagi yo'lovchilar uchun havo kanallari",
+        "Rangli audio tizim ekrani (17,7 dyuym)",
+        "Old va orqa to'xtash sensorlari",
+        "Atrofni ko'rish kameralari 360°",
+        "Haydash rejimi tugmasi",
+        "Signalizatsiya",
+        "Stop/Start tizimi (o'chirish funksiyasi bilan)"
+      ],
+      "image": {
+        "original_url": "https://chevrolet.uz/storage/images/position/image/94/r7lGD8TyegWZ1WepQOASdA603C5cXhvoB9NAk1zf.png",
+        "local_path": "assets/images/2026-suburban/trims/1-suburban-high-country-cad301.png"
+      }
+    }
+  ],
+  "specifications": {
+    "trims": [
+      "Suburban high country"
+    ],
+    "trim_prices": {
+      "Suburban high country": "1 485 100 000 so‘m"
+    },
+    "categories": [
+      {
+        "category": "XAVFSIZLIK",
+        "specs": [
+          {
+            "name": "Yorug'lik sensori",
+            "values": {
+              "Suburban high country": "+"
+            }
+          },
+          {
+            "name": "Havfdan ogohlantiruvchi tebranishli haydovchi o'rindig'i",
+            "values": {
+              "Suburban high country": "+"
+            }
+          },
+          {
+            "name": "ABS - bloklanishga qarshi tormoz tizimi",
+            "values": {
+              "Suburban high country": "+"
+            }
+          },
+          {
+            "name": "Old tomondan to'qnashuv haqida ogohlantirish tizimi",
+            "values": {
+              "Suburban high country": "+"
+            }
+          },
+          {
+            "name": "TSA – Sirpanishga qarshi tizim",
+            "values": {
+              "Suburban high country": "+"
+            }
+          },
+          {
+            "name": "Masofadan boshqariladigan markaziy qulflash tizimi",
+            "values": {
+              "Suburban high country": "+"
+            }
+          },
+          {
+            "name": "Piyodalarni aniqlash tizimi",
+            "values": {
+              "Suburban high country": "+"
+            }
+          },
+          {
+            "name": "ESC – Kurs barqarorlik tizimi",
+            "values": {
+              "Suburban high country": "+"
+            }
+          },
+          {
+            "name": "Dvigatelni pastdan himoya qilish",
+            "values": {
+              "Suburban high country": "+"
+            }
+          },
+          {
+            "name": "Yomg'ir sensori",
+            "values": {
+              "Suburban high country": "+"
+            }
+          },
+          {
+            "name": "Atrofni ko'rish kameralari 360°",
+            "values": {
+              "Suburban high country": "+"
+            }
+          },
+          {
+            "name": "Old va orqa to'xtash sensorlari",
+            "values": {
+              "Suburban high country": "+"
+            }
+          },
+          {
+            "name": "Avtoturargohdan chiqishda orqa tarafga harakatlanish yordamchisi",
+            "values": {
+              "Suburban high country": "+"
+            }
+          },
+          {
+            "name": "Tepalikka chiqishga yordam berish tizimi",
+            "values": {
+              "Suburban high country": "+"
+            }
+          },
+          {
+            "name": "Signalizatsiya",
+            "values": {
+              "Suburban high country": "+"
+            }
+          },
+          {
+            "name": "Harakat yo'nalishini saqlash",
+            "values": {
+              "Suburban high country": "+"
+            }
+          },
+          {
+            "name": "Ko'r nuqta monitoringi",
+            "values": {
+              "Suburban high country": "+"
+            }
+          },
+          {
+            "name": "7 ta xavfsizlik yostiqchalari",
+            "values": {
+              "Suburban high country": "+"
+            }
+          },
+          {
+            "name": "Avtomatik tormoz tizimi",
+            "values": {
+              "Suburban high country": "+"
+            }
+          },
+          {
+            "name": "EBD – Tormoz kuchlanishlarini taqsimlash tizimi",
+            "values": {
+              "Suburban high country": "+"
+            }
+          },
+          {
+            "name": "Markaziy qulf",
+            "values": {
+              "Suburban high country": "+"
+            }
+          },
+          {
+            "name": "Shinalardagi bosimni monitoring qilish tizimi",
+            "values": {
+              "Suburban high country": "+"
+            }
+          }
+        ]
+      },
+      {
+        "category": "QULAYLIK",
+        "specs": [
+          {
+            "name": "Old va orqa o'rindiqlarni isitish tizimi",
+            "values": {
+              "Suburban high country": "+"
+            }
+          },
+          {
+            "name": "Dvigatelni kalitsiz ishga tushirish va salonga kalitsiz kirish funksiyasi",
+            "values": {
+              "Suburban high country": "+"
+            }
+          },
+          {
+            "name": "Old o'rindiq ventilyatsiyasi",
+            "values": {
+              "Suburban high country": "+"
+            }
+          },
+          {
+            "name": "Perforatsiyalangan charmdan ishlangan o'rindiqlar",
+            "values": {
+              "Suburban high country": "+"
+            }
+          },
+          {
+            "name": "Old o'rindiqlarni bel tayanchini 4 yo'nalishda elektron sozlash",
+            "values": {
+              "Suburban high country": "+"
+            }
+          },
+          {
+            "name": "Elektromexanik to'xtash tormozi",
+            "values": {
+              "Suburban high country": "+"
+            }
+          },
+          {
+            "name": "Haydovchi o'rindig'i va noynasi uchun sozlamalar xotirasi",
+            "values": {
+              "Suburban high country": "+"
+            }
+          },
+          {
+            "name": "Rul g'ildiragining charm qoplamasi",
+            "values": {
+              "Suburban high country": "+"
+            }
+          },
+          {
+            "name": "Panoramali lyuk",
+            "values": {
+              "Suburban high country": "+"
+            }
+          },
+          {
+            "name": "Old markaziy qo'l osti suyanchig'i",
+            "values": {
+              "Suburban high country": "+"
+            }
+          },
+          {
+            "name": "Moslashuvchan kruiz nazorati",
+            "values": {
+              "Suburban high country": "+"
+            }
+          },
+          {
+            "name": "Simsiz quvvatlagich",
+            "values": {
+              "Suburban high country": "+"
+            }
+          },
+          {
+            "name": "Old yo'lovchi o'rindig'ini 8 yo'nalishda elektron sozlash",
+            "values": {
+              "Suburban high country": "+"
+            }
+          },
+          {
+            "name": "Old va orqa elektron oynalar",
+            "values": {
+              "Suburban high country": "+"
+            }
+          },
+          {
+            "name": "Haydovchi o'rindig'ini 8 yo'nalishda elektron sozlash",
+            "values": {
+              "Suburban high country": "+"
+            }
+          },
+          {
+            "name": "Ikkinchi qator o'rindiqlar ajratilgan (kapitan)",
+            "values": {
+              "Suburban high country": "+"
+            }
+          },
+          {
+            "name": "Ikkinchi va uchinchi qatordagi yo'lovchilar uchun havo kanallari",
+            "values": {
+              "Suburban high country": "+"
+            }
+          },
+          {
+            "name": "Rulni teleskopik va balandligini elektron sozlash",
+            "values": {
+              "Suburban high country": "+"
+            }
+          },
+          {
+            "name": "Uchinchi qator o'rindiqlarini yig'ish uchun elektr yuritgich",
+            "values": {
+              "Suburban high country": "+"
+            }
+          },
+          {
+            "name": "Orqa qo'l osti suyanchig'i",
+            "values": {
+              "Suburban high country": "+"
+            }
+          },
+          {
+            "name": "Uch zonali harorat nazorati",
+            "values": {
+              "Suburban high country": "+"
+            }
+          },
+          {
+            "name": "Orqani ko'rish ko'zgusiga orqa videosini uzatish",
+            "values": {
+              "Suburban high country": "+"
+            }
+          },
+          {
+            "name": "Isitiladigan rul",
+            "values": {
+              "Suburban high country": "+"
+            }
+          },
+          {
+            "name": "220 V rozetka",
+            "values": {
+              "Suburban high country": "+"
+            }
+          },
+          {
+            "name": "Interyerning charm qismi",
+            "values": {
+              "Suburban high country": "+"
+            }
+          }
+        ]
+      },
+      {
+        "category": "MULTIMEDIA",
+        "specs": [
+          {
+            "name": "Rangli Head Up proeksiya displeyi",
+            "values": {
+              "Suburban high country": "+"
+            }
+          },
+          {
+            "name": "Ikki ekranli orqa yo'lovchilar uchun ko'ngilochar tizim (12,6 dyuym)",
+            "values": {
+              "Suburban high country": "+"
+            }
+          },
+          {
+            "name": "Dinamiklar (10)",
+            "values": {
+              "Suburban high country": "+"
+            }
+          },
+          {
+            "name": "Apple Car Play/ Android Auto",
+            "values": {
+              "Suburban high country": "+"
+            }
+          },
+          {
+            "name": "Premium darajadagi audio tizim (Bose)",
+            "values": {
+              "Suburban high country": "+"
+            }
+          },
+          {
+            "name": "Bluetooth",
+            "values": {
+              "Suburban high country": "+"
+            }
+          },
+          {
+            "name": "Rul audio boshqaruvlari",
+            "values": {
+              "Suburban high country": "+"
+            }
+          },
+          {
+            "name": "Qurilmalar paneli rangli ekrani (11 dyuym)",
+            "values": {
+              "Suburban high country": "+"
+            }
+          },
+          {
+            "name": "Rangli audio tizim ekrani (17,7 dyuym)",
+            "values": {
+              "Suburban high country": "+"
+            }
+          }
+        ]
+      },
+      {
+        "category": "EKSTERYER",
+        "specs": [
+          {
+            "name": "Qoraytirilgan orqa oynalar",
+            "values": {
+              "Suburban high country": "+"
+            }
+          },
+          {
+            "name": "Reylinglar",
+            "values": {
+              "Suburban high country": "+"
+            }
+          },
+          {
+            "name": "Kuchli yoritgichli faralarni intellektual boshqarish",
+            "values": {
+              "Suburban high country": "+"
+            }
+          },
+          {
+            "name": "Chiroqlar burchagini avtomatik sozlash",
+            "values": {
+              "Suburban high country": "+"
+            }
+          },
+          {
+            "name": "Qizdirish funksiyasiga ega, elektr orqali yig'iladigan va burilish chiroqlari o'rnatilgan orqani ko'rish oynalari",
+            "values": {
+              "Suburban high country": "+"
+            }
+          },
+          {
+            "name": "Kunduzgi LED chiroqlar",
+            "values": {
+              "Suburban high country": "+"
+            }
+          },
+          {
+            "name": "Orqa LED chiroqlar",
+            "values": {
+              "Suburban high country": "+"
+            }
+          },
+          {
+            "name": "Zahira g'ildiragi (265/70/R17)",
+            "values": {
+              "Suburban high country": "+"
+            }
+          },
+          {
+            "name": "Yig'iluvchi oyoq qo'ygichlar",
+            "values": {
+              "Suburban high country": "+"
+            }
+          },
+          {
+            "name": "G'ildiraklar (24)",
+            "values": {
+              "Suburban high country": "+"
+            }
+          },
+          {
+            "name": "LED faralar",
+            "values": {
+              "Suburban high country": "+"
+            }
+          },
+          {
+            "name": "Yukxona eshigini elektron va intellektual ochish",
+            "values": {
+              "Suburban high country": "+"
+            }
+          }
+        ]
+      },
+      {
+        "category": "Funksionallik",
+        "specs": [
+          {
+            "name": "Stop/Start tizimi (o'chirish funksiyasi bilan)",
+            "values": {
+              "Suburban high country": "+"
+            }
+          },
+          {
+            "name": "Haydash rejimi tugmasi",
+            "values": {
+              "Suburban high country": "+"
+            }
+          }
+        ]
+      }
+    ],
+    "highlights_list": [
+      "7 ta havo yostig'i",
+      "360° panoramik kameralar",
+      "Avtomatik tormozlash tizimi",
+      "Frontal to'qnashuv ogohlantiruv.",
+      "Yo'l qatorida saqlanish tizimi",
+      "Masofadan markaziy qulfni boshqarish",
+      "ABS + ESC + TSA + EBD",
+      "Parking datchiklari: old / orqa",
+      "Piyodalarni aniqlash",
+      "Ko'r burchak monitoringi",
+      "Qiyalikda harakatlanishda yordam",
+      "Signal + dvigatel himoyasi"
+    ]
+  },
+  "exterior": {
+    "title": "HUKMRONLIK UCHUN YARATILGAN ISHONCHLI QIYOFA",
+    "intro": "",
+    "features": [
+      {
+        "title": "YANGILANGAN TASHQI KO'RINISH",
+        "description": "Eksklyuziv 24 dyuymli g'ildirak disklari, chiqib keluvchi elektr pog'onachalar, reylinglar va tonirlangan orqa oynalar — har bir detal High Country-ning premium maqomini ta'kidlaydi. LED kunduzgi yurish chiroqlari, orqa LED fonarlar va faralar moyilligini avtomatik tuzatuvchi — bularning barchasi kunning istalgan vaqtida maksimal ko'rish imkonini ta'minlaydi. Bagaj bo'limining eshigini intellektual ochish funksiyali elektr privod — mukammal qiyofaga amaliy qo'shimcha.",
+        "image": {
+          "original_url": "https://chevrolet.uz/assets/images/suburban/exterior/sub-1.avif",
+          "local_path": "assets/images/2026-suburban/exterior/exterior-1-yangilangan-tashqi-ko-rin-5b705c.avif"
+        }
+      },
+      {
+        "title": "MUROSASIZ KENGLIK",
+        "description": "Suburban High Country rekord yuk hajmini taklif etadi: uchinchi qator o'rindiqlari ko'tarilgan holatda 1 175 litr, uchinchi qator yig'ilganda 2 656 litr va ikkinchi hamda uchinchi qator yig'ilganda 4 092 litrga qadar. Uchinchi qator o'rindiqlari elektr privodi — bitta bosish, va SUV to'laqonli yuk mashinasiga aylanadi. 106 litrlik yoqilg'i baki maksimal yurish masofasini ta'minlaydi.",
+        "image": {
+          "original_url": "https://chevrolet.uz/assets/images/suburban/exterior/sub-2.avif",
+          "local_path": "assets/images/2026-suburban/exterior/exterior-2-murosasiz-kenglik-1436ec.avif"
+        }
+      }
+    ],
+    "images": [
+      {
+        "original_url": "https://chevrolet.uz/assets/images/suburban/exterior/suburban-main.avif",
+        "local_path": "assets/images/2026-suburban/exterior/exterior-extra-1-099d45.avif"
+      }
+    ]
+  },
+  "interior": {
+    "title": "TAFSILOTGACHA O'YLANGAN HASHAMAT",
+    "intro": "",
+    "features": [
+      {
+        "title": "YANGILANGAN ICHKI SALON",
+        "description": "Haydovchi va yo'lovchi o'rindiqlarini sakkiz yo'nalishda elektr sozlash, bel tayanchi sozlagichini to'rt yo'nalishda boshqarish, old o'rindiqlarda isitish va shamollatish, ikkinchi qator o'rindiqlarda isitish — bularning barchasi har bir yo'lovchi uchun individual qulaylikni ta'minlaydi. Uch zonali iqlim nazorati haydovchi, old yo'lovchi va orqa safdagi yo'lovchilar uchun alohida ideal haroratni saqlaydi. Haydovchi uchun vibratsiyali ogohlantiruvchi taktil o'rindiq, haydovchi o'rindig'i va ko'zgular sozlamalarini xotira, panoramik lyuk va simsiz zaryadlovchi qurilma — har bir safarni haqiqatan ham qulay qiladi.",
+        "image": {
+          "original_url": "https://chevrolet.uz/assets/images/suburban/interior/int-2.avif",
+          "local_path": "assets/images/2026-suburban/interior/interior-1-yangilangan-ichki-salon-afb1ee.avif"
+        }
+      },
+      {
+        "title": "BORTDAGI RAQAMLI EKOSISTEMA",
+        "description": "Suburban High Country o'z sinfidagi eng yaxshi multimedia tizimi bilan jihozlangan. 17,7 dyuymli markaziy sensorli ekran barcha avtomobil funksiyalarini intuitiv ravishda bitta ekranda birlashtiradi. 11 dyuymli raqamli asboblar paneli haydovchiga real vaqt rejimida barcha kerakli ma'lumotlarni taqdim etadi. Rangli proyeksion HUD-displey asosiy ma'lumotlarni to'g'ridan-to'g'ri old oynaga chiqaradi — yo'ldan ko'z bir soniyaga ham uzmaydi.",
+        "image": {
+          "original_url": "https://chevrolet.uz/assets/images/suburban/interior/int-1.avif",
+          "local_path": "assets/images/2026-suburban/interior/interior-2-bortdagi-raqamli-ekosiste-f09fcc.avif"
+        }
+      }
+    ],
+    "images": [
+      {
+        "original_url": "https://chevrolet.uz/assets/images/suburban/interior/suburban-interior.avif",
+        "local_path": "assets/images/2026-suburban/interior/interior-extra-1-897c22.avif"
+      }
+    ]
+  },
+  "gallery": [
+    {
+      "original_url": "https://chevrolet.uz/assets/images/suburban/small/exterior/1.jpg",
+      "local_path": "assets/images/2026-suburban/gallery/gallery-01-7d320a.jpg"
+    },
+    {
+      "original_url": "https://chevrolet.uz/assets/images/suburban/small/exterior/2.jpg",
+      "local_path": "assets/images/2026-suburban/gallery/gallery-02-66ae1f.jpg"
+    },
+    {
+      "original_url": "https://chevrolet.uz/assets/images/suburban/small/exterior/3.jpg",
+      "local_path": "assets/images/2026-suburban/gallery/gallery-03-318815.jpg"
+    },
+    {
+      "original_url": "https://chevrolet.uz/assets/images/suburban/small/exterior/4.jpg",
+      "local_path": "assets/images/2026-suburban/gallery/gallery-04-acf1ac.jpg"
+    },
+    {
+      "original_url": "https://chevrolet.uz/assets/images/suburban/small/exterior/5.jpg",
+      "local_path": "assets/images/2026-suburban/gallery/gallery-05-3bee79.jpg"
+    },
+    {
+      "original_url": "https://chevrolet.uz/assets/images/suburban/small/exterior/6.jpg",
+      "local_path": "assets/images/2026-suburban/gallery/gallery-06-ec7b0d.jpg"
+    }
+  ],
+  "brochure_url": "https://chevrolet.uz/storage/images/price_catalog_uz/20/3tYNKriTIXhEeYpBYVfOfou8CWlNRnEVol84tQdg.pdf",
+  "scraped_at": "2026-12-02T09:49:19.572562+00:00"
+}

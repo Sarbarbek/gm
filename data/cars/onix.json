@@ -1,0 +1,1025 @@
+{
+  "slug": "onix",
+  "name": "Chevrolet Onix",
+  "category": "CARS-SEDAN",
+  "source_url": "https://chevrolet.uz/onix",
+  "page_title": "Chevrolet Onix – yorqin dizayn va zamonaviy interyer!",
+  "meta_description": "Chevrolet в Узбекистане сочетает американские инновации с узбекским колоритом, предлагая от экономных городских авто до мощных внедорожников. С передовыми технологиями и современным дизайном, Chevrolet стремится удовлетворять местные потребности, ведя к новым горизонтам.",
+  "key_specs": {
+    "starting_price": "164 750 000 so‘mdan",
+    "items": [
+      {
+        "label": "Boshlanish narxi",
+        "value": "164 750 000 so‘mdan"
+      },
+      {
+        "label": "Dvigatel",
+        "value": "1.2 / 1.2 Turbo"
+      },
+      {
+        "label": "Maksimal quvvat",
+        "value": "90/132 ot kuchi"
+      },
+      {
+        "label": "Uzatmalar qutisi",
+        "value": "5MT / 6AT"
+      }
+    ]
+  },
+  "hero": {
+    "heading": "Chevrolet Onix",
+    "banner_heading": "CHEVROLET ONIX",
+    "desktop_image": {
+      "original_url": "https://chevrolet.uz/assets/images/onix/onix_uz.jpg",
+      "local_path": "assets/images/onix/hero/hero-desktop-d7a70b.jpg"
+    },
+    "mobile_image": {
+      "original_url": "https://chevrolet.uz/assets/images/onix/onix_uz.jpg",
+      "local_path": "assets/images/onix/hero/hero-mobile-d7a70b.jpg"
+    }
+  },
+  "colors": [
+    {
+      "name": "Switchblade Silver",
+      "hex": "#767a7c",
+      "image": {
+        "original_url": "https://chevrolet.uz/assets/images/onix/colors/01/1.png",
+        "local_path": "assets/images/onix/colors/switchblade-silver-8fa14c.png"
+      }
+    },
+    {
+      "name": "Black Meet Kettle",
+      "hex": "black",
+      "image": {
+        "original_url": "https://chevrolet.uz/assets/images/onix/colors/01/2.png",
+        "local_path": "assets/images/onix/colors/black-meet-kettle-f18091.png"
+      }
+    },
+    {
+      "name": "Red-E or Not Red",
+      "hex": "red",
+      "image": {
+        "original_url": "https://chevrolet.uz/assets/images/onix/colors/01/3.png",
+        "local_path": "assets/images/onix/colors/red-e-or-not-red-bd7db7.png"
+      }
+    },
+    {
+      "name": "Seeker Met",
+      "hex": "#045f89",
+      "image": {
+        "original_url": "https://chevrolet.uz/assets/images/onix/colors/01/4.png",
+        "local_path": "assets/images/onix/colors/seeker-met-dadda4.png"
+      }
+    },
+    {
+      "name": "Satin Steel Grey",
+      "hex": "#67727f",
+      "image": {
+        "original_url": "https://chevrolet.uz/assets/images/onix/colors/01/5.png",
+        "local_path": "assets/images/onix/colors/satin-steel-grey-63e96e.png"
+      }
+    },
+    {
+      "name": "Summit White",
+      "hex": "#e7e7e7",
+      "image": {
+        "original_url": "https://chevrolet.uz/assets/images/onix/colors/01/6.png",
+        "local_path": "assets/images/onix/colors/summit-white-e0798f.png"
+      }
+    }
+  ],
+  "trims": [
+    {
+      "name": "3LT MT",
+      "price": "164 750 000 so‘m",
+      "old_price": "184 750 000 so‘m 164 750 000 so‘m",
+      "highlights": [
+        "Ko'p funktsiyali rul",
+        "Haydovchi o'rindig'i balandligini mexanik sozlash",
+        "Kuzov rangiga bo'yalgan yon oynalar",
+        "Haydovchi o'rindig'ini uzunasiga mexanik sozlash",
+        "Old xavfsizlik kamarining balandligini sozlash (haydovchi)",
+        "ISOFIX",
+        "Avtomatik rejimga ega elektron oynalar",
+        "Tezlikni cheklovchi",
+        "Shtamplangan disklar 15\"",
+        "Isitiladigan orqa oyna",
+        "Galogen faralar",
+        "Salon mato qoplamasi"
+      ],
+      "image": {
+        "original_url": "https://chevrolet.uz/storage/images/position/image/37/0X6w4Ni1yyMZyd6UhKcnPFYvfuw7Ir3YBoHux2Og.png",
+        "local_path": "assets/images/onix/trims/1-3lt-mt-6bb9fb.png"
+      }
+    },
+    {
+      "name": "LTZ TURBO AT",
+      "price": "182 399 840 so‘m",
+      "old_price": "199 899 840 so‘m 182 399 840 so‘m",
+      "highlights": [
+        "Orqa ko'rish kamerasi",
+        "Old markaziy qo'l osti suyanchig'i",
+        "Yon xavfsizlik yostiqchalari",
+        "Tozalash qismini isitish",
+        "Rulni moslashtirish",
+        "Dinamiklar ( 6 )",
+        "Haydovchi o'rindig'i balandligini mexanik sozlash",
+        "Old shift tutqichlari",
+        "Quvvatlash uchun moʻljallangan qoʻshimcha USB port",
+        "Yengil quyma disklar R15",
+        "Avtomatik rejimga ega elektron oynalar",
+        "Elektron barqarorlikni nazorat qilish tizimi(ESC)"
+      ],
+      "image": {
+        "original_url": "https://chevrolet.uz/storage/images/position/image/38/MkhuXVGUWzHIUS1PZ67RgadCiIfhE1kPUTdfvIXy.png",
+        "local_path": "assets/images/onix/trims/2-ltz-turbo-at-32294c.png"
+      }
+    },
+    {
+      "name": "Premier 2 PLUS (1,2 TURBO AT)",
+      "price": "196 640 160 so‘m",
+      "old_price": "221 640 160 so‘m 196 640 160 so‘m",
+      "highlights": [
+        "Kuzov rangiga bo'yalgan yon oynalar",
+        "Po'lat zaxira g'ildirak (Dokatka)",
+        "Old elektron oyna ko'targichlar",
+        "Harorat nazorati",
+        "Bosh suyanchig'lari soni (oldinga o'rnatilgan 3 ta)",
+        "Ko'r nuqta monitoringi",
+        "Tezlikni cheklovchi",
+        "Haydovchi o'rindig'ini mexanik sozlash",
+        "Simsiz quvvatlagich",
+        "Orqa salonni isitish",
+        "Rul balandligini moslashtirish",
+        "Isitiladigan orqa oyna"
+      ],
+      "image": {
+        "original_url": "https://chevrolet.uz/storage/images/position/image/46/1MaOD5UG4fJKHBTkLGyOW2kwrod7dAJs4gRdMe8H.png",
+        "local_path": "assets/images/onix/trims/3-premier-2-plus-1-2-turbo-at-148fbb.png"
+      }
+    },
+    {
+      "name": "Redline (1,2 TURBO AT)",
+      "price": "205 624 800 so‘m",
+      "old_price": "230 624 800 so‘m 205 624 800 so‘m",
+      "highlights": [
+        "Avtomatik rejimga ega elektron oynalar",
+        "Yon xavfsizlik yostiqchalari",
+        "Salonga kalitsiz kirish",
+        "Rulni moslashtirish",
+        "ISOFIX",
+        "Haydovchi o'rindig'ini uzunasiga mexanik sozlash",
+        "Ikkinchi qatordagi 2/3 taxlanadigan o'rindiq",
+        "Dvigatelni kalitsiz ishga tushirish",
+        "Proyeksiya turidagi faralar",
+        "Elektron barqarorlikni nazorat qilish tizimi(ESC)",
+        "Yo'lovchi o'rindig'ini uzunasiga mexanik sozlash",
+        "Orqa ko'rish kamerasi"
+      ],
+      "image": {
+        "original_url": "https://chevrolet.uz/storage/images/position/image/47/Gphsm7hTrQjuUbIMNU2OQsrOO9gOhjBqA27UYw7g.png",
+        "local_path": "assets/images/onix/trims/4-redline-1-2-turbo-at-7b6311.png"
+      }
+    }
+  ],
+  "specifications": {
+    "trims": [
+      "3LT MT",
+      "LTZ TURBO AT",
+      "Premier 2 PLUS (1,2 TURBO AT)",
+      "Redline (1,2 TURBO AT)"
+    ],
+    "trim_prices": {
+      "3LT MT": "164 750 000 so‘m",
+      "LTZ TURBO AT": "182 399 840 so‘m",
+      "Premier 2 PLUS (1,2 TURBO AT)": "196 640 160 so‘m",
+      "Redline (1,2 TURBO AT)": "205 624 800 so‘m"
+    },
+    "categories": [
+      {
+        "category": "XAVFSIZLIK",
+        "specs": [
+          {
+            "name": "Old yo'lovchi uchun old xavfsizlik yostiqchasi",
+            "values": {
+              "3LT MT": "+",
+              "LTZ TURBO AT": "+",
+              "Premier 2 PLUS (1,2 TURBO AT)": "+",
+              "Redline (1,2 TURBO AT)": "+"
+            }
+          },
+          {
+            "name": "Signalizatsiya",
+            "values": {
+              "3LT MT": "+",
+              "LTZ TURBO AT": "+",
+              "Premier 2 PLUS (1,2 TURBO AT)": "+",
+              "Redline (1,2 TURBO AT)": "+"
+            }
+          },
+          {
+            "name": "Elektron barqarorlikni nazorat qilish tizimi(ESC)",
+            "values": {
+              "3LT MT": "+",
+              "LTZ TURBO AT": "+",
+              "Premier 2 PLUS (1,2 TURBO AT)": "+",
+              "Redline (1,2 TURBO AT)": "+"
+            }
+          },
+          {
+            "name": "ISOFIX",
+            "values": {
+              "3LT MT": "+",
+              "LTZ TURBO AT": "+",
+              "Premier 2 PLUS (1,2 TURBO AT)": "+",
+              "Redline (1,2 TURBO AT)": "+"
+            }
+          },
+          {
+            "name": "Orqa ko'rish kamerasi",
+            "values": {
+              "3LT MT": "+",
+              "LTZ TURBO AT": "+",
+              "Premier 2 PLUS (1,2 TURBO AT)": "+",
+              "Redline (1,2 TURBO AT)": "+"
+            }
+          },
+          {
+            "name": "Dvigatel karteri himoyasi",
+            "values": {
+              "3LT MT": "+",
+              "LTZ TURBO AT": "—",
+              "Premier 2 PLUS (1,2 TURBO AT)": "+",
+              "Redline (1,2 TURBO AT)": "—"
+            }
+          },
+          {
+            "name": "Haydovchi old xavfsizlik yostiqchasi",
+            "values": {
+              "3LT MT": "+",
+              "LTZ TURBO AT": "+",
+              "Premier 2 PLUS (1,2 TURBO AT)": "+",
+              "Redline (1,2 TURBO AT)": "+"
+            }
+          },
+          {
+            "name": "Immobilayzer",
+            "values": {
+              "3LT MT": "+",
+              "LTZ TURBO AT": "+",
+              "Premier 2 PLUS (1,2 TURBO AT)": "+",
+              "Redline (1,2 TURBO AT)": "+"
+            }
+          },
+          {
+            "name": "Yorug'lik sensori",
+            "values": {
+              "3LT MT": "+",
+              "LTZ TURBO AT": "+",
+              "Premier 2 PLUS (1,2 TURBO AT)": "+",
+              "Redline (1,2 TURBO AT)": "+"
+            }
+          },
+          {
+            "name": "Shinalardagi bosimni monitoring qilish tizimi",
+            "values": {
+              "3LT MT": "+",
+              "LTZ TURBO AT": "+",
+              "Premier 2 PLUS (1,2 TURBO AT)": "+",
+              "Redline (1,2 TURBO AT)": "+"
+            }
+          },
+          {
+            "name": "Tormoz bloklanishiga qarshi tizim",
+            "values": {
+              "3LT MT": "+",
+              "LTZ TURBO AT": "+",
+              "Premier 2 PLUS (1,2 TURBO AT)": "+",
+              "Redline (1,2 TURBO AT)": "+"
+            }
+          },
+          {
+            "name": "Old yo'lovchi xavfsizlik yostiqchasini nofaollashtrish funksiyasi",
+            "values": {
+              "3LT MT": "+",
+              "LTZ TURBO AT": "+",
+              "Premier 2 PLUS (1,2 TURBO AT)": "+",
+              "Redline (1,2 TURBO AT)": "+"
+            }
+          },
+          {
+            "name": "Yon xavfsizlik yostiqchalari",
+            "values": {
+              "3LT MT": "—",
+              "LTZ TURBO AT": "+",
+              "Premier 2 PLUS (1,2 TURBO AT)": "+",
+              "Redline (1,2 TURBO AT)": "+"
+            }
+          },
+          {
+            "name": "Ko'r nuqta monitoringi",
+            "values": {
+              "3LT MT": "—",
+              "LTZ TURBO AT": "—",
+              "Premier 2 PLUS (1,2 TURBO AT)": "+",
+              "Redline (1,2 TURBO AT)": "+"
+            }
+          },
+          {
+            "name": "Yarim avtomatik to'xtash",
+            "values": {
+              "3LT MT": "—",
+              "LTZ TURBO AT": "—",
+              "Premier 2 PLUS (1,2 TURBO AT)": "+",
+              "Redline (1,2 TURBO AT)": "+"
+            }
+          },
+          {
+            "name": "Old to'xtash sensori",
+            "values": {
+              "3LT MT": "—",
+              "LTZ TURBO AT": "—",
+              "Premier 2 PLUS (1,2 TURBO AT)": "—",
+              "Redline (1,2 TURBO AT)": "+"
+            }
+          }
+        ]
+      },
+      {
+        "category": "QULAYLIK",
+        "specs": [
+          {
+            "name": "Elektron orqa oyna ko'targichlari",
+            "values": {
+              "3LT MT": "+",
+              "LTZ TURBO AT": "+",
+              "Premier 2 PLUS (1,2 TURBO AT)": "+",
+              "Redline (1,2 TURBO AT)": "+"
+            }
+          },
+          {
+            "name": "Yo'lovchi o'rindig'ini uzunasiga mexanik sozlash",
+            "values": {
+              "3LT MT": "+",
+              "LTZ TURBO AT": "+",
+              "Premier 2 PLUS (1,2 TURBO AT)": "+",
+              "Redline (1,2 TURBO AT)": "+"
+            }
+          },
+          {
+            "name": "Haydovchi o'rindig'ini mexanik sozlash",
+            "values": {
+              "3LT MT": "+",
+              "LTZ TURBO AT": "+",
+              "Premier 2 PLUS (1,2 TURBO AT)": "+",
+              "Redline (1,2 TURBO AT)": "+"
+            }
+          },
+          {
+            "name": "Elektron sozlanishli tashqi yon oynalar",
+            "values": {
+              "3LT MT": "+",
+              "LTZ TURBO AT": "+",
+              "Premier 2 PLUS (1,2 TURBO AT)": "+",
+              "Redline (1,2 TURBO AT)": "+"
+            }
+          },
+          {
+            "name": "Old xavfsizlik kamarining balandligini sozlash (haydovchi)",
+            "values": {
+              "3LT MT": "+",
+              "LTZ TURBO AT": "+",
+              "Premier 2 PLUS (1,2 TURBO AT)": "+",
+              "Redline (1,2 TURBO AT)": "+"
+            }
+          },
+          {
+            "name": "Old yo'lovchi o'rindig'ining suyanchig'ini mexanik sozlash",
+            "values": {
+              "3LT MT": "+",
+              "LTZ TURBO AT": "+",
+              "Premier 2 PLUS (1,2 TURBO AT)": "+",
+              "Redline (1,2 TURBO AT)": "+"
+            }
+          },
+          {
+            "name": "Ikkinchi qatordagi 2/3 taxlanadigan o'rindiq",
+            "values": {
+              "3LT MT": "+",
+              "LTZ TURBO AT": "+",
+              "Premier 2 PLUS (1,2 TURBO AT)": "+",
+              "Redline (1,2 TURBO AT)": "+"
+            }
+          },
+          {
+            "name": "Old shift tutqichlari",
+            "values": {
+              "3LT MT": "+",
+              "LTZ TURBO AT": "+",
+              "Premier 2 PLUS (1,2 TURBO AT)": "+",
+              "Redline (1,2 TURBO AT)": "+"
+            }
+          },
+          {
+            "name": "Haydovchi o'rindig'i balandligini mexanik sozlash",
+            "values": {
+              "3LT MT": "+",
+              "LTZ TURBO AT": "+",
+              "Premier 2 PLUS (1,2 TURBO AT)": "+",
+              "Redline (1,2 TURBO AT)": "+"
+            }
+          },
+          {
+            "name": "Old elektron oyna ko'targichlar",
+            "values": {
+              "3LT MT": "+",
+              "LTZ TURBO AT": "+",
+              "Premier 2 PLUS (1,2 TURBO AT)": "+",
+              "Redline (1,2 TURBO AT)": "+"
+            }
+          },
+          {
+            "name": "Avtomatik rejimga ega elektron oynalar",
+            "values": {
+              "3LT MT": "+",
+              "LTZ TURBO AT": "+",
+              "Premier 2 PLUS (1,2 TURBO AT)": "+",
+              "Redline (1,2 TURBO AT)": "+"
+            }
+          },
+          {
+            "name": "Tezlikni cheklovchi",
+            "values": {
+              "3LT MT": "+",
+              "LTZ TURBO AT": "+",
+              "Premier 2 PLUS (1,2 TURBO AT)": "+",
+              "Redline (1,2 TURBO AT)": "+"
+            }
+          },
+          {
+            "name": "Old markaziy qo'l osti suyanchig'i",
+            "values": {
+              "3LT MT": "+",
+              "LTZ TURBO AT": "+",
+              "Premier 2 PLUS (1,2 TURBO AT)": "+",
+              "Redline (1,2 TURBO AT)": "+"
+            }
+          },
+          {
+            "name": "12 voltli rozetka",
+            "values": {
+              "3LT MT": "+",
+              "LTZ TURBO AT": "+",
+              "Premier 2 PLUS (1,2 TURBO AT)": "+",
+              "Redline (1,2 TURBO AT)": "+"
+            }
+          },
+          {
+            "name": "Orqa salonni isitish",
+            "values": {
+              "3LT MT": "+",
+              "LTZ TURBO AT": "+",
+              "Premier 2 PLUS (1,2 TURBO AT)": "+",
+              "Redline (1,2 TURBO AT)": "+"
+            }
+          },
+          {
+            "name": "Bosh suyanchig'lari soni (oldinga o'rnatilgan 3 ta)",
+            "values": {
+              "3LT MT": "+",
+              "LTZ TURBO AT": "+",
+              "Premier 2 PLUS (1,2 TURBO AT)": "+",
+              "Redline (1,2 TURBO AT)": "+"
+            }
+          },
+          {
+            "name": "Masofadan elektron tarzda boshqariladigan, isitiladigan, qo'lda buriladigan tashqi yon oynalar",
+            "values": {
+              "3LT MT": "+",
+              "LTZ TURBO AT": "+",
+              "Premier 2 PLUS (1,2 TURBO AT)": "+",
+              "Redline (1,2 TURBO AT)": "+"
+            }
+          },
+          {
+            "name": "Simsiz quvvatlagich",
+            "values": {
+              "3LT MT": "+",
+              "LTZ TURBO AT": "+",
+              "Premier 2 PLUS (1,2 TURBO AT)": "+",
+              "Redline (1,2 TURBO AT)": "+"
+            }
+          },
+          {
+            "name": "Masofadan boshqariladigan qulf",
+            "values": {
+              "3LT MT": "+",
+              "LTZ TURBO AT": "+",
+              "Premier 2 PLUS (1,2 TURBO AT)": "+",
+              "Redline (1,2 TURBO AT)": "+"
+            }
+          },
+          {
+            "name": "Qo'l boshqaruviga ega havo sovutgich",
+            "values": {
+              "3LT MT": "+",
+              "LTZ TURBO AT": "+",
+              "Premier 2 PLUS (1,2 TURBO AT)": "+",
+              "Redline (1,2 TURBO AT)": "—"
+            }
+          },
+          {
+            "name": "Rulni moslashtirish",
+            "values": {
+              "3LT MT": "+",
+              "LTZ TURBO AT": "+",
+              "Premier 2 PLUS (1,2 TURBO AT)": "+",
+              "Redline (1,2 TURBO AT)": "+"
+            }
+          },
+          {
+            "name": "Haydovchi o'rindig'ini uzunasiga mexanik sozlash",
+            "values": {
+              "3LT MT": "+",
+              "LTZ TURBO AT": "+",
+              "Premier 2 PLUS (1,2 TURBO AT)": "+",
+              "Redline (1,2 TURBO AT)": "+"
+            }
+          },
+          {
+            "name": "Salon mato qoplamasi",
+            "values": {
+              "3LT MT": "+",
+              "LTZ TURBO AT": "+",
+              "Premier 2 PLUS (1,2 TURBO AT)": "—",
+              "Redline (1,2 TURBO AT)": "—"
+            }
+          },
+          {
+            "name": "Rul balandligini moslashtirish",
+            "values": {
+              "3LT MT": "+",
+              "LTZ TURBO AT": "+",
+              "Premier 2 PLUS (1,2 TURBO AT)": "+",
+              "Redline (1,2 TURBO AT)": "+"
+            }
+          },
+          {
+            "name": "Rulning charm qismi",
+            "values": {
+              "3LT MT": "—",
+              "LTZ TURBO AT": "+",
+              "Premier 2 PLUS (1,2 TURBO AT)": "+",
+              "Redline (1,2 TURBO AT)": "+"
+            }
+          },
+          {
+            "name": "Salonga kalitsiz kirish",
+            "values": {
+              "3LT MT": "—",
+              "LTZ TURBO AT": "+",
+              "Premier 2 PLUS (1,2 TURBO AT)": "+",
+              "Redline (1,2 TURBO AT)": "+"
+            }
+          },
+          {
+            "name": "Orqa shift tutqichlari",
+            "values": {
+              "3LT MT": "—",
+              "LTZ TURBO AT": "+",
+              "Premier 2 PLUS (1,2 TURBO AT)": "+",
+              "Redline (1,2 TURBO AT)": "+"
+            }
+          },
+          {
+            "name": "Kruiz nazorati",
+            "values": {
+              "3LT MT": "—",
+              "LTZ TURBO AT": "+",
+              "Premier 2 PLUS (1,2 TURBO AT)": "+",
+              "Redline (1,2 TURBO AT)": "+"
+            }
+          },
+          {
+            "name": "Dvigatelni kalitsiz ishga tushirish",
+            "values": {
+              "3LT MT": "—",
+              "LTZ TURBO AT": "+",
+              "Premier 2 PLUS (1,2 TURBO AT)": "+",
+              "Redline (1,2 TURBO AT)": "+"
+            }
+          },
+          {
+            "name": "Qoraytirilgan orqa yon oyna",
+            "values": {
+              "3LT MT": "—",
+              "LTZ TURBO AT": "—",
+              "Premier 2 PLUS (1,2 TURBO AT)": "+",
+              "Redline (1,2 TURBO AT)": "+"
+            }
+          },
+          {
+            "name": "Harorat nazorati",
+            "values": {
+              "3LT MT": "—",
+              "LTZ TURBO AT": "—",
+              "Premier 2 PLUS (1,2 TURBO AT)": "+",
+              "Redline (1,2 TURBO AT)": "+"
+            }
+          },
+          {
+            "name": "Salon charm qoplamasi",
+            "values": {
+              "3LT MT": "—",
+              "LTZ TURBO AT": "—",
+              "Premier 2 PLUS (1,2 TURBO AT)": "+",
+              "Redline (1,2 TURBO AT)": "—"
+            }
+          },
+          {
+            "name": "Elektron lyuk",
+            "values": {
+              "3LT MT": "—",
+              "LTZ TURBO AT": "—",
+              "Premier 2 PLUS (1,2 TURBO AT)": "+",
+              "Redline (1,2 TURBO AT)": "+"
+            }
+          },
+          {
+            "name": "Kombinatsiyalangan o'rindiqlar qoplamasi (mato/charm) - (RedLine)",
+            "values": {
+              "3LT MT": "—",
+              "LTZ TURBO AT": "—",
+              "Premier 2 PLUS (1,2 TURBO AT)": "—",
+              "Redline (1,2 TURBO AT)": "+"
+            }
+          }
+        ]
+      },
+      {
+        "category": "MULTIMEDIA",
+        "specs": [
+          {
+            "name": "Bluetooth funksiyasi",
+            "values": {
+              "3LT MT": "+",
+              "LTZ TURBO AT": "+",
+              "Premier 2 PLUS (1,2 TURBO AT)": "+",
+              "Redline (1,2 TURBO AT)": "+"
+            }
+          },
+          {
+            "name": "8 dyumli rangli sensorli displeyli audio tizim",
+            "values": {
+              "3LT MT": "+",
+              "LTZ TURBO AT": "+",
+              "Premier 2 PLUS (1,2 TURBO AT)": "+",
+              "Redline (1,2 TURBO AT)": "+"
+            }
+          },
+          {
+            "name": "Qurilmalar paneli/ kompyuteri bortidagi monoxrom ekran",
+            "values": {
+              "3LT MT": "+",
+              "LTZ TURBO AT": "+",
+              "Premier 2 PLUS (1,2 TURBO AT)": "+",
+              "Redline (1,2 TURBO AT)": "+"
+            }
+          },
+          {
+            "name": "Qoʻshimcha USB port",
+            "values": {
+              "3LT MT": "+",
+              "LTZ TURBO AT": "+",
+              "Premier 2 PLUS (1,2 TURBO AT)": "+",
+              "Redline (1,2 TURBO AT)": "+"
+            }
+          },
+          {
+            "name": "Quvvatlash uchun moʻljallangan qoʻshimcha USB port",
+            "values": {
+              "3LT MT": "+",
+              "LTZ TURBO AT": "+",
+              "Premier 2 PLUS (1,2 TURBO AT)": "+",
+              "Redline (1,2 TURBO AT)": "+"
+            }
+          },
+          {
+            "name": "Dinamiklar ( 6 )",
+            "values": {
+              "3LT MT": "+",
+              "LTZ TURBO AT": "+",
+              "Premier 2 PLUS (1,2 TURBO AT)": "+",
+              "Redline (1,2 TURBO AT)": "+"
+            }
+          },
+          {
+            "name": "Ko'p funktsiyali rul",
+            "values": {
+              "3LT MT": "+",
+              "LTZ TURBO AT": "+",
+              "Premier 2 PLUS (1,2 TURBO AT)": "+",
+              "Redline (1,2 TURBO AT)": "—"
+            }
+          },
+          {
+            "name": "USB port",
+            "values": {
+              "3LT MT": "—",
+              "LTZ TURBO AT": "—",
+              "Premier 2 PLUS (1,2 TURBO AT)": "+",
+              "Redline (1,2 TURBO AT)": "—"
+            }
+          },
+          {
+            "name": "Ko'p funksiyali rul",
+            "values": {
+              "3LT MT": "—",
+              "LTZ TURBO AT": "—",
+              "Premier 2 PLUS (1,2 TURBO AT)": "—",
+              "Redline (1,2 TURBO AT)": "+"
+            }
+          }
+        ]
+      },
+      {
+        "category": "EKSTERYER",
+        "specs": [
+          {
+            "name": "Kuzov rangiga bo'yalgan yon oynalar",
+            "values": {
+              "3LT MT": "+",
+              "LTZ TURBO AT": "+",
+              "Premier 2 PLUS (1,2 TURBO AT)": "+",
+              "Redline (1,2 TURBO AT)": "—"
+            }
+          },
+          {
+            "name": "G'ildirak qopqoqlari",
+            "values": {
+              "3LT MT": "+",
+              "LTZ TURBO AT": "—",
+              "Premier 2 PLUS (1,2 TURBO AT)": "—",
+              "Redline (1,2 TURBO AT)": "—"
+            }
+          },
+          {
+            "name": "Xromlangan radiator panjarasi",
+            "values": {
+              "3LT MT": "+",
+              "LTZ TURBO AT": "+",
+              "Premier 2 PLUS (1,2 TURBO AT)": "+",
+              "Redline (1,2 TURBO AT)": "+"
+            }
+          },
+          {
+            "name": "Kuzov rangidagi tutqichlar",
+            "values": {
+              "3LT MT": "+",
+              "LTZ TURBO AT": "+",
+              "Premier 2 PLUS (1,2 TURBO AT)": "+",
+              "Redline (1,2 TURBO AT)": "+"
+            }
+          },
+          {
+            "name": "Galogen faralar",
+            "values": {
+              "3LT MT": "+",
+              "LTZ TURBO AT": "+",
+              "Premier 2 PLUS (1,2 TURBO AT)": "+",
+              "Redline (1,2 TURBO AT)": "+"
+            }
+          },
+          {
+            "name": "Follow me home",
+            "values": {
+              "3LT MT": "+",
+              "LTZ TURBO AT": "+",
+              "Premier 2 PLUS (1,2 TURBO AT)": "+",
+              "Redline (1,2 TURBO AT)": "+"
+            }
+          },
+          {
+            "name": "Shtamplangan disklar 15\"",
+            "values": {
+              "3LT MT": "+",
+              "LTZ TURBO AT": "—",
+              "Premier 2 PLUS (1,2 TURBO AT)": "—",
+              "Redline (1,2 TURBO AT)": "—"
+            }
+          },
+          {
+            "name": "Po'lat zaxira g'ildirak (Dokatka)",
+            "values": {
+              "3LT MT": "—",
+              "LTZ TURBO AT": "+",
+              "Premier 2 PLUS (1,2 TURBO AT)": "+",
+              "Redline (1,2 TURBO AT)": "+"
+            }
+          },
+          {
+            "name": "LED kunduzgi chiroqlar",
+            "values": {
+              "3LT MT": "—",
+              "LTZ TURBO AT": "+",
+              "Premier 2 PLUS (1,2 TURBO AT)": "+",
+              "Redline (1,2 TURBO AT)": "+"
+            }
+          },
+          {
+            "name": "Yengil quyma gʻildiraklar 16",
+            "values": {
+              "3LT MT": "—",
+              "LTZ TURBO AT": "+",
+              "Premier 2 PLUS (1,2 TURBO AT)": "+",
+              "Redline (1,2 TURBO AT)": "+"
+            }
+          },
+          {
+            "name": "Yengil quyma disklar R15",
+            "values": {
+              "3LT MT": "—",
+              "LTZ TURBO AT": "+",
+              "Premier 2 PLUS (1,2 TURBO AT)": "—",
+              "Redline (1,2 TURBO AT)": "—"
+            }
+          },
+          {
+            "name": "Kunduzgi LED chiroqlar",
+            "values": {
+              "3LT MT": "—",
+              "LTZ TURBO AT": "—",
+              "Premier 2 PLUS (1,2 TURBO AT)": "+",
+              "Redline (1,2 TURBO AT)": "—"
+            }
+          },
+          {
+            "name": "Orqa LED chiroqlar",
+            "values": {
+              "3LT MT": "—",
+              "LTZ TURBO AT": "—",
+              "Premier 2 PLUS (1,2 TURBO AT)": "+",
+              "Redline (1,2 TURBO AT)": "+"
+            }
+          },
+          {
+            "name": "Derazaning xromlangan qirralari",
+            "values": {
+              "3LT MT": "—",
+              "LTZ TURBO AT": "—",
+              "Premier 2 PLUS (1,2 TURBO AT)": "+",
+              "Redline (1,2 TURBO AT)": "+"
+            }
+          },
+          {
+            "name": "Proyeksiya turidagi faralar",
+            "values": {
+              "3LT MT": "—",
+              "LTZ TURBO AT": "—",
+              "Premier 2 PLUS (1,2 TURBO AT)": "+",
+              "Redline (1,2 TURBO AT)": "+"
+            }
+          },
+          {
+            "name": "Qoraytirilgan orqa old oyna",
+            "values": {
+              "3LT MT": "—",
+              "LTZ TURBO AT": "—",
+              "Premier 2 PLUS (1,2 TURBO AT)": "+",
+              "Redline (1,2 TURBO AT)": "+"
+            }
+          },
+          {
+            "name": "Qora Rangga Bo'yalgan Yon Oynalar",
+            "values": {
+              "3LT MT": "—",
+              "LTZ TURBO AT": "—",
+              "Premier 2 PLUS (1,2 TURBO AT)": "—",
+              "Redline (1,2 TURBO AT)": "+"
+            }
+          }
+        ]
+      },
+      {
+        "category": "ISSIQ OPTSIYALAR",
+        "specs": [
+          {
+            "name": "Isitiladigan orqa oyna",
+            "values": {
+              "3LT MT": "+",
+              "LTZ TURBO AT": "+",
+              "Premier 2 PLUS (1,2 TURBO AT)": "+",
+              "Redline (1,2 TURBO AT)": "+"
+            }
+          },
+          {
+            "name": "Tozalash qismini isitish",
+            "values": {
+              "3LT MT": "+",
+              "LTZ TURBO AT": "+",
+              "Premier 2 PLUS (1,2 TURBO AT)": "+",
+              "Redline (1,2 TURBO AT)": "+"
+            }
+          }
+        ]
+      }
+    ],
+    "highlights_list": []
+  },
+  "exterior": {
+    "title": "Chevrolet ONIX – Barchasi u haqida",
+    "intro": "",
+    "features": [
+      {
+        "title": "Eksteryer",
+        "description": "Ko’zga yaqqol tashlanuvchi dizayn detallari barchaning e’tiborini o’ziga tortishi aniq. Tashqi ko’rinish, ichki qulaylik hamda havfsizlik funksiyalarini ideal ravishda bir joyga to’plagan, aynan siz kutgan avtomobil siz uchun eng zarur, eng qadrli hamda eng sevimli “do’stingizga” aylanishi tabiiy",
+        "image": {
+          "original_url": "https://chevrolet.uz/assets/images/onix/exterior/02.jpg",
+          "local_path": "assets/images/onix/exterior/exterior-1-eksteryer-9c32d5.jpg"
+        }
+      },
+      {
+        "title": "Eksteryer",
+        "description": "LED kunduzi ishlaydigan chiroqlar, projektor uslubidagi faralar va LED orqa chiroqlar bilan yo'llaringizni yoqing. Bundan tashqari, oqshom sensori orqali faralarni avtomatik yoritish funktsiyasi bilan xavfsizligingizni oshiring.",
+        "image": {
+          "original_url": "https://chevrolet.uz/assets/images/onix/exterior/01.jpg",
+          "local_path": "assets/images/onix/exterior/exterior-2-eksteryer-f3a5b4.jpg"
+        }
+      },
+      {
+        "title": "Eksteryer",
+        "description": "Nafaqat hafvsizlik va dadil ko’rinish, sig’imlilik darajasining yuqoriligi ham alohida ta’kinlanishi kerak bo’lgan jihati deb aytish mumkin. Qayerga ketayotgan bo’lsangiz ham o’zingiz va atrofdagilaringiz uchun eng yaxshi taassurotlarni olishingizga ishonamiz.",
+        "image": {
+          "original_url": "https://chevrolet.uz/assets/images/onix/exterior/03.jpg",
+          "local_path": "assets/images/onix/exterior/exterior-3-eksteryer-f9fa5f.jpg"
+        }
+      }
+    ],
+    "images": [
+      {
+        "original_url": "https://chevrolet.uz/assets/images/onix/gallery/01.jpg",
+        "local_path": "assets/images/onix/exterior/exterior-extra-1-5861cd.jpg"
+      }
+    ]
+  },
+  "interior": {
+    "title": "Interior",
+    "intro": "",
+    "features": [
+      {
+        "title": "Yangilangan interyer",
+        "description": "Chevrolet ONIX avtomobilida uning boshqaruvini qulay va yoqimli qiladigan barcha qismlar mavjud.",
+        "image": {
+          "original_url": "https://chevrolet.uz/assets/images/onix/interior/02.jpg",
+          "local_path": "assets/images/onix/interior/interior-1-yangilangan-interyer-ea8969.jpg"
+        }
+      },
+      {
+        "title": "Yangilangan interyer",
+        "description": "Haydovchi uchun maksimal qulayliklarni o'zida mujassam etgan mashinada simsiz zaryadlash ham mavjud. Chevrolet ONIX siz uchun har doim qulaylik va tartib bo'ladigan zonani yaratadi",
+        "image": {
+          "original_url": "https://chevrolet.uz/assets/images/onix/interior/01.jpg",
+          "local_path": "assets/images/onix/interior/interior-2-yangilangan-interyer-71673e.jpg"
+        }
+      },
+      {
+        "title": "Yangilangan interyer",
+        "description": "Chevrolet ONIX displey ekranlari yuqori texnologiyali avtomobil dizaynining Markaziy qismidir va intuitiv boshqaruvga ega 8 dyuymli o'yin-kulgi ekrani premium va boshqaruv qulayligini oshiradi.",
+        "image": {
+          "original_url": "https://chevrolet.uz/assets/images/onix/interior/03.jpg",
+          "local_path": "assets/images/onix/interior/interior-3-yangilangan-interyer-bbbe41.jpg"
+        }
+      }
+    ],
+    "images": [
+      {
+        "original_url": "https://chevrolet.uz/assets/images/onix/interior/main-int.jpg",
+        "local_path": "assets/images/onix/interior/interior-extra-1-0321f3.jpg"
+      }
+    ]
+  },
+  "gallery": [
+    {
+      "original_url": "https://chevrolet.uz/assets/images/onix/gallery/01.jpg",
+      "local_path": "assets/images/onix/gallery/gallery-01-5861cd.jpg"
+    },
+    {
+      "original_url": "https://chevrolet.uz/assets/images/onix/gallery/02.jpg",
+      "local_path": "assets/images/onix/gallery/gallery-02-118493.jpg"
+    },
+    {
+      "original_url": "https://chevrolet.uz/assets/images/onix/gallery/03.jpg",
+      "local_path": "assets/images/onix/gallery/gallery-03-e8a90a.jpg"
+    },
+    {
+      "original_url": "https://chevrolet.uz/assets/images/onix/gallery/04.jpg",
+      "local_path": "assets/images/onix/gallery/gallery-04-c946e6.jpg"
+    },
+    {
+      "original_url": "https://chevrolet.uz/assets/images/onix/gallery/05.jpg",
+      "local_path": "assets/images/onix/gallery/gallery-05-d96912.jpg"
+    }
+  ],
+  "brochure_url": "https://chevrolet.uz/storage/images/price_catalog_uz/13/XxG4jezVO3HVjCQrIdj7a7NTxLwn2n8ZlH7B0jO7.pdf",
+  "scraped_at": "2026-12-02T09:49:20.309163+00:00"
+}

@@ -1,0 +1,721 @@
+{
+  "slug": "captiva",
+  "name": "Chevrolet Captiva",
+  "category": "SUV",
+  "source_url": "https://chevrolet.uz/captiva",
+  "page_title": "Chevrolet Captiva – butun oila uchun joy!",
+  "meta_description": "Chevrolet в Узбекистане сочетает американские инновации с узбекским колоритом, предлагая от экономных городских авто до мощных внедорожников. С передовыми технологиями и современным дизайном, Chevrolet стремится удовлетворять местные потребности, ведя к новым горизонтам.",
+  "key_specs": {
+    "starting_price": "264 900 000 so‘mdan",
+    "items": [
+      {
+        "label": "Boshlanish narxi",
+        "value": "264 900 000 so‘mdan"
+      },
+      {
+        "label": "Dvigatel",
+        "value": "1.5L Turbo"
+      },
+      {
+        "label": "Maksimal quvvat",
+        "value": "149 ot kuchi"
+      },
+      {
+        "label": "Uzatmalar qutisi",
+        "value": "CVT Variator"
+      }
+    ]
+  },
+  "hero": {
+    "heading": "Chevrolet Captiva",
+    "banner_heading": "CHEVROLET CAPTIVA",
+    "desktop_image": {
+      "original_url": "https://chevrolet.uz/assets/images/captiva/captiva-uz.jpg",
+      "local_path": "assets/images/captiva/hero/hero-desktop-8c2bb2.jpg"
+    },
+    "mobile_image": {
+      "original_url": "https://chevrolet.uz/assets/images/captiva/captiva-uz.jpg",
+      "local_path": "assets/images/captiva/hero/hero-mobile-8c2bb2.jpg"
+    }
+  },
+  "colors": [
+    {
+      "name": "Aurora Silver",
+      "hex": "#8E989E",
+      "image": {
+        "original_url": "https://chevrolet.uz/assets/images/captiva/colors/77U.png",
+        "local_path": "assets/images/captiva/colors/aurora-silver-d03b8c.png"
+      }
+    },
+    {
+      "name": "Star Twinkle Black",
+      "hex": "#000000",
+      "image": {
+        "original_url": "https://chevrolet.uz/assets/images/captiva/colors/GBA.png",
+        "local_path": "assets/images/captiva/colors/star-twinkle-black-7d1682.png"
+      }
+    },
+    {
+      "name": "Tuungsten Grey",
+      "hex": "#BFC6C8",
+      "image": {
+        "original_url": "https://chevrolet.uz/assets/images/captiva/colors/GIR.png",
+        "local_path": "assets/images/captiva/colors/tuungsten-grey-14e6c1.png"
+      }
+    },
+    {
+      "name": "Polar white",
+      "hex": "#efefef",
+      "image": {
+        "original_url": "https://chevrolet.uz/assets/images/captiva/colors/GSB.png",
+        "local_path": "assets/images/captiva/colors/polar-white-0593f1.png"
+      }
+    }
+  ],
+  "trims": [
+    {
+      "name": "LT2",
+      "price": "264 900 000 so‘m",
+      "old_price": "LT2 319 900 000 so‘m 264 900 000 so‘m",
+      "highlights": [
+        "Bluetooth / Hands Free",
+        "ABS - bloklanishga qarshi tormoz tizimi",
+        "Rul audio boshqaruvlari",
+        "Orqa anti-tuman chiroqlari",
+        "Reylinglar",
+        "10,4 dyuymli sensorli multimedia ekrani",
+        "Elektron barqarorlikni nazorat qilish tizimi(ESC)",
+        "7 o'rinli konfiguratsiya",
+        "Kruiz nazorati",
+        "18 dyumli g'ildirak disklari",
+        "Orqa to'xtash tizimlari",
+        "Markaziy qulf"
+      ],
+      "image": {
+        "original_url": "https://chevrolet.uz/storage/images/position/image/61/hARvOuv9Qy6lnDhWWweRqLL9H49GFGozh45e2AQ6.png",
+        "local_path": "assets/images/captiva/trims/1-lt2-025820.png"
+      }
+    },
+    {
+      "name": "PREMIER MY 2024",
+      "price": "289 900 000 so‘m",
+      "old_price": "349 900 000 so‘m 289 900 000 so‘m",
+      "highlights": [
+        "To‘liq o‘lchamli shtamplangan g‘ildiraklar",
+        "Bloklanishga qarshi tizim",
+        "Dvigatel karteri himoyasi",
+        "Orqa LED chiroqlar",
+        "6 ta xavfsizlik yostiqchasi",
+        "Doiraviy ko'rish tizimi (360 kamera)",
+        "Masofadan boshqariladigan markaziy qulflash tizimi",
+        "Old LED faralar",
+        "Shinalardagi bosimni monitoring qilish tizimi",
+        "Orqa ko'rish kamerasi",
+        "Old LED chiroqlar",
+        "Tepalikka chiqishga yordam berish tizimi"
+      ],
+      "image": {
+        "original_url": "https://chevrolet.uz/storage/images/position/image/62/AdvyngO2qKmmdlZ94Y6OQ1fYvqB5MeC3J5roclkV.png",
+        "local_path": "assets/images/captiva/trims/2-premier-my-2024-29894c.png"
+      }
+    },
+    {
+      "name": "PREMIER MY 2025",
+      "price": "294 900 000 so‘m",
+      "old_price": "349 900 000 so‘m 294 900 000 so‘m",
+      "highlights": [
+        "Interyerning perforatsiyasiz charm qoplamasi",
+        "Old o'rindiqlar mexanik moslashuvi",
+        "Interyerning charm qoplamasi",
+        "Orqa ko'rish kamerasi",
+        "Qo'l tormozi",
+        "Dinamiklar (4)",
+        "Old galogen faralar",
+        "Havo sovutgichi",
+        "5 o'rinli konfiguratsiya",
+        "Orqa to'xtash tizimlari"
+      ],
+      "image": {
+        "original_url": "https://chevrolet.uz/storage/images/position/image/60/l0LiJlD5b3mK63J8o2KkyaXEoCH28oEAYw4Cd7me.png",
+        "local_path": "assets/images/captiva/trims/3-premier-my-2025-343c6e.png"
+      }
+    }
+  ],
+  "specifications": {
+    "trims": [
+      "PREMIER MY 2025",
+      "LT2",
+      "PREMIER MY 2024"
+    ],
+    "trim_prices": {
+      "PREMIER MY 2025": "294 900 000 so‘m",
+      "LT2": "264 900 000 so‘m",
+      "PREMIER MY 2024": "289 900 000 so‘m"
+    },
+    "categories": [
+      {
+        "category": "XAVFSIZLIK",
+        "specs": [
+          {
+            "name": "Orqa to'xtash tizimlari",
+            "values": {
+              "PREMIER MY 2025": "+",
+              "LT2": "+",
+              "PREMIER MY 2024": "+"
+            }
+          },
+          {
+            "name": "Qo'l tormozi",
+            "values": {
+              "PREMIER MY 2025": "+",
+              "LT2": "+",
+              "PREMIER MY 2024": "—"
+            }
+          },
+          {
+            "name": "Orqa ko'rish kamerasi",
+            "values": {
+              "PREMIER MY 2025": "+",
+              "LT2": "+",
+              "PREMIER MY 2024": "+"
+            }
+          },
+          {
+            "name": "Immobilayzer",
+            "values": {
+              "PREMIER MY 2025": "—",
+              "LT2": "+",
+              "PREMIER MY 2024": "+"
+            }
+          },
+          {
+            "name": "ABS - bloklanishga qarshi tormoz tizimi",
+            "values": {
+              "PREMIER MY 2025": "—",
+              "LT2": "+",
+              "PREMIER MY 2024": "—"
+            }
+          },
+          {
+            "name": "Shinalardagi bosimni monitoring qilish tizimi",
+            "values": {
+              "PREMIER MY 2025": "—",
+              "LT2": "+",
+              "PREMIER MY 2024": "+"
+            }
+          },
+          {
+            "name": "Markaziy qulf",
+            "values": {
+              "PREMIER MY 2025": "—",
+              "LT2": "+",
+              "PREMIER MY 2024": "+"
+            }
+          },
+          {
+            "name": "EBD - tormoz kuchini taqsimlash tizimi",
+            "values": {
+              "PREMIER MY 2025": "—",
+              "LT2": "+",
+              "PREMIER MY 2024": "+"
+            }
+          },
+          {
+            "name": "Elektron barqarorlikni nazorat qilish tizimi(ESC)",
+            "values": {
+              "PREMIER MY 2025": "—",
+              "LT2": "+",
+              "PREMIER MY 2024": "+"
+            }
+          },
+          {
+            "name": "Dvigatel karteri himoyasi",
+            "values": {
+              "PREMIER MY 2025": "—",
+              "LT2": "+",
+              "PREMIER MY 2024": "+"
+            }
+          },
+          {
+            "name": "ISOFIX",
+            "values": {
+              "PREMIER MY 2025": "—",
+              "LT2": "+",
+              "PREMIER MY 2024": "+"
+            }
+          },
+          {
+            "name": "Masofadan boshqariladigan markaziy qulflash tizimi",
+            "values": {
+              "PREMIER MY 2025": "—",
+              "LT2": "+",
+              "PREMIER MY 2024": "+"
+            }
+          },
+          {
+            "name": "6 ta xavfsizlik yostiqchasi",
+            "values": {
+              "PREMIER MY 2025": "—",
+              "LT2": "+",
+              "PREMIER MY 2024": "+"
+            }
+          },
+          {
+            "name": "Doiraviy ko'rish tizimi (360 kamera)",
+            "values": {
+              "PREMIER MY 2025": "—",
+              "LT2": "—",
+              "PREMIER MY 2024": "+"
+            }
+          },
+          {
+            "name": "Old to'xtash sensorlari",
+            "values": {
+              "PREMIER MY 2025": "—",
+              "LT2": "—",
+              "PREMIER MY 2024": "+"
+            }
+          },
+          {
+            "name": "Tepalikka chiqishga yordam berish tizimi",
+            "values": {
+              "PREMIER MY 2025": "—",
+              "LT2": "—",
+              "PREMIER MY 2024": "+"
+            }
+          },
+          {
+            "name": "Bloklanishga qarshi tizim",
+            "values": {
+              "PREMIER MY 2025": "—",
+              "LT2": "—",
+              "PREMIER MY 2024": "+"
+            }
+          },
+          {
+            "name": "Yorug'lik sensori",
+            "values": {
+              "PREMIER MY 2025": "—",
+              "LT2": "—",
+              "PREMIER MY 2024": "+"
+            }
+          }
+        ]
+      },
+      {
+        "category": "QULAYLIK",
+        "specs": [
+          {
+            "name": "Havo sovutgichi",
+            "values": {
+              "PREMIER MY 2025": "+",
+              "LT2": "+",
+              "PREMIER MY 2024": "—"
+            }
+          },
+          {
+            "name": "Old o'rindiqlar mexanik moslashuvi",
+            "values": {
+              "PREMIER MY 2025": "+",
+              "LT2": "—",
+              "PREMIER MY 2024": "—"
+            }
+          },
+          {
+            "name": "Interyerning charm qoplamasi",
+            "values": {
+              "PREMIER MY 2025": "+",
+              "LT2": "—",
+              "PREMIER MY 2024": "—"
+            }
+          },
+          {
+            "name": "7 o'rindiqli umumiy konfiguratsiya, uch kishi uchun ajratilgan ikkinchi qator (RH40/LH60) , ikki kishi uchun uchinchi qator (RH50/LH50)",
+            "values": {
+              "PREMIER MY 2025": "—",
+              "LT2": "+",
+              "PREMIER MY 2024": "+"
+            }
+          },
+          {
+            "name": "Salonga kalitsiz kirish",
+            "values": {
+              "PREMIER MY 2025": "—",
+              "LT2": "+",
+              "PREMIER MY 2024": "+"
+            }
+          },
+          {
+            "name": "Dvigatelni kalitsiz ishga tushirish",
+            "values": {
+              "PREMIER MY 2025": "—",
+              "LT2": "+",
+              "PREMIER MY 2024": "+"
+            }
+          },
+          {
+            "name": "Kruiz nazorati",
+            "values": {
+              "PREMIER MY 2025": "—",
+              "LT2": "+",
+              "PREMIER MY 2024": "+"
+            }
+          },
+          {
+            "name": "Old markaziy qo'l osti suyanchig'i",
+            "values": {
+              "PREMIER MY 2025": "—",
+              "LT2": "+",
+              "PREMIER MY 2024": "+"
+            }
+          },
+          {
+            "name": "Interyerning perforatsiyali sun'iy charm qoplamasi",
+            "values": {
+              "PREMIER MY 2025": "—",
+              "LT2": "+",
+              "PREMIER MY 2024": "+"
+            }
+          },
+          {
+            "name": "Elektron to'xtash tormozi",
+            "values": {
+              "PREMIER MY 2025": "—",
+              "LT2": "—",
+              "PREMIER MY 2024": "+"
+            }
+          },
+          {
+            "name": "Harorat nazorati",
+            "values": {
+              "PREMIER MY 2025": "—",
+              "LT2": "—",
+              "PREMIER MY 2024": "+"
+            }
+          },
+          {
+            "name": "Oldingi o'rindiqlarni elektron moslash",
+            "values": {
+              "PREMIER MY 2025": "—",
+              "LT2": "—",
+              "PREMIER MY 2024": "+"
+            }
+          },
+          {
+            "name": "Panoramali lyuk",
+            "values": {
+              "PREMIER MY 2025": "—",
+              "LT2": "—",
+              "PREMIER MY 2024": "+"
+            }
+          }
+        ]
+      },
+      {
+        "category": "MULTIMEDIA",
+        "specs": [
+          {
+            "name": "Dinamiklar (4)",
+            "values": {
+              "PREMIER MY 2025": "+",
+              "LT2": "+",
+              "PREMIER MY 2024": "—"
+            }
+          },
+          {
+            "name": "Rul audio boshqaruvlari",
+            "values": {
+              "PREMIER MY 2025": "—",
+              "LT2": "+",
+              "PREMIER MY 2024": "+"
+            }
+          },
+          {
+            "name": "10,4 dyuymli sensorli multimedia ekrani",
+            "values": {
+              "PREMIER MY 2025": "—",
+              "LT2": "+",
+              "PREMIER MY 2024": "+"
+            }
+          },
+          {
+            "name": "7 dyuymli qurilmalar paneli rangli ekrani",
+            "values": {
+              "PREMIER MY 2025": "—",
+              "LT2": "+",
+              "PREMIER MY 2024": "+"
+            }
+          },
+          {
+            "name": "Bluetooth / Hands Free",
+            "values": {
+              "PREMIER MY 2025": "—",
+              "LT2": "+",
+              "PREMIER MY 2024": "+"
+            }
+          },
+          {
+            "name": "Orqa yon panelga o'rnatilgan qo'shimcha USB port",
+            "values": {
+              "PREMIER MY 2025": "—",
+              "LT2": "—",
+              "PREMIER MY 2024": "+"
+            }
+          },
+          {
+            "name": "Dinamiklar ( 6 )",
+            "values": {
+              "PREMIER MY 2025": "—",
+              "LT2": "—",
+              "PREMIER MY 2024": "+"
+            }
+          }
+        ]
+      },
+      {
+        "category": "EKSTERYER",
+        "specs": [
+          {
+            "name": "Old galogen faralar",
+            "values": {
+              "PREMIER MY 2025": "+",
+              "LT2": "+",
+              "PREMIER MY 2024": "—"
+            }
+          },
+          {
+            "name": "Reylinglar",
+            "values": {
+              "PREMIER MY 2025": "—",
+              "LT2": "+",
+              "PREMIER MY 2024": "+"
+            }
+          },
+          {
+            "name": "18 dyumli g'ildirak disklari",
+            "values": {
+              "PREMIER MY 2025": "—",
+              "LT2": "+",
+              "PREMIER MY 2024": "+"
+            }
+          },
+          {
+            "name": "To‘liq o‘lchamli shtamplangan g‘ildiraklar",
+            "values": {
+              "PREMIER MY 2025": "—",
+              "LT2": "+",
+              "PREMIER MY 2024": "+"
+            }
+          },
+          {
+            "name": "Orqa LED chiroqlar",
+            "values": {
+              "PREMIER MY 2025": "—",
+              "LT2": "+",
+              "PREMIER MY 2024": "+"
+            }
+          },
+          {
+            "name": "LED kunduzgi chiroqlar",
+            "values": {
+              "PREMIER MY 2025": "—",
+              "LT2": "+",
+              "PREMIER MY 2024": "—"
+            }
+          },
+          {
+            "name": "Old anti-tuman chiroqlari",
+            "values": {
+              "PREMIER MY 2025": "—",
+              "LT2": "+",
+              "PREMIER MY 2024": "+"
+            }
+          },
+          {
+            "name": "Orqa anti-tuman chiroqlari",
+            "values": {
+              "PREMIER MY 2025": "—",
+              "LT2": "+",
+              "PREMIER MY 2024": "+"
+            }
+          },
+          {
+            "name": "Old LED chiroqlar",
+            "values": {
+              "PREMIER MY 2025": "—",
+              "LT2": "—",
+              "PREMIER MY 2024": "+"
+            }
+          },
+          {
+            "name": "Kunduzgi LED chiroqlar",
+            "values": {
+              "PREMIER MY 2025": "—",
+              "LT2": "—",
+              "PREMIER MY 2024": "+"
+            }
+          },
+          {
+            "name": "Old LED faralar",
+            "values": {
+              "PREMIER MY 2025": "—",
+              "LT2": "—",
+              "PREMIER MY 2024": "+"
+            }
+          }
+        ]
+      },
+      {
+        "category": "Funksionallik",
+        "specs": [
+          {
+            "name": "O'zgaruvchan start/stop tizimi",
+            "values": {
+              "PREMIER MY 2025": "—",
+              "LT2": "+",
+              "PREMIER MY 2024": "—"
+            }
+          },
+          {
+            "name": "Old o'rindiqlarni mexanik sozlash",
+            "values": {
+              "PREMIER MY 2025": "—",
+              "LT2": "+",
+              "PREMIER MY 2024": "—"
+            }
+          }
+        ]
+      },
+      {
+        "category": "INTERYER",
+        "specs": [
+          {
+            "name": "5 o'rinli konfiguratsiya",
+            "values": {
+              "PREMIER MY 2025": "+",
+              "LT2": "—",
+              "PREMIER MY 2024": "—"
+            }
+          },
+          {
+            "name": "Interyerning perforatsiyasiz charm qoplamasi",
+            "values": {
+              "PREMIER MY 2025": "+",
+              "LT2": "—",
+              "PREMIER MY 2024": "—"
+            }
+          },
+          {
+            "name": "7 o'rinli konfiguratsiya",
+            "values": {
+              "PREMIER MY 2025": "—",
+              "LT2": "+",
+              "PREMIER MY 2024": "+"
+            }
+          }
+        ]
+      }
+    ],
+    "highlights_list": []
+  },
+  "exterior": {
+    "title": "Kenglik, ishonch va texnologiya — oilaviy SUV’dan kutganingizning barchasi",
+    "intro": "",
+    "features": [
+      {
+        "title": "PANORAMA",
+        "description": "Panoramali lyukka ega bo'lgan avtomobilning tashqi ko'rinishidan ko'ra chiroyli va jozibali narsa yo'q!",
+        "image": {
+          "original_url": "https://chevrolet.uz/assets/images/captiva/exterior/ex-25.jpg",
+          "local_path": "assets/images/captiva/exterior/exterior-1-panorama-486dcb.jpg"
+        }
+      },
+      {
+        "title": "18 dyuymli yengil quyma disklar",
+        "description": "18 dyuymli yengil quyma disklar",
+        "image": {
+          "original_url": "https://chevrolet.uz/assets/images/captiva/exterior/ex-3.jpg",
+          "local_path": "assets/images/captiva/exterior/exterior-2-18-dyuymli-yengil-quyma-d-2577b0.jpg"
+        }
+      },
+      {
+        "title": "SVETODIOD AVTOMOBIL FARALARI",
+        "description": "Svetodiod LED faralar sizga sayohatingiz uchun zarur bo'lgan stilni qo'shadi.",
+        "image": {
+          "original_url": "https://chevrolet.uz/assets/images/captiva/exterior/ex-4.jpg",
+          "local_path": "assets/images/captiva/exterior/exterior-3-svetodiod-avtomobil-faral-cb3500.jpg"
+        }
+      }
+    ],
+    "images": [
+      {
+        "original_url": "https://chevrolet.uz/assets/images/captiva/gallery/3.jpg",
+        "local_path": "assets/images/captiva/exterior/exterior-extra-1-923a1a.jpg"
+      }
+    ]
+  },
+  "interior": {
+    "title": "Har kuni uchun qulay va moslashuvchan joy",
+    "intro": "",
+    "features": [
+      {
+        "title": "ORQA KO'RINISH KAMERASI",
+        "description": "10,4 dyuymli sensorli ekran Chevrolet Captiva axborot-ko'ngilochar tizimining yuragi hisoblanadi. Bundan tashqari, u orqa ko'rish kamerasi yordamida atrof-muhitni yaxshiroq ko'rish imkonini beradi.",
+        "image": {
+          "original_url": "https://chevrolet.uz/assets/images/captiva/interior/interyer1.jpg",
+          "local_path": "assets/images/captiva/interior/interior-1-orqa-ko-rinish-kamerasi-a2100a.jpg"
+        }
+      },
+      {
+        "title": "QULAY JOYLASHING",
+        "description": "Haydovchi o'rindig'ida bo'lganingizda, 6 tomonlama elektr boshqaruvi yordamida optimal boshqaruv darajasini osongina topishingiz mumkin.",
+        "image": {
+          "original_url": "https://chevrolet.uz/assets/images/captiva/interior/interyer2.jpg",
+          "local_path": "assets/images/captiva/interior/interior-2-qulay-joylashing-1eee67.jpg"
+        }
+      },
+      {
+        "title": "ELEKTR TO'XTASH TORMOZI",
+        "description": "Chevrolet Captiva ajoyib Markaziy konsolda joylashgan qulay elektr to'xtash tormoz tugmasi bilan jihozlangan.",
+        "image": {
+          "original_url": "https://chevrolet.uz/assets/images/captiva/interior/interyer3.jpg",
+          "local_path": "assets/images/captiva/interior/interior-3-elektr-to-xtash-tormozi-56e818.jpg"
+        }
+      }
+    ],
+    "images": [
+      {
+        "original_url": "https://chevrolet.uz/assets/images/captiva/big/interior/1.jpg",
+        "local_path": "assets/images/captiva/interior/interior-extra-1-72268b.jpg"
+      }
+    ]
+  },
+  "gallery": [
+    {
+      "original_url": "https://chevrolet.uz/assets/images/captiva/small/exterior/1.jpg",
+      "local_path": "assets/images/captiva/gallery/gallery-01-06e6eb.jpg"
+    },
+    {
+      "original_url": "https://chevrolet.uz/assets/images/captiva/small/exterior/2.jpg",
+      "local_path": "assets/images/captiva/gallery/gallery-02-e9b430.jpg"
+    },
+    {
+      "original_url": "https://chevrolet.uz/assets/images/captiva/small/exterior/3.jpg",
+      "local_path": "assets/images/captiva/gallery/gallery-03-30996e.jpg"
+    },
+    {
+      "original_url": "https://chevrolet.uz/assets/images/captiva/small/exterior/4.jpg",
+      "local_path": "assets/images/captiva/gallery/gallery-04-a3d4f9.jpg"
+    },
+    {
+      "original_url": "https://chevrolet.uz/assets/images/captiva/small/exterior/5.jpg",
+      "local_path": "assets/images/captiva/gallery/gallery-05-1e78df.jpg"
+    },
+    {
+      "original_url": "https://chevrolet.uz/assets/images/captiva/small/exterior/6.jpg",
+      "local_path": "assets/images/captiva/gallery/gallery-06-ccff75.jpg"
+    }
+  ],
+  "brochure_url": "https://chevrolet.uz/storage/images/price_catalog_uz/15/X02o4tFXE7iQtSgMm2qkR1OBbWxUB5THyGZ66hvn.pdf",
+  "scraped_at": "2026-12-02T09:49:16.032963+00:00"
+}

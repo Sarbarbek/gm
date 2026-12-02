@@ -1,0 +1,27 @@
+export const APP_CONFIG = {
+  SESSION_COOKIE_NAME: "gm_admin_session",
+  SESSION_TTL_SECONDS: 60 * 60 * 24 * 7, // 7 days
+  DEFAULT_CAR_IMAGE: "/images/tracker/colors/summit-white-6eb137.png",
+  HOTLINE_PHONE: "+998 78 141 77 77",
+  CONTACT_EMAIL: "info@chevrolet.uz",
+  CREDIT_TERM_OPTIONS: [12, 24, 36, 48, 60] as const,
+  DEFAULT_DOWN_PAYMENT_PERCENT: 25,
+  DEFAULT_LOAN_TERM_MONTHS: 36,
+  DEFAULT_INTEREST_RATE: 22,
+  REGIONS: [
+    "Toshkent shahri",
+    "Toshkent viloyati",
+    "Samarqand",
+    "Buxoro",
+    "Farg'ona",
+    "Andijon",
+    "Namangan",
+    "Xorazm",
+    "Qashqadaryo",
+    "Surxondaryo",
+    "Navoiy",
+    "Jizzax",
+    "Sirdaryo",
+    "Qoraqalpog'iston",
+  ] as const,
+} as const;

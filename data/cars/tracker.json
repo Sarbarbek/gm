@@ -1,0 +1,1012 @@
+{
+  "slug": "tracker",
+  "name": "Chevrolet Tracker",
+  "category": "SUV",
+  "source_url": "https://chevrolet.uz/tracker",
+  "page_title": "Chevrolet Tracker – zamonaviy va shinam!",
+  "meta_description": "Chevrolet в Узбекистане сочетает американские инновации с узбекским колоритом, предлагая от экономных городских авто до мощных внедорожников. С передовыми технологиями и современным дизайном, Chevrolet стремится удовлетворять местные потребности, ведя к новым горизонтам.",
+  "key_specs": {
+    "starting_price": "198 451 360 so‘mdan",
+    "items": [
+      {
+        "label": "Boshlanish narxi",
+        "value": "198 451 360 so‘mdan"
+      },
+      {
+        "label": "Dvigatel",
+        "value": "1.2L Turbo"
+      },
+      {
+        "label": "Maksimal quvvat",
+        "value": "132 ot kuchi"
+      },
+      {
+        "label": "Uzatmalar qutisi",
+        "value": "6AT"
+      }
+    ]
+  },
+  "hero": {
+    "heading": "Chevrolet Tracker",
+    "banner_heading": "CHEVROLET TRACKER",
+    "desktop_image": {
+      "original_url": "https://chevrolet.uz/assets/images/tracker/tracker_uz.jpg",
+      "local_path": "assets/images/tracker/hero/hero-desktop-fb42ba.jpg"
+    },
+    "mobile_image": {
+      "original_url": "https://chevrolet.uz/assets/images/tracker/tracker_uz.jpg",
+      "local_path": "assets/images/tracker/hero/hero-mobile-fb42ba.jpg"
+    }
+  },
+  "colors": [
+    {
+      "name": "Summit White",
+      "hex": "#efefef",
+      "image": {
+        "original_url": "https://chevrolet.uz/assets/images/tracker/colors/07.png",
+        "local_path": "assets/images/tracker/colors/summit-white-6eb137.png"
+      }
+    },
+    {
+      "name": "Red-E or Not Red",
+      "hex": "red",
+      "image": {
+        "original_url": "https://chevrolet.uz/assets/images/tracker/colors/03.png",
+        "local_path": "assets/images/tracker/colors/red-e-or-not-red-0c1996.png"
+      }
+    },
+    {
+      "name": "Pow Zinga Met",
+      "hex": "#045f89",
+      "image": {
+        "original_url": "https://chevrolet.uz/assets/images/tracker/colors/04.png",
+        "local_path": "assets/images/tracker/colors/pow-zinga-met-9be0da.png"
+      }
+    },
+    {
+      "name": "Switchblade Silver",
+      "hex": "#767a7c",
+      "image": {
+        "original_url": "https://chevrolet.uz/assets/images/tracker/colors/06.png",
+        "local_path": "assets/images/tracker/colors/switchblade-silver-2efc6e.png"
+      }
+    },
+    {
+      "name": "Darkmoon Blue",
+      "hex": "#131725",
+      "image": {
+        "original_url": "https://chevrolet.uz/assets/images/tracker/colors/05.png",
+        "local_path": "assets/images/tracker/colors/darkmoon-blue-5af5b1.png"
+      }
+    },
+    {
+      "name": "Satin Steel Grey",
+      "hex": "#dadcdd",
+      "image": {
+        "original_url": "https://chevrolet.uz/assets/images/tracker/colors/02.png",
+        "local_path": "assets/images/tracker/colors/satin-steel-grey-f8dfbf.png"
+      }
+    }
+  ],
+  "trims": [
+    {
+      "name": "LS PLUS",
+      "price": "198 451 360 so‘m",
+      "old_price": "220 951 360 so‘m 198 451 360 so‘m",
+      "highlights": [
+        "Dinamiklar (4)",
+        "Old markaziy qo'l osti suyanchig'i",
+        "Kuzov rangiga bo'yalgan yon oynalar",
+        "Orqa galogen chiroqlar",
+        "Tezlikni cheklovchi",
+        "Bloklanishga qarshi tizim",
+        "Shinalardagi bosimni monitoring qilish tizimi",
+        "LED kunduzgi chiroqlar",
+        "Filtrli havo sovutgich",
+        "ISOFIX",
+        "Old o'rindiqlar mexanik moslashuvi",
+        "Elektron barqarorlikni nazorat qilish tizimi(ESC)"
+      ],
+      "image": {
+        "original_url": "https://chevrolet.uz/storage/images/position/image/48/jC9CdYhFmmmAw6IAyyeChqzaP6clGhgtpyPbUwsL.png",
+        "local_path": "assets/images/tracker/trims/1-ls-plus-17bcea.png"
+      }
+    },
+    {
+      "name": "LTZ PLUS",
+      "price": "209 108 480 so‘m",
+      "old_price": "244 108 480 so‘m 209 108 480 so‘m",
+      "highlights": [
+        "Old yo'lovchi uchun old xavfsizlik yostiqchasi",
+        "Galogen faralar",
+        "Elektron barqarorlikni nazorat qilish tizimi(ESC)",
+        "Qurilmalar panelidagi rangsiz ekran",
+        "Orqa galogen chiroqlar",
+        "Orqa ko'rish kamerasi",
+        "Elektron oynalar (pastga/tepaga)",
+        "Quyosh nuridan himoyalovchi oynali qopqoq",
+        "Old o'rindiqlarni mexanik sozlash",
+        "Rul balandligini moslashtirish",
+        "Immobilayzer",
+        "Haydovchi tomonidan o‘rindiq suyanchig‘i va yostiqchasini to‘g‘irlash imkoniyati"
+      ],
+      "image": {
+        "original_url": "https://chevrolet.uz/storage/images/position/image/49/6j86OMzTuBkvxxZOKmNOnnAI0MxMuydldjYKgOX6.png",
+        "local_path": "assets/images/tracker/trims/2-ltz-plus-629dec.png"
+      }
+    },
+    {
+      "name": "PREMIER PLUS",
+      "price": "227 656 160 so‘m",
+      "old_price": "272 656 160 so‘m 227 656 160 so‘m",
+      "highlights": [
+        "Immobilayzer",
+        "Korpus rangidagi xromlangan tutqichlar",
+        "Qurilmalar panelidagi rangli ekran",
+        "Qoraytirilgan orqa old oyna",
+        "Orqa o'rindiq qo'l osti suyanchig'i",
+        "Rul balandligini moslashtirish",
+        "Rul orqali audio boshqaruvlar",
+        "Kombinatsiyalangan o'rindiq qoplamasi (mato/charm)",
+        "Haydovchi old xavfsizlik yostiqchasi",
+        "Dinamiklar ( 6 )",
+        "Markaziy qulf",
+        "Radiator panjarasi (xromlangan)"
+      ],
+      "image": {
+        "original_url": "https://chevrolet.uz/storage/images/position/image/50/OfKdudmpXrGaeGIgl2pblRhmeXdQrAA3JVO295PK.png",
+        "local_path": "assets/images/tracker/trims/3-premier-plus-609230.png"
+      }
+    },
+    {
+      "name": "REDLINE",
+      "price": "235 474 080 so‘m",
+      "old_price": "282 474 080 so‘m 235 474 080 so‘m",
+      "highlights": [
+        "Haydovchi old xavfsizlik yostiqchasi",
+        "Panoramali lyuk",
+        "Yomg'ir sensori",
+        "Orqa salonning yon va parda xavfsizlik yostiqchalari",
+        "Elektron sozlanuvchan yon orqani ko'rish oynalari",
+        "Korpus rangidagi xromlangan tutqichlar",
+        "Kombinatsiyalangan o'rindiq qoplamasi (mato/charm)",
+        "Bloklanishga qarshi tizim",
+        "Yengil quyma gʻildiraklar 17 (RedLine)",
+        "Sensorli rangli ekranli audio tizim 8 dyuym",
+        "Old tarafdan to'qnashuv haqida ogohlantirish",
+        "Immobilayzer"
+      ],
+      "image": {
+        "original_url": "https://chevrolet.uz/storage/images/position/image/51/NKX75OAsKzuqZqEtptgM1xRscLdDSJgrd3DttkYT.png",
+        "local_path": "assets/images/tracker/trims/4-redline-c9d397.png"
+      }
+    }
+  ],
+  "specifications": {
+    "trims": [
+      "LS PLUS",
+      "LTZ PLUS",
+      "PREMIER PLUS",
+      "REDLINE"
+    ],
+    "trim_prices": {
+      "LS PLUS": "198 451 360 so‘m",
+      "LTZ PLUS": "209 108 480 so‘m",
+      "PREMIER PLUS": "227 656 160 so‘m",
+      "REDLINE": "235 474 080 so‘m"
+    },
+    "categories": [
+      {
+        "category": "XAVFSIZLIK",
+        "specs": [
+          {
+            "name": "Bloklanishga qarshi tizim",
+            "values": {
+              "LS PLUS": "+",
+              "LTZ PLUS": "+",
+              "PREMIER PLUS": "+",
+              "REDLINE": "+"
+            }
+          },
+          {
+            "name": "Elektron barqarorlikni nazorat qilish tizimi(ESC)",
+            "values": {
+              "LS PLUS": "+",
+              "LTZ PLUS": "+",
+              "PREMIER PLUS": "+",
+              "REDLINE": "+"
+            }
+          },
+          {
+            "name": "ISOFIX",
+            "values": {
+              "LS PLUS": "+",
+              "LTZ PLUS": "+",
+              "PREMIER PLUS": "+",
+              "REDLINE": "+"
+            }
+          },
+          {
+            "name": "Old yo'lovchi uchun old xavfsizlik yostiqchasi",
+            "values": {
+              "LS PLUS": "+",
+              "LTZ PLUS": "+",
+              "PREMIER PLUS": "+",
+              "REDLINE": "+"
+            }
+          },
+          {
+            "name": "Markaziy qulf",
+            "values": {
+              "LS PLUS": "+",
+              "LTZ PLUS": "+",
+              "PREMIER PLUS": "+",
+              "REDLINE": "+"
+            }
+          },
+          {
+            "name": "Haydovchi old xavfsizlik yostiqchasi",
+            "values": {
+              "LS PLUS": "+",
+              "LTZ PLUS": "+",
+              "PREMIER PLUS": "+",
+              "REDLINE": "+"
+            }
+          },
+          {
+            "name": "Tepalikka chiqishga yordam berish tizimi",
+            "values": {
+              "LS PLUS": "+",
+              "LTZ PLUS": "+",
+              "PREMIER PLUS": "+",
+              "REDLINE": "+"
+            }
+          },
+          {
+            "name": "Dvigatel karteri himoyasi",
+            "values": {
+              "LS PLUS": "+",
+              "LTZ PLUS": "+",
+              "PREMIER PLUS": "+",
+              "REDLINE": "+"
+            }
+          },
+          {
+            "name": "Shinalardagi bosimni monitoring qilish tizimi",
+            "values": {
+              "LS PLUS": "+",
+              "LTZ PLUS": "+",
+              "PREMIER PLUS": "+",
+              "REDLINE": "+"
+            }
+          },
+          {
+            "name": "Immobilayzer",
+            "values": {
+              "LS PLUS": "+",
+              "LTZ PLUS": "+",
+              "PREMIER PLUS": "+",
+              "REDLINE": "+"
+            }
+          },
+          {
+            "name": "Orqa salonning yon va parda xavfsizlik yostiqchalari",
+            "values": {
+              "LS PLUS": "—",
+              "LTZ PLUS": "+",
+              "PREMIER PLUS": "+",
+              "REDLINE": "+"
+            }
+          },
+          {
+            "name": "Old salonning yon va parda xavfsizlik yostiqchalari",
+            "values": {
+              "LS PLUS": "—",
+              "LTZ PLUS": "+",
+              "PREMIER PLUS": "+",
+              "REDLINE": "+"
+            }
+          },
+          {
+            "name": "Ko'r nuqta monitoringi",
+            "values": {
+              "LS PLUS": "—",
+              "LTZ PLUS": "+",
+              "PREMIER PLUS": "+",
+              "REDLINE": "+"
+            }
+          },
+          {
+            "name": "Orqa ko'rish kamerasi",
+            "values": {
+              "LS PLUS": "—",
+              "LTZ PLUS": "+",
+              "PREMIER PLUS": "+",
+              "REDLINE": "+"
+            }
+          },
+          {
+            "name": "Yorug'lik sensori",
+            "values": {
+              "LS PLUS": "—",
+              "LTZ PLUS": "+",
+              "PREMIER PLUS": "+",
+              "REDLINE": "+"
+            }
+          },
+          {
+            "name": "Oldindagi keyingi avtomobilgacha bo'lgan masofa ko'rsatkichi",
+            "values": {
+              "LS PLUS": "—",
+              "LTZ PLUS": "—",
+              "PREMIER PLUS": "+",
+              "REDLINE": "+"
+            }
+          },
+          {
+            "name": "Yomg'ir sensori",
+            "values": {
+              "LS PLUS": "—",
+              "LTZ PLUS": "—",
+              "PREMIER PLUS": "+",
+              "REDLINE": "+"
+            }
+          },
+          {
+            "name": "Past tezlikda avtomatik tormoz tizimi",
+            "values": {
+              "LS PLUS": "—",
+              "LTZ PLUS": "—",
+              "PREMIER PLUS": "+",
+              "REDLINE": "+"
+            }
+          },
+          {
+            "name": "Yarim avtomatik to'xtash",
+            "values": {
+              "LS PLUS": "—",
+              "LTZ PLUS": "—",
+              "PREMIER PLUS": "+",
+              "REDLINE": "+"
+            }
+          },
+          {
+            "name": "Old tarafdan to'qnashuv haqida ogohlantirish",
+            "values": {
+              "LS PLUS": "—",
+              "LTZ PLUS": "—",
+              "PREMIER PLUS": "+",
+              "REDLINE": "+"
+            }
+          }
+        ]
+      },
+      {
+        "category": "QULAYLIK",
+        "specs": [
+          {
+            "name": "O'rindiqlar uchun mato qoplamasi (Jet Black)",
+            "values": {
+              "LS PLUS": "+",
+              "LTZ PLUS": "—",
+              "PREMIER PLUS": "—",
+              "REDLINE": "—"
+            }
+          },
+          {
+            "name": "Rulni moslashtirish",
+            "values": {
+              "LS PLUS": "+",
+              "LTZ PLUS": "+",
+              "PREMIER PLUS": "+",
+              "REDLINE": "+"
+            }
+          },
+          {
+            "name": "Old markaziy qo'l osti suyanchig'i",
+            "values": {
+              "LS PLUS": "+",
+              "LTZ PLUS": "—",
+              "PREMIER PLUS": "—",
+              "REDLINE": "—"
+            }
+          },
+          {
+            "name": "Tezlikni cheklovchi",
+            "values": {
+              "LS PLUS": "+",
+              "LTZ PLUS": "+",
+              "PREMIER PLUS": "—",
+              "REDLINE": "+"
+            }
+          },
+          {
+            "name": "Yukxona tokchasi",
+            "values": {
+              "LS PLUS": "+",
+              "LTZ PLUS": "+",
+              "PREMIER PLUS": "+",
+              "REDLINE": "+"
+            }
+          },
+          {
+            "name": "Old o'rindiqlar mexanik moslashuvi",
+            "values": {
+              "LS PLUS": "+",
+              "LTZ PLUS": "—",
+              "PREMIER PLUS": "—",
+              "REDLINE": "—"
+            }
+          },
+          {
+            "name": "Elektron oynalar (pastga/tepaga)",
+            "values": {
+              "LS PLUS": "+",
+              "LTZ PLUS": "+",
+              "PREMIER PLUS": "+",
+              "REDLINE": "+"
+            }
+          },
+          {
+            "name": "Elektron sozlanuvchan yon orqani ko'rish oynalari",
+            "values": {
+              "LS PLUS": "+",
+              "LTZ PLUS": "+",
+              "PREMIER PLUS": "+",
+              "REDLINE": "+"
+            }
+          },
+          {
+            "name": "Rul balandligini moslashtirish",
+            "values": {
+              "LS PLUS": "+",
+              "LTZ PLUS": "+",
+              "PREMIER PLUS": "+",
+              "REDLINE": "+"
+            }
+          },
+          {
+            "name": "Filtrli havo sovutgich",
+            "values": {
+              "LS PLUS": "+",
+              "LTZ PLUS": "+",
+              "PREMIER PLUS": "—",
+              "REDLINE": "—"
+            }
+          },
+          {
+            "name": "Haydovchi tomonidan o‘rindiq suyanchig‘i va yostiqchasini to‘g‘irlash imkoniyati",
+            "values": {
+              "LS PLUS": "—",
+              "LTZ PLUS": "+",
+              "PREMIER PLUS": "+",
+              "REDLINE": "—"
+            }
+          },
+          {
+            "name": "Salonga kalitsiz kirish",
+            "values": {
+              "LS PLUS": "—",
+              "LTZ PLUS": "+",
+              "PREMIER PLUS": "+",
+              "REDLINE": "+"
+            }
+          },
+          {
+            "name": "Kruiz nazorati",
+            "values": {
+              "LS PLUS": "—",
+              "LTZ PLUS": "+",
+              "PREMIER PLUS": "+",
+              "REDLINE": "+"
+            }
+          },
+          {
+            "name": "Old markaziy qo'l osti suyanchig'i",
+            "values": {
+              "LS PLUS": "—",
+              "LTZ PLUS": "+",
+              "PREMIER PLUS": "+",
+              "REDLINE": "+"
+            }
+          },
+          {
+            "name": "Kombinatsiyalangan o'rindiq qoplamasi (mato/charm)",
+            "values": {
+              "LS PLUS": "—",
+              "LTZ PLUS": "+",
+              "PREMIER PLUS": "+",
+              "REDLINE": "+"
+            }
+          },
+          {
+            "name": "Quyosh nuridan himoyalovchi oynali qopqoq",
+            "values": {
+              "LS PLUS": "—",
+              "LTZ PLUS": "+",
+              "PREMIER PLUS": "+",
+              "REDLINE": "+"
+            }
+          },
+          {
+            "name": "Dvigatelni kalitsiz ishlatish start/stop",
+            "values": {
+              "LS PLUS": "—",
+              "LTZ PLUS": "+",
+              "PREMIER PLUS": "+",
+              "REDLINE": "+"
+            }
+          },
+          {
+            "name": "Orqa o'rindiq qo'l osti suyanchig'i",
+            "values": {
+              "LS PLUS": "—",
+              "LTZ PLUS": "—",
+              "PREMIER PLUS": "+",
+              "REDLINE": "+"
+            }
+          },
+          {
+            "name": "6 yoʻnalishda elektron sozlagichli haydovchi oʻrindigʻi",
+            "values": {
+              "LS PLUS": "—",
+              "LTZ PLUS": "—",
+              "PREMIER PLUS": "+",
+              "REDLINE": "+"
+            }
+          },
+          {
+            "name": "Harorat nazorati",
+            "values": {
+              "LS PLUS": "—",
+              "LTZ PLUS": "—",
+              "PREMIER PLUS": "+",
+              "REDLINE": "+"
+            }
+          },
+          {
+            "name": "Panoramali lyuk",
+            "values": {
+              "LS PLUS": "—",
+              "LTZ PLUS": "—",
+              "PREMIER PLUS": "+",
+              "REDLINE": "+"
+            }
+          },
+          {
+            "name": "Rul charm qoplamasi",
+            "values": {
+              "LS PLUS": "—",
+              "LTZ PLUS": "—",
+              "PREMIER PLUS": "+",
+              "REDLINE": "+"
+            }
+          },
+          {
+            "name": "Quyosh nuridan himoyalovchi yoritilgan kozirok",
+            "values": {
+              "LS PLUS": "—",
+              "LTZ PLUS": "—",
+              "PREMIER PLUS": "+",
+              "REDLINE": "+"
+            }
+          },
+          {
+            "name": "Qoraytirilgan orqa yon oyna",
+            "values": {
+              "LS PLUS": "—",
+              "LTZ PLUS": "—",
+              "PREMIER PLUS": "+",
+              "REDLINE": "+"
+            }
+          }
+        ]
+      },
+      {
+        "category": "MULTIMEDIA",
+        "specs": [
+          {
+            "name": "Rul audio boshqaruvlari",
+            "values": {
+              "LS PLUS": "+",
+              "LTZ PLUS": "+",
+              "PREMIER PLUS": "—",
+              "REDLINE": "—"
+            }
+          },
+          {
+            "name": "Bluetooth / Hands Free",
+            "values": {
+              "LS PLUS": "+",
+              "LTZ PLUS": "+",
+              "PREMIER PLUS": "+",
+              "REDLINE": "+"
+            }
+          },
+          {
+            "name": "Qo'shimcha USB Port",
+            "values": {
+              "LS PLUS": "+",
+              "LTZ PLUS": "+",
+              "PREMIER PLUS": "+",
+              "REDLINE": "+"
+            }
+          },
+          {
+            "name": "Dinamiklar (4)",
+            "values": {
+              "LS PLUS": "+",
+              "LTZ PLUS": "—",
+              "PREMIER PLUS": "—",
+              "REDLINE": "—"
+            }
+          },
+          {
+            "name": "Sensorli rangli ekranli audio tizim 8 dyuym",
+            "values": {
+              "LS PLUS": "+",
+              "LTZ PLUS": "+",
+              "PREMIER PLUS": "+",
+              "REDLINE": "+"
+            }
+          },
+          {
+            "name": "Qurilmalar panelidagi rangsiz ekran",
+            "values": {
+              "LS PLUS": "+",
+              "LTZ PLUS": "+",
+              "PREMIER PLUS": "—",
+              "REDLINE": "—"
+            }
+          },
+          {
+            "name": "Dinamiklar ( 6 )",
+            "values": {
+              "LS PLUS": "—",
+              "LTZ PLUS": "+",
+              "PREMIER PLUS": "+",
+              "REDLINE": "+"
+            }
+          },
+          {
+            "name": "Qurilmalar panelidagi rangli ekran",
+            "values": {
+              "LS PLUS": "—",
+              "LTZ PLUS": "—",
+              "PREMIER PLUS": "+",
+              "REDLINE": "+"
+            }
+          },
+          {
+            "name": "Rul orqali audio boshqaruvlar",
+            "values": {
+              "LS PLUS": "—",
+              "LTZ PLUS": "—",
+              "PREMIER PLUS": "+",
+              "REDLINE": "+"
+            }
+          }
+        ]
+      },
+      {
+        "category": "EKSTERYER",
+        "specs": [
+          {
+            "name": "Reylinglar",
+            "values": {
+              "LS PLUS": "+",
+              "LTZ PLUS": "+",
+              "PREMIER PLUS": "+",
+              "REDLINE": "—"
+            }
+          },
+          {
+            "name": "Galogen faralar",
+            "values": {
+              "LS PLUS": "+",
+              "LTZ PLUS": "+",
+              "PREMIER PLUS": "—",
+              "REDLINE": "—"
+            }
+          },
+          {
+            "name": "Yengil quyma disklar R16",
+            "values": {
+              "LS PLUS": "+",
+              "LTZ PLUS": "—",
+              "PREMIER PLUS": "—",
+              "REDLINE": "—"
+            }
+          },
+          {
+            "name": "Orqa anti-tuman chiroqlari",
+            "values": {
+              "LS PLUS": "+",
+              "LTZ PLUS": "+",
+              "PREMIER PLUS": "+",
+              "REDLINE": "+"
+            }
+          },
+          {
+            "name": "Qoraytirilgan orqa old oyna",
+            "values": {
+              "LS PLUS": "+",
+              "LTZ PLUS": "+",
+              "PREMIER PLUS": "+",
+              "REDLINE": "+"
+            }
+          },
+          {
+            "name": "LED kunduzgi chiroqlar",
+            "values": {
+              "LS PLUS": "+",
+              "LTZ PLUS": "—",
+              "PREMIER PLUS": "—",
+              "REDLINE": "—"
+            }
+          },
+          {
+            "name": "Radiator panjarasi (kumush rangli)",
+            "values": {
+              "LS PLUS": "+",
+              "LTZ PLUS": "—",
+              "PREMIER PLUS": "—",
+              "REDLINE": "—"
+            }
+          },
+          {
+            "name": "Orqa galogen chiroqlar",
+            "values": {
+              "LS PLUS": "+",
+              "LTZ PLUS": "+",
+              "PREMIER PLUS": "—",
+              "REDLINE": "—"
+            }
+          },
+          {
+            "name": "Kuzov rangiga bo'yalgan yon oynalar",
+            "values": {
+              "LS PLUS": "+",
+              "LTZ PLUS": "+",
+              "PREMIER PLUS": "+",
+              "REDLINE": "—"
+            }
+          },
+          {
+            "name": "Radiator panjarasi (xromlangan)",
+            "values": {
+              "LS PLUS": "—",
+              "LTZ PLUS": "+",
+              "PREMIER PLUS": "+",
+              "REDLINE": "—"
+            }
+          },
+          {
+            "name": "Kunduzgi LED chiroqlar",
+            "values": {
+              "LS PLUS": "—",
+              "LTZ PLUS": "+",
+              "PREMIER PLUS": "+",
+              "REDLINE": "+"
+            }
+          },
+          {
+            "name": "Korpus rangidagi xromlangan tutqichlar",
+            "values": {
+              "LS PLUS": "—",
+              "LTZ PLUS": "—",
+              "PREMIER PLUS": "+",
+              "REDLINE": "+"
+            }
+          },
+          {
+            "name": "LED faralar",
+            "values": {
+              "LS PLUS": "—",
+              "LTZ PLUS": "—",
+              "PREMIER PLUS": "+",
+              "REDLINE": "+"
+            }
+          },
+          {
+            "name": "Xromlangan tutqichlar",
+            "values": {
+              "LS PLUS": "—",
+              "LTZ PLUS": "—",
+              "PREMIER PLUS": "+",
+              "REDLINE": "—"
+            }
+          },
+          {
+            "name": "Radiator panjarasi(Black)",
+            "values": {
+              "LS PLUS": "—",
+              "LTZ PLUS": "—",
+              "PREMIER PLUS": "—",
+              "REDLINE": "+"
+            }
+          },
+          {
+            "name": "Qora Rangga Bo'yalgan Yon Oynalar",
+            "values": {
+              "LS PLUS": "—",
+              "LTZ PLUS": "—",
+              "PREMIER PLUS": "—",
+              "REDLINE": "+"
+            }
+          },
+          {
+            "name": "Reylinglari(Black)",
+            "values": {
+              "LS PLUS": "—",
+              "LTZ PLUS": "—",
+              "PREMIER PLUS": "—",
+              "REDLINE": "+"
+            }
+          },
+          {
+            "name": "Yengil quyma gʻildiraklar 17 (RedLine)",
+            "values": {
+              "LS PLUS": "—",
+              "LTZ PLUS": "—",
+              "PREMIER PLUS": "—",
+              "REDLINE": "+"
+            }
+          }
+        ]
+      },
+      {
+        "category": "Funksionallik",
+        "specs": [
+          {
+            "name": "Old o'rindiqlarni mexanik sozlash",
+            "values": {
+              "LS PLUS": "+",
+              "LTZ PLUS": "+",
+              "PREMIER PLUS": "—",
+              "REDLINE": "—"
+            }
+          },
+          {
+            "name": "Kuzov rangidagi, elektr, masofadan boshqariladigan, isitiladigan, burilish signali takrorlagichlari bilan taʻminlangan tashqi yon oynalar",
+            "values": {
+              "LS PLUS": "—",
+              "LTZ PLUS": "—",
+              "PREMIER PLUS": "+",
+              "REDLINE": "+"
+            }
+          }
+        ]
+      },
+      {
+        "category": "ISSIQ OPTSIYALAR",
+        "specs": [
+          {
+            "name": "Old oʻrindiqlarni isitish (orqa qism va oʻrindiqlar)",
+            "values": {
+              "LS PLUS": "—",
+              "LTZ PLUS": "+",
+              "PREMIER PLUS": "+",
+              "REDLINE": "+"
+            }
+          },
+          {
+            "name": "Ikkinchi qator oʻrindiqlarini isitish (orqa qism va oʻrindiqlar)",
+            "values": {
+              "LS PLUS": "—",
+              "LTZ PLUS": "—",
+              "PREMIER PLUS": "+",
+              "REDLINE": "+"
+            }
+          },
+          {
+            "name": "Old oyna tozalagichining isitiladigan qismi",
+            "values": {
+              "LS PLUS": "—",
+              "LTZ PLUS": "—",
+              "PREMIER PLUS": "+",
+              "REDLINE": "+"
+            }
+          }
+        ]
+      }
+    ],
+    "highlights_list": []
+  },
+  "exterior": {
+    "title": "Dadil dizayn. Aqlli texnologiyalar. Yo'lda ishonch.",
+    "intro": "",
+    "features": [
+      {
+        "title": "Zamonaviy dizayn va o’ziga jalb etuvchi ko’rinish",
+        "description": "Tashqi tomondan Chevrolet Tracker o’zining qat’iyatli qarashga ega faralari, “ikki qavatli” radiator panjarasi va figurali bamperli zamonaviy va uyg’un dizayni bilan ajralib turadi.",
+        "image": {
+          "original_url": "https://chevrolet.uz/assets/images/tracker/exterior/ex-2.jpg",
+          "local_path": "assets/images/tracker/exterior/exterior-1-zamonaviy-dizayn-va-o-zig-3617e5.jpg"
+        }
+      },
+      {
+        "title": "OSMON SIZ O'YLAGANDAN YAQINROQ",
+        "description": "Panoramali lyuk salonda kenglik va erkinlik tuyg’usini yaratadi. Panaram lyuk tufayli salon yanada yorug’lik bilan to’ladi. Chevrolet Tracker bilan qayerga yo’lga otlangan bo’lmang, Siz va sizning hamrohingiz uchun tanlagan yo’lingizda ideal hamroh bo’ladi.",
+        "image": {
+          "original_url": "https://chevrolet.uz/assets/images/tracker/exterior/ex-3.jpg",
+          "local_path": "assets/images/tracker/exterior/exterior-2-osmon-siz-o-ylagandan-yaq-dc0765.jpg"
+        }
+      },
+      {
+        "title": "KENG, SIFATLI VA UNIVERSAL",
+        "description": "LED yoritgichli kunduzgi chiroqlar zamonaviylik va xavfsizlikni yanada oshiradi.",
+        "image": {
+          "original_url": "https://chevrolet.uz/assets/images/tracker/exterior/ex-4.jpg",
+          "local_path": "assets/images/tracker/exterior/exterior-3-keng-sifatli-va-universa-d4733c.jpg"
+        }
+      }
+    ],
+    "images": [
+      {
+        "original_url": "https://chevrolet.uz/assets/images/tracker/index.jpg",
+        "local_path": "assets/images/tracker/exterior/exterior-extra-1-a42d22.jpg"
+      }
+    ]
+  },
+  "interior": {
+    "title": "Interior",
+    "intro": "",
+    "features": [
+      {
+        "title": "Interyer",
+        "description": "Chevrolet Tracker interyeri zamonaviy talablarga muvofiq rasmiylashtirilgan. Unda o’zgacha esda qolarli dizayn elementlari emas, shunchaki qulay, oddiy va ixcham.",
+        "image": {
+          "original_url": "https://chevrolet.uz/assets/images/tracker/interior/interyer1.jpg",
+          "local_path": "assets/images/tracker/interior/interior-1-interyer-e3e98d.jpg"
+        }
+      },
+      {
+        "title": "KENG, SIFATLI VA UNIVERSAL",
+        "description": "Panoramali lyuk salonda kenglik va erkinlik tuyg’usini yaratadi. Panaram lyuk tufayli salon yanada yorug’lik bilan to’ladi. Chevrolet Tracker bilan qayerga yo’lga otlangan bo’lmang, Siz va sizning hamrohingiz uchun tanlagan yo’lingizda ideal hamroh bo’ladi.",
+        "image": {
+          "original_url": "https://chevrolet.uz/assets/images/tracker/interior/interyer2.jpg",
+          "local_path": "assets/images/tracker/interior/interior-2-keng-sifatli-va-universa-84d6b6.jpg"
+        }
+      },
+      {
+        "title": "CHEVROLET TRACKER - ASOSIYSI KOMFORT",
+        "description": "Barcha o'rindiqlar umumiy kontseptsiya va sport dizayniga tayanib yaratilgan. Ikki xil rangli klassik ranglar hamda Ikki materialning kombinatsiyasi interyerning dinamik uslubini yaratgan. Maksimal qulaylikni ta'minlash uchun bo'shliqlar optimallashtirilgan.",
+        "image": {
+          "original_url": "https://chevrolet.uz/assets/images/tracker/interior/interyer3.jpg",
+          "local_path": "assets/images/tracker/interior/interior-3-chevrolet-tracker-asosi-e1f72b.jpg"
+        }
+      }
+    ],
+    "images": [
+      {
+        "original_url": "https://chevrolet.uz/assets/images/tracker/interior/interyer.jpg",
+        "local_path": "assets/images/tracker/interior/interior-extra-1-3ad97c.jpg"
+      }
+    ]
+  },
+  "gallery": [
+    {
+      "original_url": "https://chevrolet.uz/assets/images/tracker/gallery/gallery01.jpg",
+      "local_path": "assets/images/tracker/gallery/gallery-01-577053.jpg"
+    },
+    {
+      "original_url": "https://chevrolet.uz/assets/images/tracker/gallery/gallery02.jpg",
+      "local_path": "assets/images/tracker/gallery/gallery-02-c067f6.jpg"
+    },
+    {
+      "original_url": "https://chevrolet.uz/assets/images/tracker/gallery/gallery03.jpg",
+      "local_path": "assets/images/tracker/gallery/gallery-03-ff3b00.jpg"
+    },
+    {
+      "original_url": "https://chevrolet.uz/assets/images/tracker/gallery/gallery04.jpg",
+      "local_path": "assets/images/tracker/gallery/gallery-04-92e101.jpg"
+    },
+    {
+      "original_url": "https://chevrolet.uz/assets/images/tracker/gallery/gallery05.jpg",
+      "local_path": "assets/images/tracker/gallery/gallery-05-4eb3cf.jpg"
+    }
+  ],
+  "brochure_url": "https://chevrolet.uz/storage/images/price_catalog_uz/6/oISmlkl9AKQvbI0LgtEDxIKnevwSSV7p8R8YkE56.pdf",
+  "scraped_at": "2026-12-02T09:49:15.297934+00:00"
+}

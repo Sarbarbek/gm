@@ -1,0 +1,467 @@
+{
+  "slug": "damas",
+  "name": "Chevrolet Damas",
+  "category": "LCV",
+  "source_url": "https://chevrolet.uz/damas",
+  "page_title": "Chevrolet Damas – ishonchli tijorat avtomobili!",
+  "meta_description": "Chevrolet в Узбекистане сочетает американские инновации с узбекским колоритом, предлагая от экономных городских авто до мощных внедорожников. С передовыми технологиями и современным дизайном, Chevrolet стремится удовлетворять местные потребности, ведя к новым горизонтам.",
+  "key_specs": {
+    "starting_price": "78 156 000 so‘mdan",
+    "items": [
+      {
+        "label": "Boshlanish narxi",
+        "value": "78 156 000 so‘mdan"
+      },
+      {
+        "label": "Dvigatel",
+        "value": "0.8 L"
+      },
+      {
+        "label": "Maksimal quvvat",
+        "value": "38 ot kuchi"
+      },
+      {
+        "label": "Uzatmalar qutisi",
+        "value": "5MT"
+      }
+    ]
+  },
+  "hero": {
+    "heading": "Chevrolet Damas",
+    "banner_heading": "CHEVROLET DAMAS",
+    "desktop_image": {
+      "original_url": "https://chevrolet.uz/assets/images/damas/damas-uz.webp",
+      "local_path": "assets/images/damas/hero/hero-desktop-033b90.webp"
+    },
+    "mobile_image": {
+      "original_url": "https://chevrolet.uz/assets/images/damas/damas-uz.webp",
+      "local_path": "assets/images/damas/hero/hero-mobile-033b90.webp"
+    }
+  },
+  "colors": [
+    {
+      "name": "Summit White",
+      "hex": "#D6E0E2",
+      "image": {
+        "original_url": "https://chevrolet.uz/assets/images/damas/colours/01.png",
+        "local_path": "assets/images/damas/colors/summit-white-901c40.png"
+      }
+    },
+    {
+      "name": "Smoke Beige",
+      "hex": "#c8baa6",
+      "image": {
+        "original_url": "https://chevrolet.uz/assets/images/damas/colours/02.png",
+        "local_path": "assets/images/damas/colors/smoke-beige-ba0cff.png"
+      }
+    }
+  ],
+  "trims": [
+    {
+      "name": "D11 STYLE (Van)",
+      "price": "78 156 000 so‘m",
+      "old_price": "93 156 000 so‘m 78 156 000 so‘m",
+      "highlights": [
+        "Kumush rangdagi g'ildirak diski 12 X 4.0, STEEL",
+        "Qoraytirilgan orqa old oyna",
+        "3 nuqtali orqa xavfsizlik kamarlari",
+        "Dvigatel 0,8 l , F8CB karburatorli",
+        "R12 g'ildirak qoplamalari",
+        "Zaxira g'ildirak 155R12",
+        "Qoraytirilgan yashil rangli shisha",
+        "Yashil soyali qoraytirilgan oynalar",
+        "Shlangi tormoz tizimi (old disk, orqa baraban)",
+        "Yon burilish signallari",
+        "Radio qo'llab-quvvatlanadigan audio tizim, USB, AUX/IN",
+        "Orqa o'rindiqlarni bosh suyanchiqlari bilan ajratadigan qatlam"
+      ],
+      "image": {
+        "original_url": "https://chevrolet.uz/storage/images/position/image/66/yYaCfMxa1X8TeDa2Qa0pM36k1WtdpQnkKCOhms21.png",
+        "local_path": "assets/images/damas/trims/1-d11-style-van-615687.png"
+      }
+    },
+    {
+      "name": "D3 STYLE (Combi)",
+      "price": "81 449 000 so‘m",
+      "old_price": "96 449 000 so‘m 81 449 000 so‘m",
+      "highlights": [
+        "Yon burilish signallari",
+        "Kumush rangdagi g'ildirak diski 12 X 4.0, STEEL",
+        "Dvigatel 0,8 l , F8CB karburatorli",
+        "Dekorativ yon stikerlar",
+        "Radio qo'llab-quvvatlanadigan audio tizim, USB, AUX/IN",
+        "Shlangi tormoz tizimi (old disk, orqa baraban)",
+        "Orqa o'rindiqlarni bosh suyanchiqlari bilan ajratadigan qatlam",
+        "Orqa anti-tuman chiroq",
+        "Old xavfsizlik kamari mahkamlagichi",
+        "Qoraytirilgan orqa old oyna",
+        "Zaxira g'ildirak 155R12",
+        "5 pog'onali mexanik transmissiya"
+      ],
+      "image": {
+        "original_url": "https://chevrolet.uz/storage/images/position/image/67/FrVx9nKmYrnWz7BpHKtlvijnl4UPuL1O0gugCAzT.png",
+        "local_path": "assets/images/damas/trims/2-d3-style-combi-7a4b1b.png"
+      }
+    },
+    {
+      "name": "D2 STYLE PLUS (Delux)",
+      "price": "81 932 000 so‘m",
+      "old_price": "96 932 000 so‘m 81 932 000 so‘m",
+      "highlights": [
+        "Zaxira g'ildirak 155R12",
+        "Old faralarni moslashtirish funksiyasi",
+        "Dvigatel 0,8 l , F8CB karburatorli",
+        "Kumush rangdagi g'ildirak diski 12 X 4.0, STEEL",
+        "Old xavfsizlik kamari mahkamlagichi",
+        "5 pog'onali mexanik transmissiya",
+        "Orqa tormoz lampasi",
+        "Qoraytirilgan orqa yon eshiklar oynalari",
+        "3 nuqtali orqa xavfsizlik kamarlari",
+        "R12 g'ildirak qoplamalari",
+        "Orqa o'rindiqlarni bosh suyanchiqlari bilan ajratadigan qatlam",
+        "Qoraytirilgan orqa old oyna"
+      ],
+      "image": {
+        "original_url": "https://chevrolet.uz/storage/images/position/image/56/XWrg5Ogj8VhBPk2LlsQQWvDGsPq2V15INzl1L6wm.png",
+        "local_path": "assets/images/damas/trims/3-d2-style-plus-delux-f1e85c.png"
+      }
+    },
+    {
+      "name": "D13 (Ambulance)",
+      "price": "92 909 000 so‘m",
+      "old_price": "D13 (Ambulance) 92 909 000 so‘m",
+      "highlights": [
+        "Qoraytirilgan yashil rangli shisha",
+        "R12 g'ildirak qoplamalari",
+        "Zaxira g'ildirak 155R12",
+        "Isitish tizimi",
+        "Orqa anti-tuman chiroqlari",
+        "Old faralarni moslashtirish funksiyasi",
+        "Radio qo'llab-quvvatlanadigan audio tizim, USB, AUX/IN",
+        "Orqa o'rindiqlarni bosh suyanchiqlari bilan ajratadigan qatlam",
+        "Yon burilish signallari",
+        "Old xavfsizlik kamari mahkamlagichi",
+        "Dvigatel 0,8 l , F8CB karburatorli",
+        "Orqa tormoz lampasi"
+      ],
+      "image": {
+        "original_url": "https://chevrolet.uz/storage/images/position/image/68/qtDuQK3SbUohQXPkp5O9UqkQ6e85tWV1nzShASLp.png",
+        "local_path": "assets/images/damas/trims/4-d13-ambulance-3da4fe.png"
+      }
+    }
+  ],
+  "specifications": {
+    "trims": [
+      "D2 STYLE PLUS (Delux)",
+      "D11 STYLE (Van)",
+      "D3 STYLE (Combi)",
+      "D13 (Ambulance)"
+    ],
+    "trim_prices": {
+      "D2 STYLE PLUS (Delux)": "81 932 000 so‘m",
+      "D11 STYLE (Van)": "78 156 000 so‘m",
+      "D3 STYLE (Combi)": "81 449 000 so‘m",
+      "D13 (Ambulance)": "92 909 000 so‘m"
+    },
+    "categories": [
+      {
+        "category": "QULAYLIK",
+        "specs": [
+          {
+            "name": "Old xavfsizlik kamari mahkamlagichi",
+            "values": {
+              "D2 STYLE PLUS (Delux)": "+",
+              "D11 STYLE (Van)": "+",
+              "D3 STYLE (Combi)": "+",
+              "D13 (Ambulance)": "+"
+            }
+          },
+          {
+            "name": "3 nuqtali orqa xavfsizlik kamarlari",
+            "values": {
+              "D2 STYLE PLUS (Delux)": "+",
+              "D11 STYLE (Van)": "+",
+              "D3 STYLE (Combi)": "+",
+              "D13 (Ambulance)": "+"
+            }
+          },
+          {
+            "name": "Qoraytirilgan orqa yon oyna",
+            "values": {
+              "D2 STYLE PLUS (Delux)": "+",
+              "D11 STYLE (Van)": "—",
+              "D3 STYLE (Combi)": "—",
+              "D13 (Ambulance)": "—"
+            }
+          }
+        ]
+      },
+      {
+        "category": "EKSTERYER",
+        "specs": [
+          {
+            "name": "Yashil tusli oyna (orqa oynadan tashqari barcha oynalar)",
+            "values": {
+              "D2 STYLE PLUS (Delux)": "+",
+              "D11 STYLE (Van)": "—",
+              "D3 STYLE (Combi)": "—",
+              "D13 (Ambulance)": "—"
+            }
+          },
+          {
+            "name": "Qoraytirilgan orqa yon eshiklar oynalari",
+            "values": {
+              "D2 STYLE PLUS (Delux)": "+",
+              "D11 STYLE (Van)": "—",
+              "D3 STYLE (Combi)": "—",
+              "D13 (Ambulance)": "—"
+            }
+          },
+          {
+            "name": "Qoraytirilgan orqa old oyna",
+            "values": {
+              "D2 STYLE PLUS (Delux)": "+",
+              "D11 STYLE (Van)": "+",
+              "D3 STYLE (Combi)": "+",
+              "D13 (Ambulance)": "—"
+            }
+          },
+          {
+            "name": "Qoraytirilgan yashil rangli shisha",
+            "values": {
+              "D2 STYLE PLUS (Delux)": "+",
+              "D11 STYLE (Van)": "+",
+              "D3 STYLE (Combi)": "+",
+              "D13 (Ambulance)": "+"
+            }
+          },
+          {
+            "name": "Old faralarni moslashtirish funksiyasi",
+            "values": {
+              "D2 STYLE PLUS (Delux)": "+",
+              "D11 STYLE (Van)": "+",
+              "D3 STYLE (Combi)": "+",
+              "D13 (Ambulance)": "+"
+            }
+          },
+          {
+            "name": "R12 g'ildirak qoplamalari",
+            "values": {
+              "D2 STYLE PLUS (Delux)": "+",
+              "D11 STYLE (Van)": "+",
+              "D3 STYLE (Combi)": "+",
+              "D13 (Ambulance)": "+"
+            }
+          },
+          {
+            "name": "Yon burilish signallari",
+            "values": {
+              "D2 STYLE PLUS (Delux)": "+",
+              "D11 STYLE (Van)": "+",
+              "D3 STYLE (Combi)": "+",
+              "D13 (Ambulance)": "+"
+            }
+          },
+          {
+            "name": "Orqa tormoz lampasi",
+            "values": {
+              "D2 STYLE PLUS (Delux)": "+",
+              "D11 STYLE (Van)": "+",
+              "D3 STYLE (Combi)": "+",
+              "D13 (Ambulance)": "+"
+            }
+          },
+          {
+            "name": "Dekorativ yon stikerlar",
+            "values": {
+              "D2 STYLE PLUS (Delux)": "+",
+              "D11 STYLE (Van)": "—",
+              "D3 STYLE (Combi)": "+",
+              "D13 (Ambulance)": "—"
+            }
+          },
+          {
+            "name": "Yashil soyali qoraytirilgan oynalar",
+            "values": {
+              "D2 STYLE PLUS (Delux)": "—",
+              "D11 STYLE (Van)": "+",
+              "D3 STYLE (Combi)": "—",
+              "D13 (Ambulance)": "—"
+            }
+          },
+          {
+            "name": "Orqa anti-tuman chiroq",
+            "values": {
+              "D2 STYLE PLUS (Delux)": "—",
+              "D11 STYLE (Van)": "—",
+              "D3 STYLE (Combi)": "+",
+              "D13 (Ambulance)": "—"
+            }
+          },
+          {
+            "name": "Orqa anti-tuman chiroqlari",
+            "values": {
+              "D2 STYLE PLUS (Delux)": "—",
+              "D11 STYLE (Van)": "—",
+              "D3 STYLE (Combi)": "—",
+              "D13 (Ambulance)": "+"
+            }
+          }
+        ]
+      },
+      {
+        "category": "USKUNALAR",
+        "specs": [
+          {
+            "name": "Shlangi tormoz tizimi (old disk, orqa baraban)",
+            "values": {
+              "D2 STYLE PLUS (Delux)": "+",
+              "D11 STYLE (Van)": "+",
+              "D3 STYLE (Combi)": "+",
+              "D13 (Ambulance)": "+"
+            }
+          },
+          {
+            "name": "5 pog'onali mexanik transmissiya",
+            "values": {
+              "D2 STYLE PLUS (Delux)": "+",
+              "D11 STYLE (Van)": "+",
+              "D3 STYLE (Combi)": "+",
+              "D13 (Ambulance)": "+"
+            }
+          },
+          {
+            "name": "Dvigatel 0,8 l , F8CB karburatorli",
+            "values": {
+              "D2 STYLE PLUS (Delux)": "+",
+              "D11 STYLE (Van)": "+",
+              "D3 STYLE (Combi)": "+",
+              "D13 (Ambulance)": "+"
+            }
+          },
+          {
+            "name": "Zaxira g'ildirak 155R12",
+            "values": {
+              "D2 STYLE PLUS (Delux)": "+",
+              "D11 STYLE (Van)": "+",
+              "D3 STYLE (Combi)": "+",
+              "D13 (Ambulance)": "+"
+            }
+          },
+          {
+            "name": "Kumush rangdagi g'ildirak diski 12 X 4.0, STEEL",
+            "values": {
+              "D2 STYLE PLUS (Delux)": "+",
+              "D11 STYLE (Van)": "+",
+              "D3 STYLE (Combi)": "+",
+              "D13 (Ambulance)": "+"
+            }
+          }
+        ]
+      },
+      {
+        "category": "INTERYER",
+        "specs": [
+          {
+            "name": "Radio qo'llab-quvvatlanadigan audio tizim, USB, AUX/IN",
+            "values": {
+              "D2 STYLE PLUS (Delux)": "+",
+              "D11 STYLE (Van)": "+",
+              "D3 STYLE (Combi)": "+",
+              "D13 (Ambulance)": "+"
+            }
+          },
+          {
+            "name": "Orqa o'rindiqlarni bosh suyanchiqlari bilan ajratadigan qatlam",
+            "values": {
+              "D2 STYLE PLUS (Delux)": "+",
+              "D11 STYLE (Van)": "+",
+              "D3 STYLE (Combi)": "+",
+              "D13 (Ambulance)": "+"
+            }
+          },
+          {
+            "name": "Isitish tizimi",
+            "values": {
+              "D2 STYLE PLUS (Delux)": "+",
+              "D11 STYLE (Van)": "+",
+              "D3 STYLE (Combi)": "+",
+              "D13 (Ambulance)": "+"
+            }
+          }
+        ]
+      }
+    ],
+    "highlights_list": []
+  },
+  "exterior": {
+    "title": "Ixcham. Ishonchli. Shahar uchun yaratilgan.",
+    "intro": "",
+    "features": [
+      {
+        "title": "Ixcham. Ishonchli. Shahar uchun yaratilgan.",
+        "description": "Damas — bu funksionallik va amaliylik uyg‘unligi. Ixcham o‘lchamlari shahar sharoitida erkin harakatlanishni ta’minlaydi, baland klirens esa turli yo‘l sharoitlarida ishonch bilan boshqaruvni kafolatlaydi. Qoraytirilgan oynalar, orqa tuman chirog‘i va yon burilish ko‘rsatkichlari avtomobilning amaliy dizaynini ta’kidlaydi. R12 g‘ildirak qopqoqlari va dekorativ yon yopishtirgichlar bilan Damas har kuni ishonchli hamrohingizga aylanadi.",
+        "image": {
+          "original_url": "https://chevrolet.uz/assets/images/damas/exterior/1.jpg",
+          "local_path": "assets/images/damas/exterior/exterior-1-ixcham-ishonchli-shahar-486b82.jpg"
+        }
+      },
+      {
+        "title": "Har bir safarda ishonch",
+        "description": "Damas xavfsizlik yechimlari bilan jihozlangan: orqa o‘rindiqlar uchun 3 nuqtali xavfsizlik kamarlar, oldingi kamarlar uchun oldindan tortish moslamalari, stop chirog‘i va orqa tuman chirog‘i bilan to‘liq yoritish tizimi. Gidravlik tormoz tizimi — oldingi diskli va orqa barabanli tormozlar — doimiy va ishonchli to‘xtashni ta’minlaydi.",
+        "image": {
+          "original_url": "https://chevrolet.uz/assets/images/damas/exterior/2.jpg",
+          "local_path": "assets/images/damas/exterior/exterior-2-har-bir-safarda-ishonch-86fe82.jpg"
+        }
+      }
+    ],
+    "images": []
+  },
+  "interior": {
+    "title": "Interior",
+    "intro": "",
+    "features": [
+      {
+        "title": "Aqlli joylashuv. Kundalik qulaylik.",
+        "description": "Damas saloni maksimal samaradorlik uchun puxta ishlab chiqilgan. 7 ta o‘rindiq, bosh suyagichlari bilan jihozlangan bukiluvchi orqa o‘rindiqlar va qulay joylashuv har bir yo‘lni oson va yoqimli qiladi. Har bir detal o‘z joyida — ish uchun ham, oilaviy ehtiyojlar uchun ham ideal yechim.",
+        "image": {
+          "original_url": "https://chevrolet.uz/assets/images/damas/interior/2.jpg",
+          "local_path": "assets/images/damas/interior/interior-1-aqlli-joylashuv-kundalik-bc15d4.jpg"
+        }
+      },
+      {
+        "title": "Interyer",
+        "description": "Damas sizga kerakli funksiyalarni taklif etadi. USB, AUX va radio qo‘llab-quvvatlovchi audio tizimi har bir safarga quvonch qo‘shadi. Faralarning balandligini sozlash funksiyasi va samarali isitish tizimi har qanday ob-havoda qulaylik yaratadi — ishda ham, shaxsiy foydalanishda ham.",
+        "image": {
+          "original_url": "https://chevrolet.uz/assets/images/damas/interior/1.jpg",
+          "local_path": "assets/images/damas/interior/interior-2-interyer-5a78a5.jpg"
+        }
+      }
+    ],
+    "images": []
+  },
+  "gallery": [
+    {
+      "original_url": "https://chevrolet.uz/assets/images/damas/big/exterior/01.jpg",
+      "local_path": "assets/images/damas/gallery/gallery-01-fda376.jpg"
+    },
+    {
+      "original_url": "https://chevrolet.uz/assets/images/damas/big/exterior/02.jpg",
+      "local_path": "assets/images/damas/gallery/gallery-02-7421c9.jpg"
+    },
+    {
+      "original_url": "https://chevrolet.uz/assets/images/damas/big/exterior/03.jpg",
+      "local_path": "assets/images/damas/gallery/gallery-03-dec008.jpg"
+    },
+    {
+      "original_url": "https://chevrolet.uz/assets/images/damas/big/exterior/04.jpg",
+      "local_path": "assets/images/damas/gallery/gallery-04-bf2aa3.jpg"
+    },
+    {
+      "original_url": "https://chevrolet.uz/assets/images/damas/big/exterior/05.jpg",
+      "local_path": "assets/images/damas/gallery/gallery-05-187563.jpg"
+    }
+  ],
+  "brochure_url": "https://chevrolet.uz/storage/images/price_catalog_uz/2/zPKU2DrpG5U6CohGHhKSVWo1nLHYebIoGrD4KwEC.pdf",
+  "scraped_at": "2026-12-02T09:49:22.238020+00:00"
+}

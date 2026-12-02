@@ -1,0 +1,147 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider  = "postgresql"
+  url       = env("DATABASE_URL")
+  directUrl = env("DIRECT_URL")
+}
+
+enum CarCategory {
+  SUV
+  CARS_SEDAN
+  LCV
+}
+
+enum LeadType {
+  TEST_DRIVE
+  CONSULTATION
+  CREDIT
+}
+
+enum LeadStatus {
+  NEW
+  IN_PROGRESS
+  CLOSED
+}
+
+enum UserRole {
+  SUPER_ADMIN
+  MANAGER
+}
+
+model Car {
+  id                  String      @id @default(cuid())
+  slug                String      @unique
+  name                String
+  category            CarCategory @default(SUV)
+  startingPrice       BigInt      @default(0)
+  startingPriceText   String      @default("")
+  heroDesktopImg      String?
+  heroMobileImg       String?
+  thumbnailImg        String?
+  keySpecs            Json        @default("[]")
+  specifications      Json        @default("{}")
+  exterior            Json?
+  interior            Json?
+  gallery             Json        @default("[]")
+  brochureUrl         String?
+  isPublished         Boolean     @default(true)
+  sortOrder           Int         @default(0)
+  createdAt           DateTime    @default(now())
+  updatedAt           DateTime    @updatedAt
+
+  colors              CarColor[]
+  trims               CarTrim[]
+  leads               Lead[]
+
+  @@index([category, isPublished])
+}
+
+model CarColor {
+  id        String  @id @default(cuid())
+  carId     String
+  name      String
+  hex       String
+  imageUrl  String?
+  sortOrder Int     @default(0)
+
+  car       Car     @relation(fields: [carId], references: [id], onDelete: Cascade)
+
+  @@index([carId])
+}
+
+model CarTrim {
+  id         String  @id @default(cuid())
+  carId      String
+  name       String
+  price      BigInt  @default(0)
+  priceText  String  @default("")
+  oldPrice   BigInt?
+  highlights Json    @default("[]")
+  imageUrl   String?
+  sortOrder  Int     @default(0)
+
+  car        Car     @relation(fields: [carId], references: [id], onDelete: Cascade)
+
+  @@index([carId])
+}
+
+model Lead {
+  id        String     @id @default(cuid())
+  carId     String?
+  carName   String?
+  trimName  String?
+  type      LeadType   @default(CONSULTATION)
+  fullName  String
+  phone     String
+  region    String
+  comment   String?
+  status    LeadStatus @default(NEW)
+  adminNote String?
+  createdAt DateTime   @default(now())
+  updatedAt DateTime   @updatedAt
+
+  car       Car?       @relation(fields: [carId], references: [id], onDelete: SetNull)
+
+  @@index([status, createdAt])
+}
+
+model Dealer {
+  id              String   @id @default(cuid())
+  name            Json
+  region          String
+  address         Json
+  phone           String
+  workingHours    Json
+  isServiceCenter Boolean  @default(true)
+  isActive        Boolean  @default(true)
+  createdAt       DateTime @default(now())
+  updatedAt       DateTime @updatedAt
+
+  @@index([region, isActive])
+}
+
+model Offer {
+  id          String    @id @default(cuid())
+  title       Json
+  description Json
+  badge       Json?
+  imageUrl    String?
+  validUntil  DateTime?
+  isActive    Boolean   @default(true)
+  createdAt   DateTime  @default(now())
+  updatedAt   DateTime  @updatedAt
+}
+
+model User {
+  id           String   @id @default(cuid())
+  email        String   @unique
+  passwordHash String
+  fullName     String
+  role         UserRole @default(MANAGER)
+  isActive     Boolean  @default(true)
+  createdAt    DateTime @default(now())
+  updatedAt    DateTime @updatedAt
+}
